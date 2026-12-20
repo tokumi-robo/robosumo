@@ -1,0 +1,22 @@
+# KiCad のバックアップ・キャッシュ・ロック
+*-backups/
+fp-info-cache
+*.lck
+*.kicad_prl
+*-bak
+*.bak
+_autosave-*
+\#auto_saved_files\#
+
+# Arduino のビルド出力
+*.lst
+*.hex
+*.elf
+build/
+
+# Office の一時ファイル
+~$*
+
+# Python
+__pycache__/
+*.pyc

@@ -1,0 +1,33 @@
+Drill report for SMMD_ver.2.0.kicad_pcb
+Created on 2026-09-16T00:07:46+0900
+
+Copper Layer Stackup:
+    =============================================================
+    L1 :  F.Cu                      front
+    L2 :  In1.5V                    in1
+    L3 :  In2.GND                   in2
+    L4 :  B.Cu                      back
+
+
+Drill file 'SMMD_ver.2.0-PTH.drl' contains
+    plated through holes:
+    =============================================================
+    T1  0.300mm  0.0118"  (125 holes)
+    T2  0.400mm  0.0157"  (86 holes)
+    T3  0.500mm  0.0197"  (2 holes)
+    T4  0.762mm  0.0300"  (64 holes)
+    T5  0.850mm  0.0335"  (15 holes)  (with 15 slots)
+    T6  0.950mm  0.0374"  (51 holes)
+    T7  1.000mm  0.0394"  (58 holes)
+    T8  1.900mm  0.0748"  (4 holes)
+    T9  2.000mm  0.0787"  (1 hole)  (with 1 slot)
+    T10  3.000mm  0.1181"  (8 holes)
+
+    Total plated holes count 414
+
+
+Drill file 'SMMD_ver.2.0-NPTH.drl' contains
+    unplated through holes:
+    =============================================================
+
+    Total unplated holes count 0

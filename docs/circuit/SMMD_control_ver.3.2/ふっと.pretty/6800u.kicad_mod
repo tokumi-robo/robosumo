@@ -1,0 +1,103 @@
+(footprint "6800u"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 0.5 0)
+		(layer "F.SilkS")
+		(uuid "dac172be-f211-4e3e-9887-be5ba6e55f16")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "6800u"
+		(at 0 -0.5 0)
+		(layer "F.Fab")
+		(uuid "49a54232-a7e3-4828-9b7f-48a58da50aba")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d6c5be73-5f2c-418a-991f-582257ebeb49")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "dcec2194-19fb-442f-aceb-8f4752ff8cd6")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "9087d2e2-11f8-430e-be84-061718fcc7f5")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_circle
+		(center 0 -18.73)
+		(end 0 -3.73)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.SilkS")
+		(uuid "9011754f-24ae-4af4-b877-8203817364f7")
+	)
+	(pad "1" thru_hole circle
+		(at -4.84 -18.49)
+		(size 4.4 4.4)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "fcea4c9f-fa82-4a44-9b24-03684af0d01a")
+	)
+	(pad "2" thru_hole circle
+		(at 5.16 -18.49)
+		(size 4.4 4.4)
+		(drill 2.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "2b6b5799-d20c-47d6-9964-fbd8d3a92a95")
+	)
+	(model "C:/Users/test/github/sumo/MD_2.0/6800u.step"
+		(offset
+			(xyz 0 19 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

@@ -1,0 +1,102 @@
+(footprint "Fuzemini"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0.1 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d1a25fcb-1ff0-4c3f-b20c-9cef58afd48c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "Fuzemini"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6930a1b4-377b-4a80-ac15-5d4ebc9fad3d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "77783b2e-3672-4358-8899-4a96a6ae1f1f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "55b057ca-a4e1-4e0d-8b07-c45753ace222")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c764808-6f18-4f50-8aca-bbb845a2fce7")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(pad "1" thru_hole circle
+		(at -4.85 -7)
+		(size 3 3)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "8af9ce94-9361-419f-ac90-499028f4ce14")
+	)
+	(pad "1" thru_hole circle
+		(at -4.85 -3.6)
+		(size 3 3)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ac89608d-ff15-45c5-877c-e190bc8a4505")
+	)
+	(pad "2" thru_hole circle
+		(at 4.85 -7)
+		(size 3 3)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "4f5a5423-568d-4a60-a925-d4e8143390ef")
+	)
+	(pad "2" thru_hole circle
+		(at 4.85 -3.6)
+		(size 3 3)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "17c653bd-4b8c-4cfe-8f25-79d9e0d6e52b")
+	)
+)
