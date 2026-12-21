@@ -1,0 +1,271 @@
+(footprint "TDK-Lambda_CCG1R5-3_DIP"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "TDK-Lambda CCG1R5 / CCG3 isolated DC-DC converter, DIP (-xxSF / -xxDF) type. Body 15.7 x 11.5 x 10.4 mm, mounting area 164 mm2. Pin rows 13.9mm apart (0.9mm from each body edge). Left row +Vin/RC/-Vin pitch 2.54/2.54mm; right row +Vout/TRM/-Vout pitch 2.54/2.54mm, offset -1.02mm from +Vin. Terminal 0.7 x 0.5mm, recommended hole 1.2mm / land 2.0mm. Taken from the CCG catalogue mounting drawing (Top View). Keep copper out from under the body (primary / secondary pattern-prohibited areas).")
+	(tags "DC-DC converter isolated TDK-Lambda CCG1R5 CCG3 DIP THT")
+	(property "Reference" "REF**"
+		(at 0 -6.65 0)
+		(layer "F.SilkS")
+		(uuid "d340cec3-b304-4529-a4d2-c214da635085")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "CCG1R5-3"
+		(at 0 6.65 0)
+		(layer "F.Fab")
+		(uuid "2624c93a-23f9-4b51-9fc4-eb02253a7488")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "fdbfcb17-5e27-480e-9194-bb248bf0a768")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "498810da-5fb2-493b-a6bf-23e075db4700")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "660601a7-49c8-46e0-ad53-4bda02be1269")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -7.85 -4.93)
+		(end -7.85 -4.42)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "7bc6e069-f247-481e-abbc-830466624ed9")
+	)
+	(fp_line
+		(start -7.85 -4.93)
+		(end 11.15 -4.93)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "2b6ab18d-b113-4567-bb1a-f5b901d37e51")
+	)
+	(fp_line
+		(start -7.85 -4.42)
+		(end -7.85 -3.42)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "817ef766-2f83-4a3e-bb8e-c9db94d837fb")
+	)
+	(fp_line
+		(start -7.85 -3.42)
+		(end -6.35 -4.92)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6eaeb1c4-9db5-433e-ae8a-620b633dea60")
+	)
+	(fp_line
+		(start -7.85 6.88)
+		(end -7.85 7.47)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3f623708-de58-437d-83d2-c0902257b617")
+	)
+	(fp_line
+		(start -7.85 7.47)
+		(end 11.15 7.47)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "3eb352c9-51fe-4461-a643-5aeac2caff93")
+	)
+	(fp_line
+		(start -6.95 5.08)
+		(end -7.85 5.08)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d9ae916e-155d-43dc-b26a-a314cc2fa20c")
+	)
+	(fp_line
+		(start 11.15 -4.93)
+		(end 11.15 -4.43)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4e2b5a1c-f221-4a8a-b3ec-e1b921e3ecd4")
+	)
+	(fp_line
+		(start 11.15 7.47)
+		(end 11.15 6.97)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "ae210ddf-5ea3-4fbe-94ad-c60865d0992d")
+	)
+	(fp_circle
+		(center -3.15 -2.54)
+		(end -2.85 -2.54)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(fill solid)
+		(layer "F.SilkS")
+		(uuid "3b9d5895-cf1d-4371-a74a-c0f81675b6ff")
+	)
+	(fp_rect
+		(start -7.90597 -5.02)
+		(end 11.25 7.58)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "1909ceb7-d6ef-4bb0-8076-3151e3a34c23")
+	)
+	(fp_text user "-Vin"
+		(at -4.8 5.12 0)
+		(layer "F.Fab")
+		(uuid "240f4d5c-9d18-47ac-81b3-d28ad90ddc88")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "+Vout"
+		(at 7.55 -0.96 0)
+		(layer "F.Fab")
+		(uuid "b45e884d-4aee-4ea3-9826-b5596b98ae57")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(fp_text user "+Vin"
+		(at -4.75 -2.54 0)
+		(layer "F.Fab")
+		(uuid "c4192a25-db67-44cf-bfb5-5d25c4dd28ef")
+		(effects
+			(font
+				(size 0.7 0.7)
+				(thickness 0.1)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -6.95 -2.54)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "d71d39e8-eec3-4fb4-9c15-2310d2164482")
+	)
+	(pad "2" thru_hole circle
+		(at -6.95 2.54)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "1f1af6a9-d812-4cf1-a076-ecc469562e5e")
+	)
+	(pad "3" thru_hole circle
+		(at -6.95 5.08)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9238a100-59ec-4ca0-9b60-52c12a84b531")
+	)
+	(pad "4" thru_hole circle
+		(at 10.25 4.06)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "9bb40dff-1aef-4f3e-8951-ee45b1b26c1b")
+	)
+	(pad "5" thru_hole circle
+		(at 10.25 1.52)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "42bbbb71-eee3-4a80-913f-40ade8e3b9d4")
+	)
+	(pad "6" thru_hole circle
+		(at 10.25 -1.02)
+		(size 2 2)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(uuid "ca070e37-4fb9-4c6c-a02f-d91dee13ca66")
+	)
+	(model "${KIPRJMOD}/TDK-Lambda_CCG.3dshapes/TDK-Lambda_CCG1R5-3_DIP.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

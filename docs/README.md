@@ -3,10 +3,11 @@
 | 場所 | 中身 | 元の場所 |
 |---|---|---|
 | `circuit/SMMD_control_ver.3.2/` | 制御基板の KiCad プロジェクト（`SMMD_ver.2.0.kicad_pro` / `.kicad_sch` / `.kicad_pcb`、ガーバー、ライブラリ） | `E:\ロボット相撲\ロボット相撲回路\2026回路\SMMD_ control_ver.3.2\` |
+| `power_circuit/SMMD_power_ver.3.21/` | バッテリーからの電源分配基板の KiCad プロジェクト（回路図 `SMMD_ver.2.0.kicad_sch`）。リレー式ではなくこちらを使っている。LiPo 入力 → ヒューズ F1/F2 → TDK-Lambda DC-DC（CCG6-48-12SF ×2 で 12V、CCG6-48-5SF で 5V）→ 12V_OUT ×2 / 5V_OUT。中の `SMMD_drive_ver.3.0/` はドライブ基板の旧データ | `E:\ロボット相撲\ロボット相撲回路\2026回路\SMMD_power_ver.3.21\` |
 | `design/宵星/宵星.step` | 機体（宵星）の3Dモデル（STEP） | `C:\Users\tokun\Desktop\宵星.step` |
 | `design/宵星/宵星.~SGD` | 機体設計図（AR_CAD のバックアップ形式） | `E:\ロボット相撲\機体設計図\宵星\` |
 
-- 回路図のコピーには KiCad の自動バックアップ（`SMMD_ver.2.0-backups/`）・`fp-info-cache`・ロックファイル（`*.lck`）を入れていない。
+- 回路図のコピーには KiCad の自動バックアップ（`*-backups/`）・`fp-info-cache`・ロックファイル（`*.lck`）を入れていない。
 - 正本は元の場所。回路や機体を直したら、ここへコピーし直す。
 
 ## 回路図とコード（md3_program.ino）のピン照合（2026-12-21）

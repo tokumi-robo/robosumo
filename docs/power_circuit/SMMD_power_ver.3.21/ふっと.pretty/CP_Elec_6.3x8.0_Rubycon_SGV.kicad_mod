@@ -1,0 +1,190 @@
+(footprint "CP_Elec_6.3x8.0_Rubycon_SGV"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Rubycon SGV chip aluminium electrolytic, can 6.3mm dia x 8.0mm. Seating plate 6.6x6.6mm, terminal gap P=1.8mm, terminal length C=2.7mm, terminals span +-0.9..3.6mm. Land identical to KiCad CP_Elec_6.3x7.7. Pad 1 = + (anode).")
+	(tags "capacitor electrolytic SMD chip Rubycon SGV 6.3x8.0")
+	(attr smd)
+	(fp_text reference "REF**"
+		(at 0 -4.55 0)
+		(layer "F.SilkS")
+		(uuid "9aa47255-be98-41bc-8cef-d9a26505cfaa")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text value "100u/25V"
+		(at 0 4.55 0)
+		(layer "F.Fab")
+		(uuid "cc295d9f-7e2c-4de2-843a-c6cfcb16b1d0")
+		(effects
+			(font
+				(size 1.0 1.0)
+				(thickness 0.15)
+			)
+		)
+	)
+	(fp_text user "${{REFERENCE}}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "837a5c1e-8391-42e2-9eb7-87f6227d0afd")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(fp_rect
+		(start -3.3 -3.3)
+		(end 3.3 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "c6fd40ae-0c56-4c51-8fdd-935d223c9b6e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.15 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "f0ddd3be-21fc-44d0-94c5-835b26910768")
+	)
+	(fp_line
+		(start -3.3 -2.1)
+		(end -2.1 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "193bafcb-bcc9-4faa-9d8d-89782846ada5")
+	)
+	(fp_line
+		(start -2.7 3.42)
+		(end 2.7 3.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ca603cdd-1840-4d0c-a833-fca9a96f598d")
+	)
+	(fp_line
+		(start -2.7 -3.42)
+		(end 2.7 -3.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "5c3d6485-439c-40be-80d7-8e997d80d742")
+	)
+	(fp_line
+		(start -3.42 -2.7)
+		(end -3.42 -1.2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d117d8c2-61b6-4230-9dd1-21f95edff994")
+	)
+	(fp_line
+		(start -3.42 1.2)
+		(end -3.42 2.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "36cc1606-3e7d-4de3-98bf-e162bed3b447")
+	)
+	(fp_line
+		(start 3.42 -2.7)
+		(end 3.42 -1.2)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c31a5d50-e260-499b-9d9c-f8276a4460f3")
+	)
+	(fp_line
+		(start 3.42 1.2)
+		(end 3.42 2.7)
+		(stroke
+			(width 0.5)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "bad97eaf-91c0-401a-bbee-c7dc067c2c5b")
+	)
+	(fp_line
+		(start -6.05 -4.3)
+		(end -4.85 -4.3)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "f826db0c-0edb-45ba-8b23-b27c081dbb37")
+	)
+	(fp_line
+		(start -5.45 -4.9)
+		(end -5.45 -3.7)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "43ee1039-3a82-4f58-8ffa-b4571f09e1bd")
+	)
+	(fp_rect
+		(start -4.7 -3.55)
+		(end 4.7 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "4c04c263-8c20-4fcc-ad52-2a713d814883")
+	)
+	(pad "1" smd roundrect
+		(at -2.7 0)
+		(size 3.5 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "4448c542-f04a-4414-ba99-5a5cdc6bd83c")
+	)
+	(pad "2" smd roundrect
+		(at 2.7 0)
+		(size 3.5 1.6)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "3fccdff5-636e-4a6b-be27-216e1525dbfc")
+	)
+	(model "${KIPRJMOD}/Rubycon_SGV.3dshapes/CP_Elec_6.3x8.0_Rubycon_SGV.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

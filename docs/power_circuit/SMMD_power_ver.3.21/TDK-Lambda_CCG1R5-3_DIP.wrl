@@ -1,0 +1,59 @@
+#VRML V2.0 utf8
+# TDK-Lambda CCG1R5 / CCG3 DIP, body 15.7 x 10.4 x 11.5 mm
+# KiCad VRML units (1 unit = 2.54 mm), use scale 1 1 1. Z up. Pin 1 (+Vin) at -X.
+Transform {
+  translation 0 0 2.4606
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.13 0.13 0.14 specularColor 0.05 0.05 0.05 shininess 0.15 } }
+    geometry Box { size 6.1811 4.0945 4.5276 }
+  } ]
+}
+Transform {
+  translation -2.7362 1.0000 -0.5315
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.78 0.78 0.80 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 0.2756 0.1969 1.4567 }
+  } ]
+}
+Transform {
+  translation -2.7362 -0.0000 -0.5315
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.78 0.78 0.80 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 0.2756 0.1969 1.4567 }
+  } ]
+}
+Transform {
+  translation -2.7362 -1.0000 -0.5315
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.78 0.78 0.80 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 0.2756 0.1969 1.4567 }
+  } ]
+}
+Transform {
+  translation 2.7362 -0.5984 -0.5315
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.78 0.78 0.80 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 0.2756 0.1969 1.4567 }
+  } ]
+}
+Transform {
+  translation 2.7362 0.4016 -0.5315
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.78 0.78 0.80 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 0.2756 0.1969 1.4567 }
+  } ]
+}
+Transform {
+  translation 2.7362 1.4016 -0.5315
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.78 0.78 0.80 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 0.2756 0.1969 1.4567 }
+  } ]
+}

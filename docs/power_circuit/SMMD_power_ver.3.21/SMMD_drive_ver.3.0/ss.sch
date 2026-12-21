@@ -1,0 +1,421 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A4 11693 8268
+encoding utf-8
+Sheet 3 3
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x02-Connector_Generic J26
+U 1 1 660C8220
+P 1900 3800
+F 0 "J26" H 1818 4017 50  0000 C CNN
+F 1 "Lipo1" H 1818 3926 50  0000 C CNN
+F 2 "" H 1900 3800 50  0001 C CNN
+F 3 "~" H 1900 3800 50  0001 C CNN
+	1    1900 3800
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x02-Connector_Generic J27
+U 1 1 660C93F7
+P 1900 4225
+F 0 "J27" H 1818 4442 50  0000 C CNN
+F 1 "Lipo2" H 1818 4351 50  0000 C CNN
+F 2 "" H 1900 4225 50  0001 C CNN
+F 3 "~" H 1900 4225 50  0001 C CNN
+	1    1900 4225
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x02-Connector_Generic J28
+U 1 1 660C9924
+P 1900 4650
+F 0 "J28" H 1818 4867 50  0000 C CNN
+F 1 "Lipo3" H 1818 4776 50  0000 C CNN
+F 2 "" H 1900 4650 50  0001 C CNN
+F 3 "~" H 1900 4650 50  0001 C CNN
+	1    1900 4650
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	2100 4650 2100 4325
+Wire Wire Line
+	2100 4225 2100 3900
+Wire Wire Line
+	2100 4750 2100 5700
+$Comp
+L SMMD_ver.2.0-rescue:GNDPWR-power #PWR0111
+U 1 1 660CA074
+P 2100 5825
+F 0 "#PWR0111" H 2100 5625 50  0001 C CNN
+F 1 "GNDPWR" H 2104 5671 50  0000 C CNN
+F 2 "" H 2100 5775 50  0001 C CNN
+F 3 "" H 2100 5775 50  0001 C CNN
+	1    2100 5825
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x01-Connector_Generic J29
+U 1 1 660CAA7A
+P 2500 4325
+F 0 "J29" H 2580 4367 50  0000 L CNN
+F 1 "short_1" H 2580 4276 50  0000 L CNN
+F 2 "" H 2500 4325 50  0001 C CNN
+F 3 "~" H 2500 4325 50  0001 C CNN
+	1    2500 4325
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x01-Connector_Generic J30
+U 1 1 660CBC4B
+P 2500 4750
+F 0 "J30" H 2580 4792 50  0000 L CNN
+F 1 "short_2" H 2580 4701 50  0000 L CNN
+F 2 "" H 2500 4750 50  0001 C CNN
+F 3 "~" H 2500 4750 50  0001 C CNN
+	1    2500 4750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2300 4325 2100 4325
+Connection ~ 2100 4325
+Wire Wire Line
+	2100 4750 2300 4750
+Connection ~ 2100 4750
+$Comp
+L SMMD_ver.2.0-rescue:D-Device D13
+U 1 1 660DDA8C
+P 3450 3900
+F 0 "D13" H 3450 3683 50  0000 C CNN
+F 1 "1N4001" H 3450 3774 50  0000 C CNN
+F 2 "" H 3450 3900 50  0001 C CNN
+F 3 "~" H 3450 3900 50  0001 C CNN
+	1    3450 3900
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	3150 3350 3150 3900
+Wire Wire Line
+	3150 3900 3300 3900
+Wire Wire Line
+	3750 3350 3750 3900
+Wire Wire Line
+	3750 3900 3600 3900
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x02-Connector_Generic J31
+U 1 1 660DF8FE
+P 3875 5000
+F 0 "J31" V 3747 5080 50  0000 L CNN
+F 1 "emergency" V 3838 5080 50  0000 L CNN
+F 2 "" H 3875 5000 50  0001 C CNN
+F 3 "~" H 3875 5000 50  0001 C CNN
+	1    3875 5000
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:G5V-2-Relay K1
+U 1 1 660E121D
+P 4800 4400
+F 0 "K1" V 5567 4400 50  0000 C CNN
+F 1 "G5V-2" V 5476 4400 50  0000 C CNN
+F 2 "Relay_THT:Relay_DPDT_Omron_G5V-2" H 5450 4350 50  0001 L CNN
+F 3 "http://omronfs.omron.com/en_US/ecb/products/pdf/en-g5v_2.pdf" H 4800 4400 50  0001 C CNN
+	1    4800 4400
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:D-Device D14
+U 1 1 660EA921
+P 4800 5325
+F 0 "D14" H 4800 5108 50  0000 C CNN
+F 1 "1N4001" H 4800 5199 50  0000 C CNN
+F 2 "" H 4800 5325 50  0001 C CNN
+F 3 "~" H 4800 5325 50  0001 C CNN
+	1    4800 5325
+	1    0    0    1   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R38
+U 1 1 660F05DD
+P 4150 3900
+F 0 "R38" V 3943 3900 50  0000 C CNN
+F 1 "100" V 4034 3900 50  0000 C CNN
+F 2 "" V 4080 3900 50  0001 C CNN
+F 3 "~" H 4150 3900 50  0001 C CNN
+	1    4150 3900
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R39
+U 1 1 660F17ED
+P 5450 4400
+F 0 "R39" V 5243 4400 50  0000 C CNN
+F 1 "10" V 5334 4400 50  0000 C CNN
+F 2 "" V 5380 4400 50  0001 C CNN
+F 3 "~" H 5450 4400 50  0001 C CNN
+	1    5450 4400
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	2975 4300 4500 4300
+Wire Wire Line
+	4500 3900 4300 3900
+Wire Wire Line
+	4000 3900 3750 3900
+Connection ~ 3750 3900
+Wire Wire Line
+	3150 3900 3150 5700
+Wire Wire Line
+	3150 5700 4200 5700
+Wire Wire Line
+	5100 5700 5100 5325
+Connection ~ 3150 3900
+Wire Wire Line
+	4950 5325 5100 5325
+Connection ~ 5100 5325
+Wire Wire Line
+	5100 5325 5100 4800
+Wire Wire Line
+	4650 5325 4500 5325
+Wire Wire Line
+	4500 5325 4500 4800
+Wire Wire Line
+	4500 4800 3875 4800
+Connection ~ 4500 4800
+Wire Wire Line
+	3775 4800 2975 4800
+Wire Wire Line
+	2975 4800 2975 4300
+Wire Wire Line
+	3150 5700 2100 5700
+Connection ~ 3150 5700
+Connection ~ 2100 5700
+Wire Wire Line
+	2100 5700 2100 5825
+$Comp
+L SMMD_ver.2.0-rescue:CP-Device C44
+U 1 1 66108E66
+P 5875 4750
+F 0 "C44" H 5993 4796 50  0000 L CNN
+F 1 "6800u" H 5993 4705 50  0000 L CNN
+F 2 "" H 5913 4600 50  0001 C CNN
+F 3 "~" H 5875 4750 50  0001 C CNN
+	1    5875 4750
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	5875 4900 5875 5700
+Wire Wire Line
+	5875 5700 5100 5700
+Connection ~ 5100 5700
+Wire Wire Line
+	5875 4600 5875 4400
+Wire Wire Line
+	5875 4400 5600 4400
+Wire Wire Line
+	5300 4400 5100 4400
+Wire Wire Line
+	5875 4400 5875 4000
+Wire Wire Line
+	5875 4000 5100 4000
+Connection ~ 5875 4400
+Wire Wire Line
+	5875 4000 5875 2950
+Connection ~ 5875 4000
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x02-Connector_Generic J33
+U 1 1 66113164
+P 6700 4275
+F 0 "J33" H 6825 4325 50  0000 C CNN
+F 1 "power_in" H 6950 4225 50  0000 C CNN
+F 2 "" H 6700 4275 50  0001 C CNN
+F 3 "~" H 6700 4275 50  0001 C CNN
+	1    6700 4275
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x01-Connector_Generic J32
+U 1 1 66114F6A
+P 6700 4050
+F 0 "J32" H 6780 4092 50  0000 L CNN
+F 1 "t+" H 6780 4001 50  0000 L CNN
+F 2 "" H 6700 4050 50  0001 C CNN
+F 3 "~" H 6700 4050 50  0001 C CNN
+	1    6700 4050
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x01-Connector_Generic J34
+U 1 1 6611A14D
+P 6700 4600
+F 0 "J34" H 6780 4642 50  0000 L CNN
+F 1 "t-" H 6780 4551 50  0000 L CNN
+F 2 "" H 6700 4600 50  0001 C CNN
+F 3 "~" H 6700 4600 50  0001 C CNN
+	1    6700 4600
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6500 4375 6500 4600
+Wire Wire Line
+	6500 5700 5875 5700
+Connection ~ 6500 4600
+Wire Wire Line
+	6500 4600 6500 5700
+Connection ~ 5875 5700
+Wire Wire Line
+	6500 4275 6500 4050
+Wire Wire Line
+	6500 2950 5875 2950
+Connection ~ 6500 4050
+Wire Wire Line
+	6500 4050 6500 2950
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D15
+U 1 1 6613BF4A
+P 7300 5025
+F 0 "D15" V 7339 4907 50  0000 R CNN
+F 1 "LED" V 7248 4907 50  0000 R CNN
+F 2 "" H 7300 5025 50  0001 C CNN
+F 3 "~" H 7300 5025 50  0001 C CNN
+	1    7300 5025
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D16
+U 1 1 6613DB32
+P 7650 5025
+F 0 "D16" V 7689 4907 50  0000 R CNN
+F 1 "LED" V 7598 4907 50  0000 R CNN
+F 2 "" H 7650 5025 50  0001 C CNN
+F 3 "~" H 7650 5025 50  0001 C CNN
+	1    7650 5025
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R40
+U 1 1 6613E370
+P 7300 5450
+F 0 "R40" H 7370 5496 50  0000 L CNN
+F 1 "10k" H 7370 5405 50  0000 L CNN
+F 2 "" V 7230 5450 50  0001 C CNN
+F 3 "~" H 7300 5450 50  0001 C CNN
+	1    7300 5450
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R41
+U 1 1 6613F374
+P 7650 5450
+F 0 "R41" H 7720 5496 50  0000 L CNN
+F 1 "10k" H 7720 5405 50  0000 L CNN
+F 2 "" V 7580 5450 50  0001 C CNN
+F 3 "~" H 7650 5450 50  0001 C CNN
+	1    7650 5450
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	6500 5700 7300 5700
+Wire Wire Line
+	7300 5700 7300 5600
+Connection ~ 6500 5700
+Wire Wire Line
+	7300 5700 7650 5700
+Wire Wire Line
+	7650 5700 7650 5600
+Connection ~ 7300 5700
+Wire Wire Line
+	7300 5300 7300 5175
+Wire Wire Line
+	7650 5300 7650 5175
+Wire Wire Line
+	7300 4875 7300 2950
+Wire Wire Line
+	7300 2950 6500 2950
+Connection ~ 6500 2950
+Wire Wire Line
+	7650 4550 7650 4875
+$Comp
+L SMMD_ver.2.0-rescue:+BATT-power #PWR0112
+U 1 1 66145B1C
+P 7650 4550
+F 0 "#PWR0112" H 7650 4400 50  0001 C CNN
+F 1 "+BATT" H 7665 4723 50  0000 C CNN
+F 2 "" H 7650 4550 50  0001 C CNN
+F 3 "" H 7650 4550 50  0001 C CNN
+	1    7650 4550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4500 4500 4200 4500
+Wire Wire Line
+	4200 4500 4200 5700
+Connection ~ 4200 5700
+Wire Wire Line
+	4200 5700 5100 5700
+NoConn ~ 4500 4100
+Text Notes 9350 7125 0    197  ~ 39
+Power part
+Text Notes 7100 6875 0    197  ~ 39
+SUMO_MD_Ver.2.0
+Connection ~ 5875 2950
+Connection ~ 2975 4300
+Wire Wire Line
+	5875 2950 3750 2950
+Wire Wire Line
+	2975 2950 3150 2950
+Connection ~ 2975 2950
+Wire Wire Line
+	2975 2950 2975 4300
+Wire Wire Line
+	2800 2950 2975 2950
+Wire Wire Line
+	2100 2950 2100 3800
+Connection ~ 2100 2950
+Wire Wire Line
+	2500 2950 2100 2950
+$Comp
+L SMMD_ver.2.0-rescue:Fuse-Device F1
+U 1 1 660DC8CD
+P 2650 2950
+F 0 "F1" V 2453 2950 50  0000 C CNN
+F 1 "Fuse" V 2544 2950 50  0000 C CNN
+F 2 "" V 2580 2950 50  0001 C CNN
+F 3 "~" H 2650 2950 50  0001 C CNN
+	1    2650 2950
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:A31ASQ24VDC2-MD U14
+U 1 1 660D988F
+P 3450 3650
+F 0 "U14" H 3450 4617 50  0000 C CNN
+F 1 "A31ASQ24VDC2" H 3450 4526 50  0000 C CNN
+F 2 "" H 3450 3650 50  0001 C CNN
+F 3 "" H 3450 3650 50  0001 C CNN
+	1    3450 3650
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+BATT-power #PWR0110
+U 1 1 660CC357
+P 2100 2625
+F 0 "#PWR0110" H 2100 2475 50  0001 C CNN
+F 1 "+BATT" H 2115 2798 50  0000 C CNN
+F 2 "" H 2100 2625 50  0001 C CNN
+F 3 "" H 2100 2625 50  0001 C CNN
+	1    2100 2625
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2100 2625 2100 2950
+$EndSCHEMATC

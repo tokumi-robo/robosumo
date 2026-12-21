@@ -1,0 +1,43 @@
+#VRML V2.0 utf8
+# Rubycon SGV 100uF 63V, 10.0 x 10.5 mm chip aluminium electrolytic
+# KiCad VRML units (1 unit = 2.54 mm), use scale 1 1 1. Z up. Pad 1 (+) at -X.
+Transform {
+  translation 0 0 0.1969
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.11 0.11 0.13 } }
+    geometry Box { size 4.0551 4.0551 0.3937 }
+  } ]
+}
+Transform {
+  translation 0 0 2.2638
+  rotation 1 0 0 1.5708
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.70 0.71 0.74 specularColor 0.58 0.58 0.60 shininess 0.5 } }
+    geometry Cylinder { radius 1.9685 height 3.7402 }
+  } ]
+}
+Transform {
+  translation 0 0 4.1339
+  rotation 1 0 0 1.5708
+  children [ Shape {
+    appearance Appearance { material Material { diffuseColor 0.09 0.09 0.11 } }
+    geometry Cylinder { radius 1.7717 height 0.002 }
+  } ]
+}
+Transform {
+  translation -1.5157 0 0.0984
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.80 0.80 0.82 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 1.2598 0.9843 0.1969 }
+  } ]
+}
+Transform {
+  translation 1.5157 0 0.0984
+  children [ Shape {
+    appearance Appearance { material Material {
+      diffuseColor 0.80 0.80 0.82 specularColor 0.70 0.70 0.72 shininess 0.6 } }
+    geometry Box { size 1.2598 0.9843 0.1969 }
+  } ]
+}

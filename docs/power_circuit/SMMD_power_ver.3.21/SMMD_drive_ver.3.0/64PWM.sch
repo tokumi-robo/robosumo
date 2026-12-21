@@ -1,0 +1,2612 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A3 16535 11693
+encoding utf-8
+Sheet 2 2
+Title "64PWM driver-part"
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+Wire Wire Line
+	8425 2075 8525 2075
+Wire Wire Line
+	8425 1975 8725 1975
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 5FF9A317
+P 8625 3050
+F 0 "#PWR?" H 8625 2850 50  0001 C CNN
+F 1 "GNDPWR" H 8629 2896 50  0000 C CNN
+F 2 "" H 8625 3000 50  0001 C CNN
+F 3 "" H 8625 3000 50  0001 C CNN
+	1    8625 3050
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	8625 3025 8625 3050
+Wire Wire Line
+	8625 2375 8425 2375
+Connection ~ 8625 2375
+Wire Wire Line
+	8625 2725 8625 2675
+$Comp
+L Device:C C?
+U 1 1 5FCFF05E
+P 8625 2875
+F 0 "C?" H 8510 2829 50  0000 R CNN
+F 1 "0.1u 63V" H 8510 2920 50  0000 R CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 8663 2725 50  0001 C CNN
+F 3 "~" H 8625 2875 50  0001 C CNN
+	1    8625 2875
+	-1   0    0    1   
+$EndComp
+Connection ~ 9775 1875
+Wire Wire Line
+	9775 1875 9775 1825
+$Comp
+L Connector:TestPoint VREGA?
+U 1 1 6002C0AB
+P 9775 1825
+F 0 "VREGA?" H 9833 1943 50  0000 L CNN
+F 1 "bt" H 9825 1825 50  0000 L CNN
+F 2 "ふっと:Test Point" H 9975 1825 50  0001 C CNN
+F 3 "~" H 9975 1825 50  0001 C CNN
+	1    9775 1825
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:TestPoint TP?
+U 1 1 5FFE3015
+P 5625 1050
+F 0 "TP?" H 5683 1168 50  0000 L CNN
+F 1 "V5_A" H 5675 1050 50  0000 L CNN
+F 2 "ふっと:Test Point" H 5825 1050 50  0001 C CNN
+F 3 "~" H 5825 1050 50  0001 C CNN
+	1    5625 1050
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Jumper_NO_Small JP?
+U 1 1 5F9F0375
+P 6100 1275
+F 0 "JP?" H 5925 1225 50  0000 C CNN
+F 1 "Jumper_dead" H 6125 1150 50  0000 C CNN
+F 2 "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" H 6100 1275 50  0001 C CNN
+F 3 "~" H 6100 1275 50  0001 C CNN
+	1    6100 1275
+	1    0    0    -1  
+$EndComp
+Text GLabel 15700 2575 2    50   Input ~ 0
+GLB_A
+Text GLabel 11400 1625 0    50   Input ~ 0
+GHA_A
+Text GLabel 11400 2575 0    50   Input ~ 0
+GLA_A
+Text GLabel 11400 2075 0    50   Input ~ 0
+SA_A
+Text GLabel 15750 2075 2    50   Input ~ 0
+SB_A
+Text GLabel 15700 1625 2    50   Input ~ 0
+GHB_A
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 615BE83C
+P 14500 2225
+F 0 "U?" H 14500 3090 50  0000 C CNN
+F 1 "IRFS7730" H 14500 2999 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 14500 2225 50  0001 C CNN
+F 3 "" H 14500 2225 50  0001 C CNN
+	1    14500 2225
+	-1   0    0    -1  
+$EndComp
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 615BE842
+P 12600 2225
+F 0 "U?" H 12600 3090 50  0000 C CNN
+F 1 "IRFS7730" H 12600 2999 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 12600 2225 50  0001 C CNN
+F 3 "file:///C:/Users/User/Downloads/A3921-Datasheet.pdf" H 12600 2225 50  0001 C CNN
+	1    12600 2225
+	1    0    0    -1  
+$EndComp
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 615BE848
+P 14500 3175
+F 0 "U?" H 14500 4040 50  0000 C CNN
+F 1 "IRFS7730" H 14500 3949 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 14500 3175 50  0001 C CNN
+F 3 "" H 14500 3175 50  0001 C CNN
+	1    14500 3175
+	-1   0    0    -1  
+$EndComp
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 615BE84E
+P 12600 3175
+F 0 "U?" H 12600 4040 50  0000 C CNN
+F 1 "IRFS7730" H 12600 3949 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 12600 3175 50  0001 C CNN
+F 3 "" H 12600 3175 50  0001 C CNN
+	1    12600 3175
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14200 2575 14100 2575
+Wire Wire Line
+	14100 2575 14100 2675
+Wire Wire Line
+	14200 2675 14100 2675
+Connection ~ 14100 2675
+Wire Wire Line
+	14100 2675 14100 3025
+Wire Wire Line
+	14800 2675 14900 2675
+Wire Wire Line
+	14900 2775 14800 2775
+Wire Wire Line
+	14900 2875 14800 2875
+Wire Wire Line
+	14900 3025 14100 3025
+Connection ~ 14900 2775
+Wire Wire Line
+	14900 2775 14900 2875
+Connection ~ 14900 2875
+Wire Wire Line
+	14900 2875 14900 3025
+Wire Wire Line
+	14200 2775 14000 2775
+Wire Wire Line
+	14000 1625 14200 1625
+Wire Wire Line
+	14200 1725 14000 1725
+Connection ~ 14000 1725
+Wire Wire Line
+	14000 1725 14000 1625
+Wire Wire Line
+	14900 1725 14800 1725
+Wire Wire Line
+	14900 1825 14800 1825
+Wire Wire Line
+	14900 1925 14800 1925
+Wire Wire Line
+	14900 2075 14000 2075
+Connection ~ 14900 1825
+Wire Wire Line
+	14900 1825 14900 1925
+Connection ~ 14900 1925
+Wire Wire Line
+	14900 1925 14900 2075
+Connection ~ 14000 2075
+Wire Wire Line
+	14000 2075 14000 1850
+Wire Wire Line
+	14200 1825 14100 1825
+Wire Wire Line
+	14100 1825 14100 1400
+Wire Wire Line
+	13000 1275 13000 1400
+Wire Wire Line
+	13000 1825 12900 1825
+Wire Wire Line
+	12900 1625 13100 1625
+Wire Wire Line
+	13100 1625 13100 1725
+Wire Wire Line
+	13100 2775 12900 2775
+Wire Wire Line
+	12900 2575 13000 2575
+Wire Wire Line
+	13000 2575 13000 2675
+Wire Wire Line
+	13000 2675 12900 2675
+Wire Wire Line
+	12200 2675 12300 2675
+Wire Wire Line
+	12200 2775 12300 2775
+Wire Wire Line
+	12200 2875 12300 2875
+Connection ~ 12200 2775
+Wire Wire Line
+	12200 2775 12200 2875
+Connection ~ 12200 2875
+Wire Wire Line
+	12200 2875 12200 3025
+Connection ~ 14100 3025
+Wire Wire Line
+	13100 2075 12150 2075
+Wire Wire Line
+	12150 2075 12150 1925
+Wire Wire Line
+	12150 1725 12300 1725
+Connection ~ 13100 2075
+Wire Wire Line
+	12300 1825 12150 1825
+Connection ~ 12150 1825
+Wire Wire Line
+	12300 1925 12150 1925
+Connection ~ 12150 1925
+Wire Wire Line
+	12150 1925 12150 1825
+Wire Wire Line
+	13100 1725 12900 1725
+Connection ~ 13100 1725
+Wire Wire Line
+	13100 1725 13100 1850
+Wire Wire Line
+	13550 1225 13550 1275
+Wire Wire Line
+	13550 3075 13550 3025
+$Comp
+L power:+BATT #PWR?
+U 1 1 615BE8A0
+P 13550 1225
+F 0 "#PWR?" H 13550 1075 50  0001 C CNN
+F 1 "+BATT" H 13565 1398 50  0000 C CNN
+F 2 "" H 13550 1225 50  0001 C CNN
+F 3 "" H 13550 1225 50  0001 C CNN
+	1    13550 1225
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 615BE8B8
+P 11900 1825
+F 0 "R?" H 11970 1871 50  0000 L CNN
+F 1 "10k" H 11970 1780 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11830 1825 50  0001 C CNN
+F 3 "~" H 11900 1825 50  0001 C CNN
+	1    11900 1825
+	-1   0    0    -1  
+$EndComp
+Connection ~ 14900 3025
+Wire Wire Line
+	15200 3025 14900 3025
+Connection ~ 12150 2075
+Wire Wire Line
+	11450 1625 11400 1625
+Wire Wire Line
+	12200 3025 11900 3025
+Wire Wire Line
+	11450 2575 11400 2575
+Wire Wire Line
+	14900 1725 14900 1825
+Wire Wire Line
+	15750 2075 15200 2075
+Wire Wire Line
+	15350 1625 15200 1625
+Wire Wire Line
+	12150 1725 12150 1825
+Wire Wire Line
+	12150 2075 11900 2075
+Wire Wire Line
+	12300 1625 11900 1625
+Wire Wire Line
+	12200 2675 12200 2775
+Wire Wire Line
+	12300 2575 11900 2575
+Wire Wire Line
+	14900 2675 14900 2775
+Wire Wire Line
+	15350 2575 15200 2575
+Wire Wire Line
+	15200 1675 15200 1625
+Connection ~ 15200 1625
+Wire Wire Line
+	15200 1625 14800 1625
+Wire Wire Line
+	11900 1675 11900 1625
+Connection ~ 11900 1625
+Wire Wire Line
+	11900 1625 11750 1625
+Wire Wire Line
+	11900 1975 11900 2075
+Connection ~ 11900 2075
+Wire Wire Line
+	11900 2075 11400 2075
+Wire Wire Line
+	11900 2625 11900 2575
+Connection ~ 11900 2575
+Wire Wire Line
+	11900 2575 11750 2575
+Wire Wire Line
+	11900 2925 11900 3025
+Wire Wire Line
+	15200 2925 15200 3025
+Wire Wire Line
+	15200 2625 15200 2575
+Connection ~ 15200 2575
+Wire Wire Line
+	15200 2575 14800 2575
+Wire Wire Line
+	13100 2075 13100 2275
+Wire Wire Line
+	14000 2075 14000 2275
+Wire Wire Line
+	14100 1275 13550 1275
+Connection ~ 13550 1275
+Wire Wire Line
+	13550 1275 13000 1275
+Connection ~ 13550 3025
+Wire Wire Line
+	13550 3025 13200 3025
+Wire Wire Line
+	13800 2275 14000 2275
+Connection ~ 14000 2275
+Wire Wire Line
+	14000 2275 14000 2525
+Wire Wire Line
+	13300 2275 13100 2275
+Connection ~ 13100 2275
+Wire Wire Line
+	13100 2275 13100 2525
+Wire Wire Line
+	13900 2525 14000 2525
+Connection ~ 14000 2525
+Wire Wire Line
+	14000 2525 14000 2775
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 615BE915
+P 13200 2625
+F 0 "R?" V 13500 2725 60  0000 C CNN
+F 1 "RFN2LAM6STR" V 13675 2725 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 13306 2716 60  0001 C CNN
+F 3 "" H 13100 2625 60  0000 C CNN
+	1    13200 2625
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	13200 2525 13100 2525
+Connection ~ 13100 2525
+Wire Wire Line
+	13100 2525 13100 2775
+Wire Wire Line
+	13200 2975 13200 3025
+Connection ~ 13200 3025
+Wire Wire Line
+	14100 3025 13900 3025
+Wire Wire Line
+	13900 2975 13900 3025
+Connection ~ 13900 3025
+Wire Wire Line
+	13900 3025 13550 3025
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 615BE925
+P 13850 1500
+F 0 "R?" V 14050 1625 50  0000 C CNN
+F 1 "RFN2LAM6STR" V 14275 1650 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 13956 1591 60  0001 C CNN
+F 3 "" H 13750 1500 60  0000 C CNN
+	1    13850 1500
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	13250 1400 13000 1400
+Connection ~ 13000 1400
+Wire Wire Line
+	13000 1400 13000 1825
+Wire Wire Line
+	13850 1400 14100 1400
+Connection ~ 14100 1400
+Wire Wire Line
+	14100 1400 14100 1275
+Wire Wire Line
+	13850 1850 14000 1850
+Connection ~ 14000 1850
+Wire Wire Line
+	14000 1850 14000 1725
+Wire Wire Line
+	13250 1850 13100 1850
+Connection ~ 13100 1850
+Wire Wire Line
+	13100 1850 13100 2075
+Connection ~ 13000 1275
+Connection ~ 11900 3025
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 615BE894
+P 13550 3075
+F 0 "#PWR?" H 13550 2875 50  0001 C CNN
+F 1 "GNDPWR" H 13554 2921 50  0000 C CNN
+F 2 "" H 13550 3025 50  0001 C CNN
+F 3 "" H 13550 3025 50  0001 C CNN
+	1    13550 3075
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	15700 1625 15650 1625
+Wire Wire Line
+	15700 2575 15650 2575
+Connection ~ 14900 2075
+Wire Wire Line
+	15200 1975 15200 2075
+Connection ~ 15200 2075
+Wire Wire Line
+	15200 2075 14900 2075
+Wire Wire Line
+	6575 2275 6575 3050
+Text GLabel 9125 1475 2    50   Output ~ 0
+SB_A
+Wire Wire Line
+	8425 1275 10175 1275
+Connection ~ 9025 1475
+Wire Wire Line
+	9125 1475 9025 1475
+Connection ~ 9025 2175
+Wire Wire Line
+	9025 2175 9125 2175
+Text GLabel 9125 2175 2    50   Output ~ 0
+SA_A
+Wire Wire Line
+	8425 2175 9025 2175
+Wire Wire Line
+	9025 1975 9025 2175
+Wire Wire Line
+	10175 1275 10175 3050
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 64021071
+P 5875 1475
+F 0 "#PWR?" H 5875 1275 50  0001 C CNN
+F 1 "GNDPWR" H 5879 1321 50  0000 C CNN
+F 2 "" H 5875 1425 50  0001 C CNN
+F 3 "" H 5875 1425 50  0001 C CNN
+	1    5875 1475
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 6402106B
+P 10175 3050
+F 0 "#PWR?" H 10175 2850 50  0001 C CNN
+F 1 "GNDPWR" H 10179 2896 50  0000 C CNN
+F 2 "" H 10175 3000 50  0001 C CNN
+F 3 "" H 10175 3000 50  0001 C CNN
+	1    10175 3050
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	9425 1875 8475 1875
+Connection ~ 9425 1875
+Wire Wire Line
+	9775 2225 9775 1875
+Wire Wire Line
+	9425 3050 9425 2475
+Wire Wire Line
+	9775 3050 9775 2525
+Wire Wire Line
+	9775 1875 9425 1875
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 6402105E
+P 9775 3050
+F 0 "#PWR?" H 9775 2850 50  0001 C CNN
+F 1 "GNDPWR" H 9779 2896 50  0000 C CNN
+F 2 "" H 9775 3000 50  0001 C CNN
+F 3 "" H 9775 3000 50  0001 C CNN
+	1    9775 3050
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 64021058
+P 9425 3050
+F 0 "#PWR?" H 9425 2850 50  0001 C CNN
+F 1 "GNDPWR" H 9429 2896 50  0000 C CNN
+F 2 "" H 9425 3000 50  0001 C CNN
+F 3 "" H 9425 3000 50  0001 C CNN
+	1    9425 3050
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	5625 2675 5625 3050
+Wire Wire Line
+	5625 1975 5625 2375
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 64021031
+P 6575 3050
+F 0 "#PWR?" H 6575 2850 50  0001 C CNN
+F 1 "GNDPWR" H 6579 2896 50  0000 C CNN
+F 2 "" H 6575 3000 50  0001 C CNN
+F 3 "" H 6575 3000 50  0001 C CNN
+	1    6575 3050
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 6402101F
+P 5625 3050
+F 0 "#PWR?" H 5625 2850 50  0001 C CNN
+F 1 "GNDPWR" H 5629 2896 50  0000 C CNN
+F 2 "" H 5625 3000 50  0001 C CNN
+F 3 "" H 5625 3000 50  0001 C CNN
+	1    5625 3050
+	-1   0    0    -1  
+$EndComp
+Text GLabel 6975 2075 0    50   Input ~ 0
+PHASE_A
+Text GLabel 6975 1675 0    50   Input ~ 0
+PWM_A
+NoConn ~ 8425 2475
+Wire Wire Line
+	9025 2375 9125 2375
+Wire Wire Line
+	8725 2375 8625 2375
+$Comp
+L Device:D D?
+U 1 1 64020FB8
+P 8875 2375
+F 0 "D?" H 8875 2275 50  0000 C CNN
+F 1 "CMS15" H 8875 2200 50  0000 C CNN
+F 2 "Diode_SMD:D_MELF" H 8875 2375 50  0001 C CNN
+F 3 "~" H 8875 2375 50  0001 C CNN
+	1    8875 2375
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8475 2275 8425 2275
+Text GLabel 8475 2275 2    50   Output ~ 0
+GLA_A
+Text GLabel 8525 2075 2    50   Output ~ 0
+GHA_A
+Text GLabel 8475 1575 2    50   Output ~ 0
+GHB_A
+Text GLabel 8475 1375 2    50   Output ~ 0
+GLB_A
+Connection ~ 8475 1875
+Wire Wire Line
+	8475 1875 8425 1875
+Wire Wire Line
+	8425 1775 8475 1775
+Wire Wire Line
+	9025 1475 8425 1475
+Wire Wire Line
+	9025 1675 9025 1475
+Wire Wire Line
+	8725 1675 8425 1675
+Wire Wire Line
+	8425 1575 8475 1575
+Wire Wire Line
+	8475 1375 8425 1375
+NoConn ~ 7025 2175
+Wire Wire Line
+	7025 2275 6575 2275
+Text Notes 7475 2575 2    50   ~ 0
+Bootstrap
+$Comp
+L Connector:TestPoint TP?
+U 1 1 5FF12439
+P 700 1700
+F 0 "TP?" H 758 1818 50  0000 L CNN
+F 1 "GNDPWR" H 758 1727 50  0000 L CNN
+F 2 "ふっと:Test Point" H 900 1700 50  0001 C CNN
+F 3 "~" H 900 1700 50  0001 C CNN
+	1    700  1700
+	1    0    0    -1  
+$EndComp
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 615BE90C
+P 13900 2625
+F 0 "R?" V 14150 2775 60  0000 C CNN
+F 1 "RFN2LAM6STR" V 14350 2475 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 14006 2716 60  0001 C CNN
+F 3 "" H 13800 2625 60  0000 C CNN
+	1    13900 2625
+	0    -1   1    0   
+$EndComp
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 615BE92B
+P 13250 1500
+F 0 "R?" V 13225 1600 50  0000 C CNN
+F 1 "RFN2LAM6STR" V 13075 1475 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 13356 1591 60  0001 C CNN
+F 3 "https://docs.rs-online.com/9e8e/0900766b81674777.pdf" H 13150 1500 60  0001 C CNN
+	1    13250 1500
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	9425 1875 9425 2275
+$Comp
+L Device:C C?
+U 1 1 64020FA0
+P 9775 2375
+F 0 "C?" H 9675 2475 50  0000 L CNN
+F 1 "0.1u 63V" H 9575 2275 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 9813 2225 50  0001 C CNN
+F 3 "~" H 9775 2375 50  0001 C CNN
+	1    9775 2375
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:CP1_Small C?
+U 1 1 5FFE376D
+P 9425 2375
+F 0 "C?" H 9625 2250 50  0000 L CNN
+F 1 "22u 63V" H 9450 2175 50  0000 L CNN
+F 2 "ふっと:Capacitor 63V 22u" H 9425 2375 50  0001 C CNN
+F 3 "~" H 9425 2375 50  0001 C CNN
+	1    9425 2375
+	-1   0    0    -1  
+$EndComp
+Connection ~ 12200 3025
+Wire Wire Line
+	12200 3025 13000 3025
+Wire Wire Line
+	13000 2675 13000 3025
+Connection ~ 13000 2675
+Connection ~ 13000 3025
+Wire Wire Line
+	13000 3025 13200 3025
+$Comp
+L Connector:TestPoint TP?
+U 1 1 5FAE47D4
+P 700 1125
+F 0 "TP?" H 758 1243 50  0000 L CNN
+F 1 "BATT" H 750 1125 50  0000 L CNN
+F 2 "ふっと:Test Point" H 900 1125 50  0001 C CNN
+F 3 "~" H 900 1125 50  0001 C CNN
+	1    700  1125
+	1    0    0    -1  
+$EndComp
+Text GLabel 1575 6025 0    50   Input ~ 0
+3
+Text GLabel 1575 6125 0    50   Input ~ 0
+6
+Wire Wire Line
+	1575 6125 1675 6125
+Wire Wire Line
+	1575 6025 1675 6025
+Wire Wire Line
+	3175 5625 3650 5625
+Connection ~ 3650 6525
+Wire Wire Line
+	3175 6525 3650 6525
+$Comp
+L 64PWM-rescue:SI8640EC-B-IS1-digital_Isolator U?
+U 1 1 5F972513
+P 1675 5825
+F 0 "U?" H 2425 6175 60  0000 C CNN
+F 1 "SI8640EC-B-IS1" H 2425 6075 60  0000 C CNN
+F 2 "ふっと:SI8640EC-B-IS1" H 2875 6065 60  0001 C CNN
+F 3 "" H 1675 5825 60  0000 C CNN
+	1    1675 5825
+	1    0    0    -1  
+$EndComp
+Text GLabel 3225 6025 2    50   Output ~ 0
+PWM_A
+Text GLabel 3225 6125 2    50   Output ~ 0
+PHASE_A
+NoConn ~ 1675 6425
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 610EE703
+P 3650 6625
+F 0 "#PWR?" H 3650 6425 50  0001 C CNN
+F 1 "GNDPWR" H 3654 6471 50  0000 C CNN
+F 2 "" H 3650 6575 50  0001 C CNN
+F 3 "" H 3650 6575 50  0001 C CNN
+	1    3650 6625
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3175 5925 3650 5925
+Wire Wire Line
+	3650 5925 3650 6525
+Wire Wire Line
+	3175 5625 3175 5825
+$Comp
+L power:GND #PWR?
+U 1 1 5FA2A92E
+P 1275 6575
+AR Path="/5F0EAF7B/5FA2A92E" Ref="#PWR?"  Part="1" 
+AR Path="/5FA2A92E" Ref="#PWR01"  Part="1" 
+AR Path="/646793A7/5FA2A92E" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 1275 6325 50  0001 C CNN
+F 1 "GND" H 1280 6402 50  0000 C CNN
+F 2 "" H 1275 6575 50  0001 C CNN
+F 3 "" H 1275 6575 50  0001 C CNN
+	1    1275 6575
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR?
+U 1 1 5FFE60E9
+P 1675 5475
+F 0 "#PWR?" H 1675 5325 50  0001 C CNN
+F 1 "+5V" H 1690 5648 50  0000 C CNN
+F 2 "" H 1675 5475 50  0001 C CNN
+F 3 "" H 1675 5475 50  0001 C CNN
+	1    1675 5475
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 635C77E0
+P 1275 5775
+F 0 "C?" H 1450 5750 50  0000 L CNN
+F 1 "0.1u " H 1350 5675 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 1313 5625 50  0001 C CNN
+F 3 "~" H 1275 5775 50  0001 C CNN
+	1    1275 5775
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	1275 5925 1275 6525
+Wire Wire Line
+	3175 6025 3225 6025
+Wire Wire Line
+	3175 6125 3225 6125
+Text Notes 2025 6825 0    50   ~ 0
+Digital_Isolator
+Wire Wire Line
+	1275 6575 1275 6525
+Connection ~ 1275 6525
+Wire Wire Line
+	3650 6525 3650 6625
+Wire Wire Line
+	10925 3025 11900 3025
+Wire Wire Line
+	6650 2375 6650 2475
+$Comp
+L Device:C C?
+U 1 1 6065C552
+P 8875 1675
+F 0 "C?" V 8900 1450 50  0000 C CNN
+F 1 "3.3u 63V" V 8825 1350 50  0000 C CNN
+F 2 "Capacitor_SMD:C_1210_3225Metric" H 8913 1525 50  0001 C CNN
+F 3 "~" H 8875 1675 50  0001 C CNN
+	1    8875 1675
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 60897875
+P 8875 1975
+F 0 "C?" V 8900 1725 50  0000 C CNN
+F 1 "3.3u 63V" V 8825 1625 50  0000 C CNN
+F 2 "Capacitor_SMD:C_1210_3225Metric" H 8913 1825 50  0001 C CNN
+F 3 "~" H 8875 1975 50  0001 C CNN
+	1    8875 1975
+	0    -1   -1   0   
+$EndComp
+Text Notes 1050 4650 0    197  ~ 39
+DCDC_Converter
+Connection ~ 4075 3500
+Wire Wire Line
+	2875 2775 2875 2725
+Wire Wire Line
+	3075 2900 3075 3200
+Connection ~ 3075 2900
+Wire Wire Line
+	2575 2900 3075 2900
+Wire Wire Line
+	2575 3200 2575 3575
+Wire Wire Line
+	4075 2500 4075 3500
+Wire Wire Line
+	2150 2500 4075 2500
+Wire Wire Line
+	2150 2900 2150 2500
+$Comp
+L Device:C C?
+U 1 1 6476764D
+P 2150 3050
+AR Path="/62C2CE4F/6476764D" Ref="C?"  Part="1" 
+AR Path="/6476764D" Ref="C4"  Part="1" 
+AR Path="/624D0384/6476764D" Ref="C?"  Part="1" 
+AR Path="/646E8716/6476764D" Ref="C?"  Part="1" 
+AR Path="/646793A7/6476764D" Ref="C?"  Part="1" 
+F 0 "C?" H 1950 3000 50  0000 L CNN
+F 1 "220p" H 1900 3075 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder" H 2188 2900 50  0001 C CNN
+F 3 "~" H 2150 3050 50  0001 C CNN
+	1    2150 3050
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3075 3200 3075 3575
+Connection ~ 3075 3200
+Wire Wire Line
+	3350 3200 3075 3200
+$Comp
+L Device:CP C?
+U 1 1 64767659
+P 1225 3425
+AR Path="/646E8716/64767659" Ref="C?"  Part="1" 
+AR Path="/64767659" Ref="C1"  Part="1" 
+AR Path="/646793A7/64767659" Ref="C?"  Part="1" 
+F 0 "C?" H 950 3475 50  0000 L CNN
+F 1 "330u" H 925 3400 50  0000 L CNN
+F 2 "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" H 1263 3275 50  0001 C CNN
+F 3 "~" H 1225 3425 50  0001 C CNN
+	1    1225 3425
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 64767675
+P 2150 3425
+AR Path="/62C2CE4F/64767675" Ref="C?"  Part="1" 
+AR Path="/64767675" Ref="C5"  Part="1" 
+AR Path="/624D0384/64767675" Ref="C?"  Part="1" 
+AR Path="/646E8716/64767675" Ref="C?"  Part="1" 
+AR Path="/646793A7/64767675" Ref="C?"  Part="1" 
+F 0 "C?" H 1950 3375 50  0000 L CNN
+F 1 "4.7u" H 1900 3450 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder" H 2188 3275 50  0001 C CNN
+F 3 "~" H 2150 3425 50  0001 C CNN
+	1    2150 3425
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3075 2900 3175 2900
+Wire Wire Line
+	3075 2775 3075 2900
+Wire Wire Line
+	1575 3575 2150 3575
+Connection ~ 1575 3575
+Wire Wire Line
+	1575 3275 1700 3275
+Connection ~ 1575 3275
+$Comp
+L Device:C C?
+U 1 1 64767681
+P 1575 3425
+AR Path="/62C2CE4F/64767681" Ref="C?"  Part="1" 
+AR Path="/64767681" Ref="C3"  Part="1" 
+AR Path="/624D0384/64767681" Ref="C?"  Part="1" 
+AR Path="/646E8716/64767681" Ref="C?"  Part="1" 
+AR Path="/646793A7/64767681" Ref="C?"  Part="1" 
+F 0 "C?" H 1375 3375 50  0000 L CNN
+F 1 "4.7u" H 1325 3450 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1206_3216Metric_Pad1.33x1.80mm_HandSolder" H 1613 3275 50  0001 C CNN
+F 3 "~" H 1575 3425 50  0001 C CNN
+	1    1575 3425
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1225 3575 1575 3575
+Wire Wire Line
+	1225 3275 1575 3275
+Wire Wire Line
+	3775 2900 3950 2900
+Wire Wire Line
+	3950 2900 3950 2925
+$Comp
+L power:GND #PWR?
+U 1 1 6476768B
+P 3950 2925
+AR Path="/62C2CE4F/6476768B" Ref="#PWR?"  Part="1" 
+AR Path="/6476768B" Ref="#PWR012"  Part="1" 
+AR Path="/624D0384/6476768B" Ref="#PWR?"  Part="1" 
+AR Path="/646E8716/6476768B" Ref="#PWR?"  Part="1" 
+AR Path="/646793A7/6476768B" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 3950 2675 50  0001 C CNN
+F 1 "GND" H 3955 2752 50  0000 C CNN
+F 2 "" H 3950 2925 50  0001 C CNN
+F 3 "" H 3950 2925 50  0001 C CNN
+	1    3950 2925
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2150 3275 2150 3200
+Connection ~ 2150 3275
+Wire Wire Line
+	2150 3275 2000 3275
+$Comp
+L Device:C C?
+U 1 1 64767694
+P 2575 3050
+AR Path="/62C2CE4F/64767694" Ref="C?"  Part="1" 
+AR Path="/64767694" Ref="C6"  Part="1" 
+AR Path="/624D0384/64767694" Ref="C?"  Part="1" 
+AR Path="/646E8716/64767694" Ref="C?"  Part="1" 
+AR Path="/646793A7/64767694" Ref="C?"  Part="1" 
+F 0 "C?" H 2375 3000 50  0000 L CNN
+F 1 "220p" H 2325 3075 50  0000 L CNN
+F 2 "Capacitor_SMD:C_1812_4532Metric_Pad1.57x3.40mm_HandSolder" H 2613 2900 50  0001 C CNN
+F 3 "~" H 2575 3050 50  0001 C CNN
+	1    2575 3050
+	1    0    0    -1  
+$EndComp
+Connection ~ 2150 3575
+$Comp
+L Device:L L?
+U 1 1 6476769B
+P 1850 3275
+AR Path="/646E8716/6476769B" Ref="L?"  Part="1" 
+AR Path="/6476769B" Ref="L1"  Part="1" 
+AR Path="/646793A7/6476769B" Ref="L?"  Part="1" 
+F 0 "L?" V 2040 3275 50  0000 C CNN
+F 1 "100uH" V 1949 3275 50  0000 C CNN
+F 2 "Inductor_SMD:L_Taiyo-Yuden_NR-10050_9.8x10.0mm" H 1850 3275 50  0001 C CNN
+F 3 "~" H 1850 3275 50  0001 C CNN
+	1    1850 3275
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	2150 3275 2675 3275
+Connection ~ 3075 2775
+$Comp
+L power:GND #PWR?
+U 1 1 647676A3
+P 4075 4000
+AR Path="/62C2CE4F/647676A3" Ref="#PWR?"  Part="1" 
+AR Path="/647676A3" Ref="#PWR013"  Part="1" 
+AR Path="/624D0384/647676A3" Ref="#PWR?"  Part="1" 
+AR Path="/646E8716/647676A3" Ref="#PWR?"  Part="1" 
+AR Path="/646793A7/647676A3" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 4075 3750 50  0001 C CNN
+F 1 "GND" H 4080 3827 50  0000 C CNN
+F 2 "" H 4075 4000 50  0001 C CNN
+F 3 "" H 4075 4000 50  0001 C CNN
+	1    4075 4000
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:+5V #PWR?
+U 1 1 647676A9
+P 3075 2725
+AR Path="/646E8716/647676A9" Ref="#PWR?"  Part="1" 
+AR Path="/647676A9" Ref="#PWR07"  Part="1" 
+AR Path="/646793A7/647676A9" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 3075 2575 50  0001 C CNN
+F 1 "+5V" H 3090 2898 50  0000 C CNN
+F 2 "" H 3075 2725 50  0001 C CNN
+F 3 "" H 3075 2725 50  0001 C CNN
+	1    3075 2725
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 647676B5
+P 3325 2900
+AR Path="/6286B2B0/647676B5" Ref="R?"  Part="1" 
+AR Path="/647676B5" Ref="R1"  Part="1" 
+AR Path="/624D0384/647676B5" Ref="R?"  Part="1" 
+AR Path="/646E8716/647676B5" Ref="R?"  Part="1" 
+AR Path="/646793A7/647676B5" Ref="R?"  Part="1" 
+F 0 "R?" V 3225 2850 50  0000 C CNN
+F 1 "1k" V 3225 3000 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3255 2900 50  0001 C CNN
+F 3 "~" H 3325 2900 50  0001 C CNN
+	1    3325 2900
+	0    1    1    0   
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 647676BB
+P 3625 2900
+AR Path="/6286B2B0/647676BB" Ref="D?"  Part="1" 
+AR Path="/647676BB" Ref="D2"  Part="1" 
+AR Path="/624D0384/647676BB" Ref="D?"  Part="1" 
+AR Path="/646E8716/647676BB" Ref="D?"  Part="1" 
+AR Path="/646793A7/647676BB" Ref="D?"  Part="1" 
+F 0 "D?" H 3675 3050 50  0000 R CNN
+F 1 "LED" H 3575 3050 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 3625 2900 50  0001 C CNN
+F 3 "~" H 3625 2900 50  0001 C CNN
+	1    3625 2900
+	-1   0    0    1   
+$EndComp
+$Comp
+L pawamiMD-rescue:TRACO-TMR4-4811WI-DCDC U?
+U 1 1 647676C1
+P 2825 4125
+AR Path="/646E8716/647676C1" Ref="U?"  Part="1" 
+AR Path="/647676C1" Ref="U2"  Part="1" 
+AR Path="/646793A7/647676C1" Ref="U?"  Part="1" 
+F 0 "U?" H 2650 4175 50  0000 L CNN
+F 1 "TRACO-TMR4-4811WI" H 2500 4100 50  0000 L CNN
+F 2 "ふっと:TRACOPower" H 2825 4125 50  0001 C CNN
+F 3 "" H 2825 4125 50  0001 C CNN
+	1    2825 4125
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2675 3575 2675 3275
+Wire Wire Line
+	2575 3575 2150 3575
+NoConn ~ 2775 3575
+NoConn ~ 2975 3575
+NoConn ~ 3275 3575
+Wire Wire Line
+	3075 2725 3075 2775
+Wire Wire Line
+	3175 3575 3175 3500
+Wire Wire Line
+	4075 3500 4075 3775
+Wire Wire Line
+	3075 2775 2875 2775
+$Comp
+L power:PWR_FLAG #FLG?
+U 1 1 647676D0
+P 2875 2725
+AR Path="/62C2CE4F/647676D0" Ref="#FLG?"  Part="1" 
+AR Path="/647676D0" Ref="#FLG03"  Part="1" 
+AR Path="/624D0384/647676D0" Ref="#FLG?"  Part="1" 
+AR Path="/646E8716/647676D0" Ref="#FLG?"  Part="1" 
+AR Path="/646793A7/647676D0" Ref="#FLG?"  Part="1" 
+F 0 "#FLG?" H 2875 2800 50  0001 C CNN
+F 1 "PWR_FLAG" H 3025 2875 50  0000 C CNN
+F 2 "" H 2875 2725 50  0001 C CNN
+F 3 "~" H 2875 2725 50  0001 C CNN
+	1    2875 2725
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:CP C?
+U 1 1 647676D7
+P 3350 3350
+AR Path="/646E8716/647676D7" Ref="C?"  Part="1" 
+AR Path="/647676D7" Ref="C7"  Part="1" 
+AR Path="/646793A7/647676D7" Ref="C?"  Part="1" 
+F 0 "C?" H 3468 3396 50  0000 L CNN
+F 1 "100u" H 3468 3305 50  0000 L CNN
+F 2 "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" H 3388 3200 50  0001 C CNN
+F 3 "~" H 3350 3350 50  0001 C CNN
+	1    3350 3350
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3175 3500 3350 3500
+Connection ~ 3350 3500
+Wire Wire Line
+	3350 3500 4075 3500
+Connection ~ 1225 3275
+Wire Wire Line
+	1225 3275 1225 3150
+Text GLabel 1225 3150 0    50   Input ~ 0
+Battery+
+Text GLabel 1225 4000 0    50   Input ~ 0
+Battery-
+Connection ~ 1225 3575
+Wire Wire Line
+	1225 3575 1225 4000
+$Comp
+L power:PWR_FLAG #FLG?
+U 1 1 647676F5
+P 4475 3775
+AR Path="/646E8716/647676F5" Ref="#FLG?"  Part="1" 
+AR Path="/647676F5" Ref="#FLG04"  Part="1" 
+AR Path="/646793A7/647676F5" Ref="#FLG?"  Part="1" 
+F 0 "#FLG?" H 4475 3850 50  0001 C CNN
+F 1 "PWR_FLAG" H 4475 3948 50  0000 C CNN
+F 2 "" H 4475 3775 50  0001 C CNN
+F 3 "~" H 4475 3775 50  0001 C CNN
+	1    4475 3775
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4475 3775 4075 3775
+Connection ~ 4075 3775
+Wire Wire Line
+	4075 3775 4075 4000
+$Comp
+L Connector_Generic:Conn_01x02 J?
+U 1 1 647676FE
+P 1575 1250
+AR Path="/646E8716/647676FE" Ref="J?"  Part="1" 
+AR Path="/647676FE" Ref="J1"  Part="1" 
+AR Path="/646793A7/647676FE" Ref="J?"  Part="1" 
+F 0 "J?" H 1655 1242 50  0000 L CNN
+F 1 "Lipo" H 1655 1151 50  0000 L CNN
+F 2 "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical" H 1575 1250 50  0001 C CNN
+F 3 "~" H 1575 1250 50  0001 C CNN
+	1    1575 1250
+	1    0    0    -1  
+$EndComp
+Text GLabel 1275 1250 0    50   Output ~ 0
+Battery+
+Text GLabel 1275 1350 0    50   Output ~ 0
+Battery-
+Wire Wire Line
+	1275 1250 1375 1250
+Wire Wire Line
+	1275 1350 1375 1350
+$Comp
+L power:+BATT #PWR?
+U 1 1 64767708
+P 1375 1025
+AR Path="/646E8716/64767708" Ref="#PWR?"  Part="1" 
+AR Path="/64767708" Ref="#PWR02"  Part="1" 
+AR Path="/646793A7/64767708" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 1375 875 50  0001 C CNN
+F 1 "+BATT" H 1390 1198 50  0000 C CNN
+F 2 "" H 1375 1025 50  0001 C CNN
+F 3 "" H 1375 1025 50  0001 C CNN
+	1    1375 1025
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 6476770E
+P 1375 1800
+AR Path="/646E8716/6476770E" Ref="#PWR?"  Part="1" 
+AR Path="/6476770E" Ref="#PWR03"  Part="1" 
+AR Path="/646793A7/6476770E" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 1375 1600 50  0001 C CNN
+F 1 "GNDPWR" H 1379 1646 50  0000 C CNN
+F 2 "" H 1375 1750 50  0001 C CNN
+F 3 "" H 1375 1750 50  0001 C CNN
+	1    1375 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG?
+U 1 1 64767714
+P 1700 1125
+AR Path="/646E8716/64767714" Ref="#FLG?"  Part="1" 
+AR Path="/64767714" Ref="#FLG01"  Part="1" 
+AR Path="/646793A7/64767714" Ref="#FLG?"  Part="1" 
+F 0 "#FLG?" H 1700 1200 50  0001 C CNN
+F 1 "PWR_FLAG" H 1700 1298 50  0000 C CNN
+F 2 "" H 1700 1125 50  0001 C CNN
+F 3 "~" H 1700 1125 50  0001 C CNN
+	1    1700 1125
+	1    0    0    -1  
+$EndComp
+$Comp
+L power:PWR_FLAG #FLG?
+U 1 1 6476771A
+P 1700 1700
+AR Path="/646E8716/6476771A" Ref="#FLG?"  Part="1" 
+AR Path="/6476771A" Ref="#FLG02"  Part="1" 
+AR Path="/646793A7/6476771A" Ref="#FLG?"  Part="1" 
+F 0 "#FLG?" H 1700 1775 50  0001 C CNN
+F 1 "PWR_FLAG" H 1700 1873 50  0000 C CNN
+F 2 "" H 1700 1700 50  0001 C CNN
+F 3 "~" H 1700 1700 50  0001 C CNN
+	1    1700 1700
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	1375 1025 1375 1125
+Connection ~ 1375 1250
+Connection ~ 1375 1350
+Wire Wire Line
+	1700 1700 1375 1700
+Connection ~ 1375 1700
+Wire Wire Line
+	1375 1700 1375 1800
+Wire Wire Line
+	1700 1125 1375 1125
+Connection ~ 1375 1125
+Wire Wire Line
+	1375 1125 1375 1250
+Wire Wire Line
+	700  1125 1375 1125
+Wire Wire Line
+	700  1700 1375 1700
+Wire Wire Line
+	1375 1350 1375 1700
+$Comp
+L Device:R R?
+U 1 1 615BE8CF
+P 11600 1625
+F 0 "R?" V 11800 1575 50  0000 L CNN
+F 1 "10" V 11700 1575 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11530 1625 50  0001 C CNN
+F 3 "~" H 11600 1625 50  0001 C CNN
+	1    11600 1625
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	1575 6325 1675 6325
+Wire Wire Line
+	1575 6225 1675 6225
+Text GLabel 1575 6325 0    50   Input ~ 0
+10
+Text GLabel 1575 6225 0    50   Input ~ 0
+7
+Text GLabel 3225 6325 2    50   Output ~ 0
+PHASE_B
+Text GLabel 3225 6225 2    50   Output ~ 0
+PWM_B
+Wire Wire Line
+	3175 6225 3225 6225
+Wire Wire Line
+	3175 6325 3225 6325
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 6048E737
+P 7725 3050
+F 0 "#PWR?" H 7725 2850 50  0001 C CNN
+F 1 "GNDPWR" H 7729 2896 50  0000 C CNN
+F 2 "" H 7725 3000 50  0001 C CNN
+F 3 "" H 7725 3000 50  0001 C CNN
+	1    7725 3050
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	7725 2975 7725 3050
+Text Notes 6700 3750 0    197  ~ 39
+Gate_driver_A
+$Comp
+L Motor:Motor_DC M?
+U 1 1 67AC6D2D
+P 13500 2275
+AR Path="/624D0384/67AC6D2D" Ref="M?"  Part="1" 
+AR Path="/67AC6D2D" Ref="M1"  Part="1" 
+AR Path="/646E8716/67AC6D2D" Ref="M?"  Part="1" 
+AR Path="/646793A7/67AC6D2D" Ref="M?"  Part="1" 
+F 0 "M?" V 13300 2200 50  0000 C CNN
+F 1 "Motor_L" V 13250 2225 50  0000 C CNN
+F 2 "ふっと:AMASS_XT60PW-M" H 13500 2185 50  0001 C CNN
+F 3 "~" H 13500 2185 50  0001 C CNN
+	1    13500 2275
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	3175 5625 3175 5475
+$Comp
+L power:+5V #PWR?
+U 1 1 691ECFDA
+P 3175 5475
+F 0 "#PWR?" H 3175 5325 50  0001 C CNN
+F 1 "+5V" H 3190 5648 50  0000 C CNN
+F 2 "" H 3175 5475 50  0001 C CNN
+F 3 "" H 3175 5475 50  0001 C CNN
+	1    3175 5475
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	2550 950  2550 1050
+$Comp
+L power:+5V #PWR?
+U 1 1 697733BA
+P 2550 950
+F 0 "#PWR?" H 2550 800 50  0001 C CNN
+F 1 "+5V" H 2565 1123 50  0000 C CNN
+F 2 "" H 2550 950 50  0001 C CNN
+F 3 "" H 2550 950 50  0001 C CNN
+	1    2550 950 
+	-1   0    0    -1  
+$EndComp
+Text GLabel 2450 1350 0    50   Output ~ 0
+7
+Text Notes 1950 1400 0    50   ~ 0
+motorBH
+Wire Wire Line
+	2450 1450 2550 1450
+Text GLabel 2450 1450 0    50   Output ~ 0
+10
+Text Notes 1950 1500 0    50   ~ 0
+B_PHASE
+Text Notes 1950 1300 0    50   ~ 0
+A_PHASE
+Text Notes 2275 1200 2    50   ~ 0
+motorAH
+Text GLabel 2450 1150 0    50   Output ~ 0
+3
+Text GLabel 2450 1250 0    50   Output ~ 0
+6
+Wire Wire Line
+	2450 1250 2550 1250
+Wire Wire Line
+	2450 1150 2550 1150
+$Comp
+L power:GND #PWR?
+U 1 1 69EC58E7
+P 2550 1925
+AR Path="/62C2CE4F/69EC58E7" Ref="#PWR?"  Part="1" 
+AR Path="/69EC58E7" Ref="#PWR06"  Part="1" 
+AR Path="/624D0384/69EC58E7" Ref="#PWR?"  Part="1" 
+AR Path="/646E8716/69EC58E7" Ref="#PWR?"  Part="1" 
+AR Path="/646793A7/69EC58E7" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 2550 1675 50  0001 C CNN
+F 1 "GND" H 2555 1752 50  0000 C CNN
+F 2 "" H 2550 1925 50  0001 C CNN
+F 3 "" H 2550 1925 50  0001 C CNN
+	1    2550 1925
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2550 1550 2550 1925
+Text Notes 1275 7350 0    197  ~ 39
+Digital_Isolator
+Text Notes 6700 7325 0    197  ~ 39
+Gate_driver_B
+Text Notes 12250 3725 0    197  ~ 39
+Bridge_A
+Text Notes 12550 7275 0    197  ~ 39
+Bridge_B
+$Comp
+L Device:C C?
+U 1 1 6ABBD32C
+P 5625 2525
+F 0 "C?" H 5740 2571 50  0000 L CNN
+F 1 "0.1u" H 5740 2480 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 5663 2375 50  0001 C CNN
+F 3 "~" H 5625 2525 50  0001 C CNN
+	1    5625 2525
+	1    0    0    -1  
+$EndComp
+NoConn ~ 8425 1175
+NoConn ~ 7025 1375
+NoConn ~ 7025 1475
+$Comp
+L Device:R R?
+U 1 1 649257BB
+P 6500 1575
+F 0 "R?" V 6550 1375 50  0000 L CNN
+F 1 "22k" V 6500 1500 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6430 1575 50  0001 C CNN
+F 3 "~" H 6500 1575 50  0001 C CNN
+	1    6500 1575
+	0    -1   -1   0   
+$EndComp
+Text GLabel 8550 2675 0    50   BiDi ~ 0
+VBBA
+Wire Wire Line
+	8550 2675 8625 2675
+Connection ~ 8625 2675
+Wire Wire Line
+	8625 2675 8625 2375
+Text GLabel 6275 1575 0    50   BiDi ~ 0
+VBBA
+Wire Wire Line
+	6275 1575 6350 1575
+$Comp
+L Device:C C?
+U 1 1 6582C1FE
+P 6800 2475
+F 0 "C?" V 6925 2475 50  0000 C CNN
+F 1 "3.3u63V" V 7000 2475 50  0000 C CNN
+F 2 "" H 6838 2325 50  0001 C CNN
+F 3 "~" H 6800 2475 50  0001 C CNN
+	1    6800 2475
+	0    1    1    0   
+$EndComp
+Text Notes 6050 1375 0    50   ~ 0
+6us
+Text Notes 9600 2575 0    50   ~ 0
+Decoupling
+Text Notes 8675 3000 0    50   ~ 0
+Decoupling
+Text Notes 5200 2675 0    50   ~ 0
+Decoupling
+Text Notes 6700 2775 0    50   ~ 0
+470n
+Text Notes 9600 2500 2    50   ~ 0
+Bootstrap
+Connection ~ 10925 3025
+$Comp
+L Device:C C?
+U 1 1 64C55683
+P 10925 2150
+F 0 "C?" H 11040 2196 50  0000 L CNN
+F 1 "0.1uF" H 11040 2105 50  0000 L CNN
+F 2 "" H 10963 2000 50  0001 C CNN
+F 3 "~" H 10925 2150 50  0001 C CNN
+	1    10925 2150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 64C55689
+P 10475 2150
+F 0 "C?" H 10590 2196 50  0000 L CNN
+F 1 "100uF" H 10590 2105 50  0000 L CNN
+F 2 "" H 10513 2000 50  0001 C CNN
+F 3 "~" H 10475 2150 50  0001 C CNN
+	1    10475 2150
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10925 2000 10925 1275
+Connection ~ 10925 1275
+Wire Wire Line
+	10925 1275 13000 1275
+Wire Wire Line
+	10475 2000 10475 1275
+Wire Wire Line
+	10925 2300 10925 3025
+Wire Wire Line
+	10475 2300 10475 3025
+Wire Wire Line
+	10475 3025 10925 3025
+Wire Wire Line
+	10475 1275 10925 1275
+Wire Wire Line
+	6650 1575 7025 1575
+Connection ~ 5625 1975
+Wire Wire Line
+	5625 1975 7025 1975
+Wire Wire Line
+	5625 1050 5625 1175
+Connection ~ 5625 1175
+Wire Wire Line
+	5625 1175 5625 1275
+$Comp
+L Device:R R?
+U 1 1 64CD0D98
+P 6500 1450
+F 0 "R?" V 6650 1400 50  0000 L CNN
+F 1 "100k" V 6575 1350 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6430 1450 50  0001 C CNN
+F 3 "~" H 6500 1450 50  0001 C CNN
+	1    6500 1450
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	5875 1475 5875 1450
+Wire Wire Line
+	5875 1450 6350 1450
+Wire Wire Line
+	6650 1450 6650 1275
+Connection ~ 6650 1275
+Connection ~ 3175 5625
+$Comp
+L power:+BATT #PWR?
+U 1 1 64020FC0
+P 9125 2375
+F 0 "#PWR?" H 9125 2225 50  0001 C CNN
+F 1 "+BATT" V 9175 2375 50  0000 C CNN
+F 2 "" H 9125 2375 50  0001 C CNN
+F 3 "" H 9125 2375 50  0001 C CNN
+	1    9125 2375
+	0    1    -1   0   
+$EndComp
+$Comp
+L power:+BATT #PWR?
+U 1 1 671E1D02
+P 3625 900
+AR Path="/646E8716/671E1D02" Ref="#PWR?"  Part="1" 
+AR Path="/671E1D02" Ref="#PWR09"  Part="1" 
+AR Path="/646793A7/671E1D02" Ref="#PWR?"  Part="1" 
+F 0 "#PWR?" H 3625 750 50  0001 C CNN
+F 1 "+BATT" H 3640 1073 50  0000 C CNN
+F 2 "" H 3625 900 50  0001 C CNN
+F 3 "" H 3625 900 50  0001 C CNN
+	1    3625 900 
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 67226D1A
+P 3625 1150
+F 0 "R?" H 3695 1196 50  0000 L CNN
+F 1 "R" H 3695 1105 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 3555 1150 50  0001 C CNN
+F 3 "~" H 3625 1150 50  0001 C CNN
+	1    3625 1150
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:LED D?
+U 1 1 67227651
+P 3625 1550
+F 0 "D?" V 3664 1432 50  0000 R CNN
+F 1 "LED" V 3573 1432 50  0000 R CNN
+F 2 "" H 3625 1550 50  0001 C CNN
+F 3 "~" H 3625 1550 50  0001 C CNN
+	1    3625 1550
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	3625 1000 3625 900 
+Wire Wire Line
+	3625 1300 3625 1400
+Wire Wire Line
+	3625 1700 3625 2075
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 672FA0B2
+P 3625 2075
+F 0 "#PWR?" H 3625 1875 50  0001 C CNN
+F 1 "GNDPWR" H 3629 1921 50  0000 C CNN
+F 2 "" H 3625 2025 50  0001 C CNN
+F 3 "" H 3625 2025 50  0001 C CNN
+	1    3625 2075
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Connector_Generic:Conn_01x06 J?
+U 1 1 6740B5E2
+P 2750 1250
+F 0 "J?" H 2830 1242 50  0000 L CNN
+F 1 "Conn_01x06" H 2830 1151 50  0000 L CNN
+F 2 "" H 2750 1250 50  0001 C CNN
+F 3 "~" H 2750 1250 50  0001 C CNN
+	1    2750 1250
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2450 1350 2550 1350
+Wire Wire Line
+	6975 1675 7025 1675
+Wire Wire Line
+	6975 2075 7025 2075
+$Comp
+L Device:R R?
+U 1 1 686396EE
+P 11600 2575
+F 0 "R?" V 11800 2525 50  0000 L CNN
+F 1 "10" V 11700 2525 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11530 2575 50  0001 C CNN
+F 3 "~" H 11600 2575 50  0001 C CNN
+	1    11600 2575
+	0    1    -1   0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 686D724C
+P 15500 1625
+F 0 "R?" V 15700 1575 50  0000 L CNN
+F 1 "10" V 15600 1575 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15430 1625 50  0001 C CNN
+F 3 "~" H 15500 1625 50  0001 C CNN
+	1    15500 1625
+	0    1    -1   0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 68774F24
+P 15500 2575
+F 0 "R?" V 15700 2525 50  0000 L CNN
+F 1 "10" V 15600 2525 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15430 2575 50  0001 C CNN
+F 3 "~" H 15500 2575 50  0001 C CNN
+	1    15500 2575
+	0    1    -1   0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 68812C13
+P 11900 2775
+F 0 "R?" H 11970 2821 50  0000 L CNN
+F 1 "10k" H 11970 2730 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11830 2775 50  0001 C CNN
+F 3 "~" H 11900 2775 50  0001 C CNN
+	1    11900 2775
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 688B064B
+P 15200 1825
+F 0 "R?" H 15270 1871 50  0000 L CNN
+F 1 "10k" H 15270 1780 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15130 1825 50  0001 C CNN
+F 3 "~" H 15200 1825 50  0001 C CNN
+	1    15200 1825
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 6894E370
+P 15200 2775
+F 0 "R?" H 15270 2821 50  0000 L CNN
+F 1 "10k" H 15270 2730 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15130 2775 50  0001 C CNN
+F 3 "~" H 15200 2775 50  0001 C CNN
+	1    15200 2775
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	6650 1275 6200 1275
+Wire Wire Line
+	5625 1175 7025 1175
+Wire Wire Line
+	5625 1875 7025 1875
+Connection ~ 5625 1875
+Wire Wire Line
+	5625 1875 5625 1975
+Wire Wire Line
+	5625 1775 7025 1775
+Connection ~ 5625 1775
+Wire Wire Line
+	5625 1775 5625 1875
+Wire Wire Line
+	5625 1275 6000 1275
+Connection ~ 5625 1275
+Wire Wire Line
+	5625 1275 5625 1775
+Wire Wire Line
+	8425 5475 8475 5475
+Wire Wire Line
+	8425 5375 8725 5375
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D9424
+P 8625 6450
+F 0 "#PWR?" H 8625 6250 50  0001 C CNN
+F 1 "GNDPWR" H 8629 6296 50  0000 C CNN
+F 2 "" H 8625 6400 50  0001 C CNN
+F 3 "" H 8625 6400 50  0001 C CNN
+	1    8625 6450
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	8625 6425 8625 6450
+Wire Wire Line
+	8625 5775 8425 5775
+Connection ~ 8625 5775
+Wire Wire Line
+	8625 6125 8625 6075
+$Comp
+L Device:C C?
+U 1 1 691D942E
+P 8625 6275
+F 0 "C?" H 8510 6229 50  0000 R CNN
+F 1 "0.1u 63V" H 8510 6320 50  0000 R CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 8663 6125 50  0001 C CNN
+F 3 "~" H 8625 6275 50  0001 C CNN
+	1    8625 6275
+	-1   0    0    1   
+$EndComp
+Connection ~ 9775 5275
+Wire Wire Line
+	9775 5275 9775 5225
+$Comp
+L Connector:TestPoint VREGB?
+U 1 1 691D9436
+P 9775 5225
+F 0 "VREGB?" H 9833 5343 50  0000 L CNN
+F 1 "bt" H 9825 5225 50  0000 L CNN
+F 2 "ふっと:Test Point" H 9975 5225 50  0001 C CNN
+F 3 "~" H 9975 5225 50  0001 C CNN
+	1    9775 5225
+	1    0    0    -1  
+$EndComp
+$Comp
+L Connector:TestPoint TP?
+U 1 1 691D943C
+P 5625 4450
+F 0 "TP?" H 5683 4568 50  0000 L CNN
+F 1 "V5_B" H 5675 4450 50  0000 L CNN
+F 2 "ふっと:Test Point" H 5825 4450 50  0001 C CNN
+F 3 "~" H 5825 4450 50  0001 C CNN
+	1    5625 4450
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:Jumper_NO_Small JP?
+U 1 1 691D9442
+P 6100 4675
+F 0 "JP?" H 5925 4625 50  0000 C CNN
+F 1 "Jumper_dead" H 6125 4550 50  0000 C CNN
+F 2 "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm" H 6100 4675 50  0001 C CNN
+F 3 "~" H 6100 4675 50  0001 C CNN
+	1    6100 4675
+	1    0    0    -1  
+$EndComp
+Text GLabel 11400 5975 0    50   Input ~ 0
+GLA_B
+Text GLabel 15700 5025 2    50   Input ~ 0
+GHB_B
+Text GLabel 15700 5975 2    50   Input ~ 0
+GLB_B
+Text GLabel 15750 5475 2    50   Input ~ 0
+SB_B
+Text GLabel 11400 5475 0    50   Input ~ 0
+SA_B
+Text GLabel 11400 5025 0    50   Input ~ 0
+GHA_B
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 691D944E
+P 14500 5625
+F 0 "U?" H 14500 6490 50  0000 C CNN
+F 1 "IRFS7730" H 14500 6399 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 14500 5625 50  0001 C CNN
+F 3 "" H 14500 5625 50  0001 C CNN
+	1    14500 5625
+	-1   0    0    -1  
+$EndComp
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 691D9454
+P 12600 5625
+F 0 "U?" H 12600 6490 50  0000 C CNN
+F 1 "IRFS7730" H 12600 6399 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 12600 5625 50  0001 C CNN
+F 3 "file:///C:/Users/User/Downloads/A3921-Datasheet.pdf" H 12600 5625 50  0001 C CNN
+	1    12600 5625
+	1    0    0    -1  
+$EndComp
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 691D945A
+P 14500 6575
+F 0 "U?" H 14500 7440 50  0000 C CNN
+F 1 "IRFS7730" H 14500 7349 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 14500 6575 50  0001 C CNN
+F 3 "" H 14500 6575 50  0001 C CNN
+	1    14500 6575
+	-1   0    0    -1  
+$EndComp
+$Comp
+L 64PWM-rescue:IRFS7730-FET-Rev.α_Atmega64-rescue U?
+U 1 1 691D9460
+P 12600 6575
+F 0 "U?" H 12600 7440 50  0000 C CNN
+F 1 "IRFS7730" H 12600 7349 50  0000 C CNN
+F 2 "つよつよFET:D2PAK-7PIN" H 12600 6575 50  0001 C CNN
+F 3 "" H 12600 6575 50  0001 C CNN
+	1    12600 6575
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14200 5975 14100 5975
+Wire Wire Line
+	14100 5975 14100 6075
+Wire Wire Line
+	14200 6075 14100 6075
+Connection ~ 14100 6075
+Wire Wire Line
+	14100 6075 14100 6425
+Wire Wire Line
+	14800 6075 14900 6075
+Wire Wire Line
+	14900 6175 14800 6175
+Wire Wire Line
+	14900 6275 14800 6275
+Wire Wire Line
+	14900 6425 14100 6425
+Connection ~ 14900 6175
+Wire Wire Line
+	14900 6175 14900 6275
+Connection ~ 14900 6275
+Wire Wire Line
+	14900 6275 14900 6425
+Wire Wire Line
+	14200 6175 14000 6175
+Wire Wire Line
+	14000 5025 14200 5025
+Wire Wire Line
+	14200 5125 14000 5125
+Connection ~ 14000 5125
+Wire Wire Line
+	14000 5125 14000 5025
+Wire Wire Line
+	14900 5125 14800 5125
+Wire Wire Line
+	14900 5225 14800 5225
+Wire Wire Line
+	14900 5325 14800 5325
+Wire Wire Line
+	14900 5475 14000 5475
+Connection ~ 14900 5225
+Wire Wire Line
+	14900 5225 14900 5325
+Connection ~ 14900 5325
+Wire Wire Line
+	14900 5325 14900 5475
+Connection ~ 14000 5475
+Wire Wire Line
+	14000 5475 14000 5250
+Wire Wire Line
+	14200 5225 14100 5225
+Wire Wire Line
+	14100 5225 14100 4800
+Wire Wire Line
+	13000 4675 13000 4800
+Wire Wire Line
+	13000 5225 12900 5225
+Wire Wire Line
+	12900 5025 13100 5025
+Wire Wire Line
+	13100 5025 13100 5125
+Wire Wire Line
+	13100 6175 12900 6175
+Wire Wire Line
+	12900 5975 13000 5975
+Wire Wire Line
+	13000 5975 13000 6075
+Wire Wire Line
+	13000 6075 12900 6075
+Wire Wire Line
+	12200 6075 12300 6075
+Wire Wire Line
+	12200 6175 12300 6175
+Wire Wire Line
+	12200 6275 12300 6275
+Connection ~ 12200 6175
+Wire Wire Line
+	12200 6175 12200 6275
+Connection ~ 12200 6275
+Wire Wire Line
+	12200 6275 12200 6425
+Connection ~ 14100 6425
+Wire Wire Line
+	13100 5475 12150 5475
+Wire Wire Line
+	12150 5475 12150 5325
+Wire Wire Line
+	12150 5125 12300 5125
+Connection ~ 13100 5475
+Wire Wire Line
+	12300 5225 12150 5225
+Connection ~ 12150 5225
+Wire Wire Line
+	12300 5325 12150 5325
+Connection ~ 12150 5325
+Wire Wire Line
+	12150 5325 12150 5225
+Wire Wire Line
+	13100 5125 12900 5125
+Connection ~ 13100 5125
+Wire Wire Line
+	13100 5125 13100 5250
+Wire Wire Line
+	13550 4625 13550 4675
+Wire Wire Line
+	13550 6475 13550 6425
+$Comp
+L power:+BATT #PWR?
+U 1 1 691D94A2
+P 13550 4625
+F 0 "#PWR?" H 13550 4475 50  0001 C CNN
+F 1 "+BATT" H 13565 4798 50  0000 C CNN
+F 2 "" H 13550 4625 50  0001 C CNN
+F 3 "" H 13550 4625 50  0001 C CNN
+	1    13550 4625
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 691D94A8
+P 11900 5225
+F 0 "R?" H 11970 5271 50  0000 L CNN
+F 1 "10k" H 11970 5180 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11830 5225 50  0001 C CNN
+F 3 "~" H 11900 5225 50  0001 C CNN
+	1    11900 5225
+	-1   0    0    -1  
+$EndComp
+Connection ~ 14900 6425
+Wire Wire Line
+	15200 6425 14900 6425
+Connection ~ 12150 5475
+Wire Wire Line
+	11450 5025 11400 5025
+Wire Wire Line
+	12200 6425 11900 6425
+Wire Wire Line
+	11450 5975 11400 5975
+Wire Wire Line
+	14900 5125 14900 5225
+Wire Wire Line
+	15750 5475 15200 5475
+Wire Wire Line
+	15350 5025 15200 5025
+Wire Wire Line
+	12150 5125 12150 5225
+Wire Wire Line
+	12150 5475 11900 5475
+Wire Wire Line
+	12300 5025 11900 5025
+Wire Wire Line
+	12200 6075 12200 6175
+Wire Wire Line
+	12300 5975 11900 5975
+Wire Wire Line
+	14900 6075 14900 6175
+Wire Wire Line
+	15350 5975 15200 5975
+Wire Wire Line
+	15200 5075 15200 5025
+Connection ~ 15200 5025
+Wire Wire Line
+	15200 5025 14800 5025
+Wire Wire Line
+	11900 5075 11900 5025
+Connection ~ 11900 5025
+Wire Wire Line
+	11900 5025 11750 5025
+Wire Wire Line
+	11900 5375 11900 5475
+Connection ~ 11900 5475
+Wire Wire Line
+	11900 5475 11400 5475
+Wire Wire Line
+	11900 6025 11900 5975
+Connection ~ 11900 5975
+Wire Wire Line
+	11900 5975 11750 5975
+Wire Wire Line
+	11900 6325 11900 6425
+Wire Wire Line
+	15200 6325 15200 6425
+Wire Wire Line
+	15200 6025 15200 5975
+Connection ~ 15200 5975
+Wire Wire Line
+	15200 5975 14800 5975
+Wire Wire Line
+	13100 5475 13100 5675
+Wire Wire Line
+	14000 5475 14000 5675
+Wire Wire Line
+	14100 4675 13550 4675
+Connection ~ 13550 4675
+Wire Wire Line
+	13550 4675 13000 4675
+Connection ~ 13550 6425
+Wire Wire Line
+	13550 6425 13200 6425
+Wire Wire Line
+	13800 5675 14000 5675
+Connection ~ 14000 5675
+Wire Wire Line
+	14000 5675 14000 5925
+Wire Wire Line
+	13300 5675 13100 5675
+Connection ~ 13100 5675
+Wire Wire Line
+	13100 5675 13100 5925
+Wire Wire Line
+	13900 5925 14000 5925
+Connection ~ 14000 5925
+Wire Wire Line
+	14000 5925 14000 6175
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 691D94DF
+P 13200 6025
+F 0 "R?" V 13500 6125 60  0000 C CNN
+F 1 "RFN2LAM6STR" V 13675 6125 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 13306 6116 60  0001 C CNN
+F 3 "" H 13100 6025 60  0000 C CNN
+	1    13200 6025
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	13200 5925 13100 5925
+Connection ~ 13100 5925
+Wire Wire Line
+	13100 5925 13100 6175
+Wire Wire Line
+	13200 6375 13200 6425
+Connection ~ 13200 6425
+Wire Wire Line
+	14100 6425 13900 6425
+Wire Wire Line
+	13900 6375 13900 6425
+Connection ~ 13900 6425
+Wire Wire Line
+	13900 6425 13550 6425
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 691D94EE
+P 13850 4900
+F 0 "R?" V 14050 5025 50  0000 C CNN
+F 1 "RFN2LAM6STR" V 14275 5050 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 13956 4991 60  0001 C CNN
+F 3 "" H 13750 4900 60  0000 C CNN
+	1    13850 4900
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	13250 4800 13000 4800
+Connection ~ 13000 4800
+Wire Wire Line
+	13000 4800 13000 5225
+Wire Wire Line
+	13850 4800 14100 4800
+Connection ~ 14100 4800
+Wire Wire Line
+	14100 4800 14100 4675
+Wire Wire Line
+	13850 5250 14000 5250
+Connection ~ 14000 5250
+Wire Wire Line
+	14000 5250 14000 5125
+Wire Wire Line
+	13250 5250 13100 5250
+Connection ~ 13100 5250
+Wire Wire Line
+	13100 5250 13100 5475
+Connection ~ 13000 4675
+Connection ~ 11900 6425
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D9502
+P 13550 6475
+F 0 "#PWR?" H 13550 6275 50  0001 C CNN
+F 1 "GNDPWR" H 13554 6321 50  0000 C CNN
+F 2 "" H 13550 6425 50  0001 C CNN
+F 3 "" H 13550 6425 50  0001 C CNN
+	1    13550 6475
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	15700 5025 15650 5025
+Wire Wire Line
+	15700 5975 15650 5975
+Connection ~ 14900 5475
+Wire Wire Line
+	15200 5375 15200 5475
+Connection ~ 15200 5475
+Wire Wire Line
+	15200 5475 14900 5475
+Wire Wire Line
+	6575 5675 6575 6450
+Text GLabel 9125 4875 2    50   Output ~ 0
+SB_B
+Wire Wire Line
+	8425 4675 10175 4675
+Connection ~ 9025 4875
+Wire Wire Line
+	9125 4875 9025 4875
+Connection ~ 9025 5575
+Wire Wire Line
+	9025 5575 9125 5575
+Text GLabel 9125 5575 2    50   Output ~ 0
+SA_B
+Wire Wire Line
+	8425 5575 9025 5575
+Wire Wire Line
+	9025 5375 9025 5575
+Wire Wire Line
+	10175 4675 10175 6450
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D951A
+P 5875 4875
+F 0 "#PWR?" H 5875 4675 50  0001 C CNN
+F 1 "GNDPWR" H 5879 4721 50  0000 C CNN
+F 2 "" H 5875 4825 50  0001 C CNN
+F 3 "" H 5875 4825 50  0001 C CNN
+	1    5875 4875
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D9520
+P 10175 6450
+F 0 "#PWR?" H 10175 6250 50  0001 C CNN
+F 1 "GNDPWR" H 10179 6296 50  0000 C CNN
+F 2 "" H 10175 6400 50  0001 C CNN
+F 3 "" H 10175 6400 50  0001 C CNN
+	1    10175 6450
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	9425 5275 8475 5275
+Connection ~ 9425 5275
+Wire Wire Line
+	9775 5625 9775 5275
+Wire Wire Line
+	9425 6450 9425 5875
+Wire Wire Line
+	9775 6450 9775 5925
+Wire Wire Line
+	9775 5275 9425 5275
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D952C
+P 9775 6450
+F 0 "#PWR?" H 9775 6250 50  0001 C CNN
+F 1 "GNDPWR" H 9779 6296 50  0000 C CNN
+F 2 "" H 9775 6400 50  0001 C CNN
+F 3 "" H 9775 6400 50  0001 C CNN
+	1    9775 6450
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D9532
+P 9425 6450
+F 0 "#PWR?" H 9425 6250 50  0001 C CNN
+F 1 "GNDPWR" H 9429 6296 50  0000 C CNN
+F 2 "" H 9425 6400 50  0001 C CNN
+F 3 "" H 9425 6400 50  0001 C CNN
+	1    9425 6450
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	5625 6075 5625 6450
+Wire Wire Line
+	5625 5375 5625 5775
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D953A
+P 6575 6450
+F 0 "#PWR?" H 6575 6250 50  0001 C CNN
+F 1 "GNDPWR" H 6579 6296 50  0000 C CNN
+F 2 "" H 6575 6400 50  0001 C CNN
+F 3 "" H 6575 6400 50  0001 C CNN
+	1    6575 6450
+	-1   0    0    -1  
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D9540
+P 5625 6450
+F 0 "#PWR?" H 5625 6250 50  0001 C CNN
+F 1 "GNDPWR" H 5629 6296 50  0000 C CNN
+F 2 "" H 5625 6400 50  0001 C CNN
+F 3 "" H 5625 6400 50  0001 C CNN
+	1    5625 6450
+	-1   0    0    -1  
+$EndComp
+Text GLabel 6975 5475 0    50   Input ~ 0
+PHASE_B
+Text GLabel 6975 5075 0    50   Input ~ 0
+PWM_B
+NoConn ~ 8425 5875
+Wire Wire Line
+	9025 5775 9125 5775
+Wire Wire Line
+	8725 5775 8625 5775
+$Comp
+L Device:D D?
+U 1 1 691D954B
+P 8875 5775
+F 0 "D?" H 8875 5675 50  0000 C CNN
+F 1 "CMS15" H 8875 5600 50  0000 C CNN
+F 2 "Diode_SMD:D_MELF" H 8875 5775 50  0001 C CNN
+F 3 "~" H 8875 5775 50  0001 C CNN
+	1    8875 5775
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	8475 5675 8425 5675
+Text GLabel 8475 5675 2    50   Output ~ 0
+GLA_B
+Text GLabel 8475 5475 2    50   Output ~ 0
+GHA_B
+Text GLabel 8475 4975 2    50   Output ~ 0
+GHB_B
+Text GLabel 8475 4775 2    50   Output ~ 0
+GLB_B
+Connection ~ 8475 5275
+Wire Wire Line
+	8475 5275 8425 5275
+Wire Wire Line
+	8475 5175 8475 5275
+Wire Wire Line
+	8425 5175 8475 5175
+Wire Wire Line
+	9025 4875 8425 4875
+Wire Wire Line
+	9025 5075 9025 4875
+Wire Wire Line
+	8725 5075 8425 5075
+Wire Wire Line
+	8425 4975 8475 4975
+Wire Wire Line
+	8475 4775 8425 4775
+NoConn ~ 7025 5575
+Wire Wire Line
+	7025 5675 6575 5675
+Text Notes 7475 5975 2    50   ~ 0
+Bootstrap
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 691D9562
+P 13900 6025
+F 0 "R?" V 14150 6175 60  0000 C CNN
+F 1 "RFN2LAM6STR" V 14350 5875 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 14006 6116 60  0001 C CNN
+F 3 "" H 13800 6025 60  0000 C CNN
+	1    13900 6025
+	0    -1   1    0   
+$EndComp
+$Comp
+L 64PWM-rescue:RFN2LAM6STR R?
+U 1 1 691D9568
+P 13250 4900
+F 0 "R?" V 13225 5000 50  0000 C CNN
+F 1 "RFN2LAM6STR" V 13075 4875 50  0000 C CNN
+F 2 "footprints:RFN2LAM6STR" H 13356 4991 60  0001 C CNN
+F 3 "https://docs.rs-online.com/9e8e/0900766b81674777.pdf" H 13150 4900 60  0001 C CNN
+	1    13250 4900
+	0    -1   1    0   
+$EndComp
+Wire Wire Line
+	9425 5275 9425 5675
+$Comp
+L Device:C C?
+U 1 1 691D956F
+P 9775 5775
+F 0 "C?" H 9675 5875 50  0000 L CNN
+F 1 "0.1u 63V" H 9575 5675 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 9813 5625 50  0001 C CNN
+F 3 "~" H 9775 5775 50  0001 C CNN
+	1    9775 5775
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:CP1_Small C?
+U 1 1 691D9575
+P 9425 5775
+F 0 "C?" H 9625 5650 50  0000 L CNN
+F 1 "22u 63V" H 9450 5575 50  0000 L CNN
+F 2 "ふっと:Capacitor 63V 22u" H 9425 5775 50  0001 C CNN
+F 3 "~" H 9425 5775 50  0001 C CNN
+	1    9425 5775
+	-1   0    0    -1  
+$EndComp
+Connection ~ 12200 6425
+Wire Wire Line
+	12200 6425 13000 6425
+Wire Wire Line
+	13000 6075 13000 6425
+Connection ~ 13000 6075
+Connection ~ 13000 6425
+Wire Wire Line
+	13000 6425 13200 6425
+Wire Wire Line
+	10925 6425 11900 6425
+Wire Wire Line
+	6650 5775 6650 5875
+$Comp
+L Device:C C?
+U 1 1 691D9594
+P 8875 5075
+F 0 "C?" V 8900 4850 50  0000 C CNN
+F 1 "3.3u 63V" V 8825 4750 50  0000 C CNN
+F 2 "Capacitor_SMD:C_1210_3225Metric" H 8913 4925 50  0001 C CNN
+F 3 "~" H 8875 5075 50  0001 C CNN
+	1    8875 5075
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 691D959A
+P 8875 5375
+F 0 "C?" V 8900 5125 50  0000 C CNN
+F 1 "3.3u 63V" V 8825 5025 50  0000 C CNN
+F 2 "Capacitor_SMD:C_1210_3225Metric" H 8913 5225 50  0001 C CNN
+F 3 "~" H 8875 5375 50  0001 C CNN
+	1    8875 5375
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 691D95A0
+P 11600 5025
+F 0 "R?" V 11800 4975 50  0000 L CNN
+F 1 "10" V 11700 4975 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11530 5025 50  0001 C CNN
+F 3 "~" H 11600 5025 50  0001 C CNN
+	1    11600 5025
+	0    1    -1   0   
+$EndComp
+$Comp
+L power:GNDPWR #PWR?
+U 1 1 691D95A6
+P 7725 6450
+F 0 "#PWR?" H 7725 6250 50  0001 C CNN
+F 1 "GNDPWR" H 7729 6296 50  0000 C CNN
+F 2 "" H 7725 6400 50  0001 C CNN
+F 3 "" H 7725 6400 50  0001 C CNN
+	1    7725 6450
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	7725 6375 7725 6450
+$Comp
+L Motor:Motor_DC M?
+U 1 1 691D95AD
+P 13500 5675
+AR Path="/624D0384/691D95AD" Ref="M?"  Part="1" 
+AR Path="/691D95AD" Ref="M2"  Part="1" 
+AR Path="/646E8716/691D95AD" Ref="M?"  Part="1" 
+AR Path="/646793A7/691D95AD" Ref="M?"  Part="1" 
+F 0 "M?" V 13300 5600 50  0000 C CNN
+F 1 "Motor_L" V 13250 5625 50  0000 C CNN
+F 2 "ふっと:AMASS_XT60PW-M" H 13500 5585 50  0001 C CNN
+F 3 "~" H 13500 5585 50  0001 C CNN
+	1    13500 5675
+	0    -1   -1   0   
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 691D95B3
+P 5625 5925
+F 0 "C?" H 5740 5971 50  0000 L CNN
+F 1 "0.1u" H 5740 5880 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 5663 5775 50  0001 C CNN
+F 3 "~" H 5625 5925 50  0001 C CNN
+	1    5625 5925
+	1    0    0    -1  
+$EndComp
+NoConn ~ 8425 4575
+NoConn ~ 7025 4775
+NoConn ~ 7025 4875
+$Comp
+L Device:R R?
+U 1 1 691D95BC
+P 6500 4975
+F 0 "R?" V 6550 4775 50  0000 L CNN
+F 1 "22k" V 6500 4900 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6430 4975 50  0001 C CNN
+F 3 "~" H 6500 4975 50  0001 C CNN
+	1    6500 4975
+	0    -1   -1   0   
+$EndComp
+Text GLabel 8550 6075 0    50   BiDi ~ 0
+VBBB
+Wire Wire Line
+	8550 6075 8625 6075
+Connection ~ 8625 6075
+Wire Wire Line
+	8625 6075 8625 5775
+Text GLabel 6275 4975 0    50   BiDi ~ 0
+VBBB
+Wire Wire Line
+	6275 4975 6350 4975
+Text Notes 6050 4775 0    50   ~ 0
+6us
+Text Notes 9600 5975 0    50   ~ 0
+Decoupling
+Text Notes 8675 6400 0    50   ~ 0
+Decoupling
+Text Notes 5200 6075 0    50   ~ 0
+Decoupling
+Text Notes 6700 6200 0    50   ~ 0
+470n
+Text Notes 9600 5900 2    50   ~ 0
+Bootstrap
+Connection ~ 10925 6425
+$Comp
+L Device:C C?
+U 1 1 691D95D7
+P 10925 5550
+F 0 "C?" H 11040 5596 50  0000 L CNN
+F 1 "0.1uF" H 11040 5505 50  0000 L CNN
+F 2 "" H 10963 5400 50  0001 C CNN
+F 3 "~" H 10925 5550 50  0001 C CNN
+	1    10925 5550
+	1    0    0    -1  
+$EndComp
+$Comp
+L Device:C C?
+U 1 1 691D95DD
+P 10475 5550
+F 0 "C?" H 10590 5596 50  0000 L CNN
+F 1 "100uF" H 10590 5505 50  0000 L CNN
+F 2 "" H 10513 5400 50  0001 C CNN
+F 3 "~" H 10475 5550 50  0001 C CNN
+	1    10475 5550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10925 5400 10925 4675
+Connection ~ 10925 4675
+Wire Wire Line
+	10925 4675 13000 4675
+Wire Wire Line
+	10475 5400 10475 4675
+Wire Wire Line
+	10925 5700 10925 6425
+Wire Wire Line
+	10475 5700 10475 6425
+Wire Wire Line
+	10475 6425 10925 6425
+Wire Wire Line
+	10475 4675 10925 4675
+Wire Wire Line
+	6650 4975 7025 4975
+Connection ~ 5625 5375
+Wire Wire Line
+	5625 5375 7025 5375
+Wire Wire Line
+	5625 4450 5625 4575
+Connection ~ 5625 4575
+Wire Wire Line
+	5625 4575 5625 4675
+$Comp
+L Device:R R?
+U 1 1 691D95F1
+P 6500 4850
+F 0 "R?" V 6650 4800 50  0000 L CNN
+F 1 "100k" V 6575 4750 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 6430 4850 50  0001 C CNN
+F 3 "~" H 6500 4850 50  0001 C CNN
+	1    6500 4850
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	5875 4875 5875 4850
+Wire Wire Line
+	5875 4850 6350 4850
+Wire Wire Line
+	6650 4850 6650 4675
+Connection ~ 6650 4675
+$Comp
+L power:+BATT #PWR?
+U 1 1 691D95FD
+P 9125 5775
+F 0 "#PWR?" H 9125 5625 50  0001 C CNN
+F 1 "+BATT" V 9175 5775 50  0000 C CNN
+F 2 "" H 9125 5775 50  0001 C CNN
+F 3 "" H 9125 5775 50  0001 C CNN
+	1    9125 5775
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	6975 5075 7025 5075
+Wire Wire Line
+	6975 5475 7025 5475
+$Comp
+L Device:R R?
+U 1 1 691D9605
+P 11600 5975
+F 0 "R?" V 11800 5925 50  0000 L CNN
+F 1 "10" V 11700 5925 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11530 5975 50  0001 C CNN
+F 3 "~" H 11600 5975 50  0001 C CNN
+	1    11600 5975
+	0    1    -1   0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 691D960B
+P 15500 5025
+F 0 "R?" V 15700 4975 50  0000 L CNN
+F 1 "10" V 15600 4975 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15430 5025 50  0001 C CNN
+F 3 "~" H 15500 5025 50  0001 C CNN
+	1    15500 5025
+	0    1    -1   0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 691D9611
+P 15500 5975
+F 0 "R?" V 15700 5925 50  0000 L CNN
+F 1 "10" V 15600 5925 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15430 5975 50  0001 C CNN
+F 3 "~" H 15500 5975 50  0001 C CNN
+	1    15500 5975
+	0    1    -1   0   
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 691D9617
+P 11900 6175
+F 0 "R?" H 11970 6221 50  0000 L CNN
+F 1 "10k" H 11970 6130 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 11830 6175 50  0001 C CNN
+F 3 "~" H 11900 6175 50  0001 C CNN
+	1    11900 6175
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 691D961D
+P 15200 5225
+F 0 "R?" H 15270 5271 50  0000 L CNN
+F 1 "10k" H 15270 5180 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15130 5225 50  0001 C CNN
+F 3 "~" H 15200 5225 50  0001 C CNN
+	1    15200 5225
+	-1   0    0    -1  
+$EndComp
+$Comp
+L Device:R R?
+U 1 1 691D9623
+P 15200 6175
+F 0 "R?" H 15270 6221 50  0000 L CNN
+F 1 "10k" H 15270 6130 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric" V 15130 6175 50  0001 C CNN
+F 3 "~" H 15200 6175 50  0001 C CNN
+	1    15200 6175
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	6650 4675 6200 4675
+Wire Wire Line
+	5625 4575 7025 4575
+Wire Wire Line
+	5625 5275 7025 5275
+Connection ~ 5625 5275
+Wire Wire Line
+	5625 5275 5625 5375
+Wire Wire Line
+	5625 5175 7025 5175
+Connection ~ 5625 5175
+Wire Wire Line
+	5625 5175 5625 5275
+Wire Wire Line
+	5625 4675 6000 4675
+Connection ~ 5625 4675
+Wire Wire Line
+	5625 4675 5625 5175
+Wire Wire Line
+	8475 1775 8475 1875
+$Comp
+L 64PWM-rescue:A3921-A3921 IC?
+U 1 1 64020F77
+P 8425 1175
+F 0 "IC?" H 9125 1440 50  0000 C CNN
+F 1 "A3921" H 9125 1349 50  0000 C CNN
+F 2 "ふっと:A3921" H 9675 1275 50  0001 L CNN
+F 3 "http://www.allegromicro.com/~/media/Files/Datasheets/A3921-Datasheet.ashx?la=en&hash=97529A83BF6543E7B2E0B23F3CD9C54723611927" H 9675 1175 50  0001 L CNN
+F 4 "Automotive Full Bridge MOSFET Driver" H 9675 1075 50  0001 L CNN "Description"
+F 5 "1.2" H 9675 975 50  0001 L CNN "Height"
+F 6 "Allegro Microsystems" H 9675 875 50  0001 L CNN "Manufacturer_Name"
+F 7 "A3921" H 9675 775 50  0001 L CNN "Manufacturer_Part_Number"
+F 8 "" H 9675 675 50  0001 L CNN "Arrow Part Number"
+F 9 "" H 9675 575 50  0001 L CNN "Arrow Price/Stock"
+F 10 "" H 9675 475 50  0001 L CNN "Mouser Part Number"
+F 11 "" H 9675 375 50  0001 L CNN "Mouser Price/Stock"
+	1    8425 1175
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	6650 2375 7025 2375
+Wire Wire Line
+	6950 2475 7025 2475
+$Comp
+L Device:C C?
+U 1 1 691D95CA
+P 6800 5875
+F 0 "C?" V 6925 5875 50  0000 C CNN
+F 1 "3.3u63V" V 7000 5875 50  0000 C CNN
+F 2 "" H 6838 5725 50  0001 C CNN
+F 3 "~" H 6800 5875 50  0001 C CNN
+	1    6800 5875
+	0    1    1    0   
+$EndComp
+$Comp
+L 64PWM-rescue:A3921-A3921 IC?
+U 1 1 691D9583
+P 8425 4575
+F 0 "IC?" H 9125 4840 50  0000 C CNN
+F 1 "A3921" H 9125 4749 50  0000 C CNN
+F 2 "ふっと:A3921" H 9675 4675 50  0001 L CNN
+F 3 "http://www.allegromicro.com/~/media/Files/Datasheets/A3921-Datasheet.ashx?la=en&hash=97529A83BF6543E7B2E0B23F3CD9C54723611927" H 9675 4575 50  0001 L CNN
+F 4 "Automotive Full Bridge MOSFET Driver" H 9675 4475 50  0001 L CNN "Description"
+F 5 "1.2" H 9675 4375 50  0001 L CNN "Height"
+F 6 "Allegro Microsystems" H 9675 4275 50  0001 L CNN "Manufacturer_Name"
+F 7 "A3921" H 9675 4175 50  0001 L CNN "Manufacturer_Part_Number"
+F 8 "" H 9675 4075 50  0001 L CNN "Arrow Part Number"
+F 9 "" H 9675 3975 50  0001 L CNN "Arrow Price/Stock"
+F 10 "" H 9675 3875 50  0001 L CNN "Mouser Part Number"
+F 11 "" H 9675 3775 50  0001 L CNN "Mouser Price/Stock"
+	1    8425 4575
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	6650 5775 7025 5775
+Wire Wire Line
+	6950 5875 7025 5875
+NoConn ~ 3175 6425
+Wire Wire Line
+	1675 5475 1675 5625
+Wire Wire Line
+	1275 5625 1675 5625
+Connection ~ 1675 5625
+Wire Wire Line
+	1675 5625 1675 5825
+Wire Wire Line
+	1275 6525 1675 6525
+Wire Wire Line
+	1275 5925 1675 5925
+Connection ~ 1275 5925
+$Comp
+L Device:C C?
+U 1 1 69CEAF78
+P 3650 5775
+F 0 "C?" H 3825 5750 50  0000 L CNN
+F 1 "0.1u " H 3725 5675 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric" H 3688 5625 50  0001 C CNN
+F 3 "~" H 3650 5775 50  0001 C CNN
+	1    3650 5775
+	-1   0    0    -1  
+$EndComp
+Connection ~ 3650 5925
+Wire Wire Line
+	6650 1275 7150 1275
+Wire Wire Line
+	6650 4675 7150 4675
+$EndSCHEMATC

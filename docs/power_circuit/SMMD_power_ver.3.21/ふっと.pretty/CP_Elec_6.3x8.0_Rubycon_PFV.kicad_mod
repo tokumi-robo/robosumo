@@ -1,0 +1,206 @@
+(footprint "CP_Elec_6.3x8.0_Rubycon_PFV"
+	(version 20240108)
+	(generator "pcbnew")
+	(generator_version "8.0")
+	(layer "F.Cu")
+	(descr "Rubycon PFV series conductive polymer hybrid aluminium electrolytic capacitor, SMD V-chip, can 6.3mm dia x 8.0mm, seating plate 6.6x6.6mm, terminal gap C=2.7mm, terminal length P=1.8mm. Land derived from the body dimensions with 0.45mm outer fillet. Pad 1 = + (anode).")
+	(tags "capacitor polymer hybrid electrolytic SMD Rubycon PFV 6.3x8")
+	(property "Reference" "REF**"
+		(at 0 -4.6 0)
+		(layer "F.SilkS")
+		(uuid "7509cb29-9f49-4619-a5f4-f79040938f06")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Value" "100u/25V"
+		(at 0 4.6 0)
+		(layer "F.Fab")
+		(uuid "c9394be0-122b-434f-9cc6-db010b3233cb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Footprint" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d2ca72ee-cb12-4278-a1d1-802f6011c7c8")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f0acf117-7104-47d4-aad4-7ccbc6a593b6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "43fb7e1c-7b22-4f60-a815-f39291edc2af")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -3.8 -1.35)
+		(end -3.8 1.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "df639391-22bc-4d87-a165-4cc8b8d14664")
+	)
+	(fp_line
+		(start -2.6 -2)
+		(end -1.4 -2)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "e6b20be0-d866-4d7f-ab5f-ea6e5ba5a381")
+	)
+	(fp_line
+		(start -2 -3.42)
+		(end 2 -3.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "116b2bc4-92d4-46ba-be57-652355f612a8")
+	)
+	(fp_line
+		(start -2 -2.6)
+		(end -2 -1.4)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "671207f3-099c-4ed8-a57c-b4242b47da6f")
+	)
+	(fp_line
+		(start -2 3.42)
+		(end 2 3.42)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "9696050e-3fa5-4300-92ef-6e120731d973")
+	)
+	(fp_line
+		(start 3.75 -1.35)
+		(end 3.75 1.35)
+		(stroke
+			(width 0.12)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8a4feab1-c818-4ab6-8bf2-f1586d0feb48")
+	)
+	(fp_rect
+		(start -3.85 -3.55)
+		(end 3.85 3.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.CrtYd")
+		(uuid "00185f8d-9826-44c4-8d4a-99ed92ad57a0")
+	)
+	(fp_line
+		(start -3.3 -1.2)
+		(end -2.1 -3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "31ae443d-7423-4489-9799-3d126b4af8de")
+	)
+	(fp_rect
+		(start -3.3 -3.3)
+		(end 3.3 3.3)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "551479ae-4706-4c71-a337-5b5351311d0e")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 3.15 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill none)
+		(layer "F.Fab")
+		(uuid "32ea9c58-3955-415e-bba4-573fba2a7169")
+	)
+	(fp_text user "${{REFERENCE}}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "9d1f50ff-fa1d-49b4-a5e9-3fff9718944b")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(pad "1" smd roundrect
+		(at -2.4 0)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "ed722c5e-8eba-4f6f-b6e2-bb9252c39b83")
+	)
+	(pad "2" smd roundrect
+		(at 2.4 0)
+		(size 3 1.5)
+		(layers "F.Cu" "F.Paste" "F.Mask")
+		(roundrect_rratio 0.15)
+		(uuid "174f9f1d-1dd6-46f4-87f4-edf4ef459d20")
+	)
+	(model "${KIPRJMOD}/Rubycon_PFV.3dshapes/CP_Elec_6.3x8.0_Rubycon_PFV.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

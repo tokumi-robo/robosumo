@@ -30,11 +30,19 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 ## 回路図・設計図（docs/）
 
 - `docs/circuit/SMMD_control_ver.3.2/`: 制御基板の KiCad プロジェクト（回路図は `SMMD_ver.2.0.kicad_sch`、MCU は U11）。
+- `docs/power_circuit/SMMD_power_ver.3.21/`: バッテリーからの電源分配基板（リレー式ではなくこちらを使用）。LiPo → ヒューズ → DC-DC で 12V×2・5V を出す。
 - `docs/design/宵星/`: 機体の3Dモデル `宵星.step` と AR_CAD の設計図 `宵星.~SGD`。
 - 正本は E ドライブ側（元の場所は [docs/README.md](docs/README.md)）。ここはコピーなので、回路や機体が変わったらコピーし直す。
 - ピンを変えたら [docs/README.md](docs/README.md) の照合表も直す。回路図のネットは
   `kicad-cli sch export netlist`（`C:/Program Files/KiCad/8.0/bin/kicad-cli.exe`）で読める。
 - 照合で見つかった食い違い: 回路図は PD2=FLS（左前）/ PD3=FRS（右前）、コードは PD2=FRS / PD3=FLS（左右が逆）。
+
+## セーフティ・リモコン（safety/）
+
+- `safety/ATOM_Matrix_TX/`（M5Atom Matrix 送信機）と `safety/remo_rx_sumaho2_stamppico/`（M5Stamp Pico 受信機）。
+  送信機 →ESP-NOW→ 受信機 →UART 115200bps→ ATmega64 で `yoiboshi` / `stop` を届ける。説明は [safety/README.md](safety/README.md)。
+- 正本は `C:\Users\tokun\Desktop\safety\`。ここはコピー。
+- `md3_program.ino` の安全系コマンド（文字列・ボーレート）を変えたら、受信機側も合わせる。
 
 ## ビルド / 書き込み
 

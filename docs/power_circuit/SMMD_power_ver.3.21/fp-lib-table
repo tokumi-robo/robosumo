@@ -1,0 +1,5 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "ふっと")(type "KiCad")(uri "${KIPRJMOD}/ふっと.pretty")(options "")(descr ""))
+  (lib (name "SMMD_power_ver.3")(type "KiCad")(uri "E:/ロボット相撲/ロボット相撲回路/2026回路/SMMD_power_ver.3.pretty")(options "")(descr ""))
+)

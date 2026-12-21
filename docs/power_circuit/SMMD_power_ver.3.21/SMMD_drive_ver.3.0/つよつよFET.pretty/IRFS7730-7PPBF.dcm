@@ -1,0 +1,8 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP IRFS7730-7PPBF
+D Infineon IRFS7730-7PPBF N-channel MOSFET, 269 A, 75 V HEXFET, 7-Pin D2PAK
+F https://www.infineon.com/dgdl/irfs7730-7ppbf.pdf?fileId=5546d462533600a40153563ab68221e0
+$ENDCMP
+#
+#End Doc Library
