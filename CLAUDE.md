@@ -32,6 +32,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 - `docs/circuit/SMMD_control_ver.3.2/`: 制御基板の KiCad プロジェクト（回路図は `SMMD_ver.2.0.kicad_sch`、MCU は U11）。
 - `docs/power_circuit/SMMD_power_ver.3.21/`: バッテリーからの電源分配基板（リレー式ではなくこちらを使用）。LiPo → ヒューズ → DC-DC で 12V×2・5V を出す。
 - `docs/design/宵星/`: 機体の3Dモデル `宵星.step` と AR_CAD の設計図 `宵星.~SGD`。
+- `robot/`: 機体の設計データを入れるフォルダ。今は 3Dモデル `宵星.stl`（元は `C:\Users\tokun\Desktop\宵星.stl`）。
 - 正本は E ドライブ側（元の場所は [docs/README.md](docs/README.md)）。ここはコピーなので、回路や機体が変わったらコピーし直す。
 - ピンを変えたら [docs/README.md](docs/README.md) の照合表も直す。回路図のネットは
   `kicad-cli sch export netlist`（`C:/Program Files/KiCad/8.0/bin/kicad-cli.exe`）で読める。
