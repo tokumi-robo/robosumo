@@ -1,0 +1,8 @@
+EESchema-DOCLIB  Version 2.0
+#
+$CMP A3921
+D Automotive Full Bridge MOSFET Driver
+F http://www.allegromicro.com/~/media/Files/Datasheets/A3921-Datasheet.ashx?la=en&hash=97529A83BF6543E7B2E0B23F3CD9C54723611927
+$ENDCMP
+#
+#End Doc Library

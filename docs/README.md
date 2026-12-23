@@ -2,8 +2,9 @@
 
 | 場所 | 中身 | 元の場所 |
 |---|---|---|
-| `circuit/SMMD_control_ver.3.2/` | 制御基板の KiCad プロジェクト（`SMMD_ver.2.0.kicad_pro` / `.kicad_sch` / `.kicad_pcb`、ガーバー、ライブラリ） | `E:\ロボット相撲\ロボット相撲回路\2026回路\SMMD_ control_ver.3.2\` |
+| `circuit/SMMD_control_ver.3.3/` | 制御基板の KiCad プロジェクト（`SMMD_ver.2.0.kicad_pro` / `.kicad_sch` / `.kicad_pcb`、ガーバー、ライブラリ） | `E:\ロボット相撲\ロボット相撲回路\2026回路\SMMD_ control_ver.3.2\`（元の版。E ドライブに 3.3 はないので、ここの 3.3 へ上書きコピーしない） |
 | `power_circuit/SMMD_power_ver.3.21/` | バッテリーからの電源分配基板の KiCad プロジェクト（回路図 `SMMD_ver.2.0.kicad_sch`）。リレー式ではなくこちらを使っている。LiPo 入力 → ヒューズ F1/F2 → TDK-Lambda DC-DC（CCG6-48-12SF ×2 で 12V、CCG6-48-5SF で 5V）→ 12V_OUT ×2 / 5V_OUT。中の `SMMD_drive_ver.3.0/` はドライブ基板の旧データ | `E:\ロボット相撲\ロボット相撲回路\2026回路\SMMD_power_ver.3.21\` |
+| `drive_circuit/SMMD_drive_ver.3.2/` | ドライブ基板の KiCad プロジェクト（開発用。`SMMD_ver.3.2.kicad_pro` を開く。回路図は `SMMD_ver.3.2.kicad_sch` の1枚だけ（リレー部は削除。信号絶縁は TLP2745、絶縁側の 5V `+5V_PWR` は LiPo から基板上の DC-DC U4（TEC2-4811WI、− は `GNDPWR`）で作る。J20 の6番は未接続）、基板は `SMMD_ver.3.2.kicad_pcb`）。`未使用/` は旧データ | `SMMD_drive_ver.3.0` を改名（2026-12-23） |
 | `design/宵星/宵星.step` | 機体（宵星）の3Dモデル（STEP） | `C:\Users\tokun\Desktop\宵星.step` |
 | `design/宵星/宵星.~SGD` | 機体設計図（AR_CAD のバックアップ形式） | `E:\ロボット相撲\機体設計図\宵星\` |
 

@@ -1,0 +1,99 @@
+(kicad_sch
+	(version 20231120)
+	(generator "eeschema")
+	(generator_version "8.0")
+	(uuid "7498e83e-fe8a-4a74-b6a1-5784a07655e3")
+	(paper "A3")
+	(lib_symbols)
+	(text "2023/12/21"
+		(exclude_from_sim no)
+		(at 330.2 281.305 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "49ee20d2-7a0c-492a-aff8-2fc1cfcbc12b")
+	)
+	(text "1.0"
+		(exclude_from_sim no)
+		(at 392.43 281.305 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ecf0520-8c6d-49ef-8ff8-82ac2d77fb3a")
+	)
+	(text "control part"
+		(exclude_from_sim no)
+		(at 357.505 267.335 0)
+		(effects
+			(font
+				(size 5.0038 5.0038)
+				(thickness 1.0008)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "a7d4e25e-37ea-432a-9628-09071d121ae1")
+	)
+	(text "SUMO_MD_Ver.2.0 SM_Drive"
+		(exclude_from_sim no)
+		(at 299.085 260.985 0)
+		(effects
+			(font
+				(size 5.0038 5.0038)
+				(thickness 1.0008)
+				(bold yes)
+			)
+			(justify left bottom)
+		)
+		(uuid "b568fecf-8766-41be-aa7a-ee753bea0d31")
+	)
+	(sheet
+		(at 220.345 252.095)
+		(size 73.025 31.75)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "00000000-0000-0000-0000-0000658a5421")
+		(property "Sheetname" "Sheet658A5420"
+			(at 220.345 251.3834 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 220.345 284.4296 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SMMD_ver.3.2"
+				(path "/7498e83e-fe8a-4a74-b6a1-5784a07655e3"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+)

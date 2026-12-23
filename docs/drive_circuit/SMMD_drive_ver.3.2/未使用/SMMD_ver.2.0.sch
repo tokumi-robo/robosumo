@@ -1,0 +1,3789 @@
+EESchema Schematic File Version 4
+EELAYER 30 0
+EELAYER END
+$Descr A3 16535 11693
+encoding utf-8
+Sheet 1 3
+Title ""
+Date ""
+Rev ""
+Comp ""
+Comment1 ""
+Comment2 ""
+Comment3 ""
+Comment4 ""
+$EndDescr
+Text Notes 11775 10275 0    197  ~ 39
+SUMO_MD_Ver.2.0 SM_Drive
+NoConn ~ 3075 4050
+NoConn ~ 3075 3850
+NoConn ~ 3775 3850
+Wire Wire Line
+	4675 3400 4675 3325
+Wire Wire Line
+	4675 3775 4675 3700
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22B0F
+P 4675 3325
+AR Path="/62C2CE4F/65A22B0F" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B0F" Ref="#PWR015"  Part="1" 
+AR Path="/624D0384/65A22B0F" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B0F" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B0F" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B0F" Ref="#PWR?"  Part="1" 
+F 0 "#PWR015" H 4675 3175 50  0001 C CNN
+F 1 "+5V" H 4690 3498 50  0000 C CNN
+F 2 "" H 4675 3325 50  0001 C CNN
+F 3 "" H 4675 3325 50  0001 C CNN
+	1    4675 3325
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22B15
+P 4675 3775
+AR Path="/62C2CE4F/65A22B15" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B15" Ref="#PWR016"  Part="1" 
+AR Path="/624D0384/65A22B15" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B15" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B15" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B15" Ref="#PWR?"  Part="1" 
+F 0 "#PWR016" H 4675 3525 50  0001 C CNN
+F 1 "GND" H 4680 3602 50  0000 C CNN
+F 2 "" H 4675 3775 50  0001 C CNN
+F 3 "" H 4675 3775 50  0001 C CNN
+	1    4675 3775
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22B1B
+P 4675 3550
+AR Path="/62C2CE4F/65A22B1B" Ref="C?"  Part="1" 
+AR Path="/65A22B1B" Ref="C1"  Part="1" 
+AR Path="/624D0384/65A22B1B" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22B1B" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B1B" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22B1B" Ref="C?"  Part="1" 
+F 0 "C1" H 4850 3500 50  0000 L CNN
+F 1 "0.1u" H 4800 3575 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 4713 3400 50  0001 C CNN
+F 3 "~" H 4675 3550 50  0001 C CNN
+	1    4675 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3075 3750 3375 3750
+Wire Wire Line
+	3075 3650 3375 3650
+Wire Wire Line
+	3075 3150 3375 3150
+Wire Wire Line
+	3075 3250 3375 3250
+Wire Wire Line
+	3075 3350 3375 3350
+Wire Wire Line
+	3075 3450 3375 3450
+Wire Wire Line
+	3375 3550 3075 3550
+$Comp
+L SMMD_ver.2.0-rescue:74HC595-74xx U?
+U 1 1 65A22B28
+P 2675 3550
+AR Path="/62C2CE4F/65A22B28" Ref="U?"  Part="1" 
+AR Path="/65A22B28" Ref="U1"  Part="1" 
+AR Path="/624D0384/65A22B28" Ref="U?"  Part="1" 
+AR Path="/64412611/65A22B28" Ref="U?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B28" Ref="U?"  Part="1" 
+AR Path="/6480929E/65A22B28" Ref="U?"  Part="1" 
+F 0 "U1" H 2850 2900 50  0000 C CNN
+F 1 "74HC595" H 2925 2825 50  0000 C CNN
+F 2 "Package_SO:SOP-16_4.4x10.4mm_P1.27mm" H 2675 3550 50  0001 C CNN
+F 3 "http://www.ti.com/lit/ds/symlink/sn74hc595.pdf" H 2675 3550 50  0001 C CNN
+	1    2675 3550
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3675 3750 3775 3750
+Wire Wire Line
+	3675 3650 3775 3650
+Wire Wire Line
+	3675 3550 3775 3550
+Wire Wire Line
+	3675 3450 3775 3450
+Wire Wire Line
+	3675 3350 3775 3350
+Wire Wire Line
+	3675 3250 3775 3250
+Wire Wire Line
+	3675 3150 3775 3150
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22B35
+P 3525 3150
+AR Path="/62C2CE4F/65A22B35" Ref="R?"  Part="1" 
+AR Path="/65A22B35" Ref="R1"  Part="1" 
+AR Path="/624D0384/65A22B35" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22B35" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B35" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22B35" Ref="R?"  Part="1" 
+F 0 "R1" V 3475 3300 50  0000 C CNN
+F 1 "1k" V 3525 3150 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3455 3150 50  0001 C CNN
+F 3 "~" H 3525 3150 50  0001 C CNN
+	1    3525 3150
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	4375 3750 4375 3850
+$Comp
+L SMMD_ver.2.0-rescue:KCSC02-136-Display_Character U?
+U 1 1 65A22B3C
+P 4075 3450
+AR Path="/62C2CE4F/65A22B3C" Ref="U?"  Part="1" 
+AR Path="/65A22B3C" Ref="U2"  Part="1" 
+AR Path="/624D0384/65A22B3C" Ref="U?"  Part="1" 
+AR Path="/64412611/65A22B3C" Ref="U?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B3C" Ref="U?"  Part="1" 
+AR Path="/6480929E/65A22B3C" Ref="U?"  Part="1" 
+F 0 "U2" H 4075 4117 50  0000 C CNN
+F 1 "7seg" H 4075 4026 50  0000 C CNN
+F 2 "Display_7Segment:7SegmentLED_LTS6760_LTS6780" H 4075 2850 50  0001 C CNN
+F 3 "http://www.kingbright.com/attachments/file/psearch/000/00/00/KCSC02-136(Ver.6B).pdf" H 3575 3925 50  0001 L CNN
+	1    4075 3450
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22B42
+P 4375 3950
+AR Path="/62C2CE4F/65A22B42" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B42" Ref="#PWR014"  Part="1" 
+AR Path="/624D0384/65A22B42" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B42" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B42" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B42" Ref="#PWR?"  Part="1" 
+F 0 "#PWR014" H 4375 3700 50  0001 C CNN
+F 1 "GND" H 4380 3777 50  0000 C CNN
+F 2 "" H 4375 3950 50  0001 C CNN
+F 3 "" H 4375 3950 50  0001 C CNN
+	1    4375 3950
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4375 3850 4375 3950
+Connection ~ 4375 3850
+Wire Wire Line
+	2200 3650 2275 3650
+Wire Wire Line
+	2200 3450 2275 3450
+Wire Wire Line
+	2200 3350 2275 3350
+Wire Wire Line
+	2200 3150 2275 3150
+Wire Wire Line
+	2675 4300 2675 4350
+Connection ~ 2675 4300
+Wire Wire Line
+	2250 4300 2675 4300
+Wire Wire Line
+	2250 3750 2250 4300
+Wire Wire Line
+	2275 3750 2250 3750
+Wire Wire Line
+	2675 2750 2675 2950
+Wire Wire Line
+	2675 4250 2675 4300
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22B55
+P 2675 2750
+AR Path="/62C2CE4F/65A22B55" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B55" Ref="#PWR03"  Part="1" 
+AR Path="/624D0384/65A22B55" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B55" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B55" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B55" Ref="#PWR?"  Part="1" 
+F 0 "#PWR03" H 2675 2600 50  0001 C CNN
+F 1 "+5V" H 2690 2923 50  0000 C CNN
+F 2 "" H 2675 2750 50  0001 C CNN
+F 3 "" H 2675 2750 50  0001 C CNN
+	1    2675 2750
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22B5B
+P 2675 4350
+AR Path="/62C2CE4F/65A22B5B" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B5B" Ref="#PWR04"  Part="1" 
+AR Path="/624D0384/65A22B5B" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B5B" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B5B" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B5B" Ref="#PWR?"  Part="1" 
+F 0 "#PWR04" H 2675 4100 50  0001 C CNN
+F 1 "GND" H 2680 4177 50  0000 C CNN
+F 2 "" H 2675 4350 50  0001 C CNN
+F 3 "" H 2675 4350 50  0001 C CNN
+	1    2675 4350
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22B61
+P 3525 3250
+AR Path="/62C2CE4F/65A22B61" Ref="R?"  Part="1" 
+AR Path="/65A22B61" Ref="R2"  Part="1" 
+AR Path="/624D0384/65A22B61" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22B61" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B61" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22B61" Ref="R?"  Part="1" 
+F 0 "R2" V 3475 3400 50  0000 C CNN
+F 1 "1k" V 3525 3250 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3455 3250 50  0001 C CNN
+F 3 "~" H 3525 3250 50  0001 C CNN
+	1    3525 3250
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22B67
+P 3525 3350
+AR Path="/62C2CE4F/65A22B67" Ref="R?"  Part="1" 
+AR Path="/65A22B67" Ref="R3"  Part="1" 
+AR Path="/624D0384/65A22B67" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22B67" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B67" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22B67" Ref="R?"  Part="1" 
+F 0 "R3" V 3475 3500 50  0000 C CNN
+F 1 "1k" V 3525 3350 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3455 3350 50  0001 C CNN
+F 3 "~" H 3525 3350 50  0001 C CNN
+	1    3525 3350
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22B6D
+P 3525 3450
+AR Path="/62C2CE4F/65A22B6D" Ref="R?"  Part="1" 
+AR Path="/65A22B6D" Ref="R4"  Part="1" 
+AR Path="/624D0384/65A22B6D" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22B6D" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B6D" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22B6D" Ref="R?"  Part="1" 
+F 0 "R4" V 3475 3600 50  0000 C CNN
+F 1 "1k" V 3525 3450 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3455 3450 50  0001 C CNN
+F 3 "~" H 3525 3450 50  0001 C CNN
+	1    3525 3450
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22B73
+P 3525 3550
+AR Path="/62C2CE4F/65A22B73" Ref="R?"  Part="1" 
+AR Path="/65A22B73" Ref="R5"  Part="1" 
+AR Path="/624D0384/65A22B73" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22B73" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B73" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22B73" Ref="R?"  Part="1" 
+F 0 "R5" V 3475 3700 50  0000 C CNN
+F 1 "1k" V 3525 3550 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3455 3550 50  0001 C CNN
+F 3 "~" H 3525 3550 50  0001 C CNN
+	1    3525 3550
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22B79
+P 3525 3650
+AR Path="/62C2CE4F/65A22B79" Ref="R?"  Part="1" 
+AR Path="/65A22B79" Ref="R6"  Part="1" 
+AR Path="/624D0384/65A22B79" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22B79" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B79" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22B79" Ref="R?"  Part="1" 
+F 0 "R6" V 3475 3800 50  0000 C CNN
+F 1 "1k" V 3525 3650 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3455 3650 50  0001 C CNN
+F 3 "~" H 3525 3650 50  0001 C CNN
+	1    3525 3650
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22B7F
+P 3525 3750
+AR Path="/62C2CE4F/65A22B7F" Ref="R?"  Part="1" 
+AR Path="/65A22B7F" Ref="R7"  Part="1" 
+AR Path="/624D0384/65A22B7F" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22B7F" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B7F" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22B7F" Ref="R?"  Part="1" 
+F 0 "R7" V 3475 3900 50  0000 C CNN
+F 1 "1k" V 3525 3750 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 3455 3750 50  0001 C CNN
+F 3 "~" H 3525 3750 50  0001 C CNN
+	1    3525 3750
+	0    1    1    0   
+$EndComp
+Text GLabel 2200 3150 0    50   Input ~ 0
+44
+Text GLabel 2200 3350 0    50   Input ~ 0
+43
+Text GLabel 2200 3450 0    50   Input ~ 0
+42
+Text GLabel 2200 3650 0    50   Input ~ 0
+41
+$Comp
+L SMMD_ver.2.0-rescue:Buzzer-Device BZ?
+U 1 1 65A22B89
+P 4050 1800
+AR Path="/6480929E/646ACC14/65A22B89" Ref="BZ?"  Part="1" 
+AR Path="/6480929E/65A22B89" Ref="BZ?"  Part="1" 
+AR Path="/65A22B89" Ref="BZ1"  Part="1" 
+F 0 "BZ1" H 4202 1829 50  0000 L CNN
+F 1 "Buzzer" H 4202 1738 50  0000 L CNN
+F 2 "ふっと:Buzzer" V 4025 1900 50  0001 C CNN
+F 3 "~" V 4025 1900 50  0001 C CNN
+	1    4050 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22B8F
+P 7400 7800
+AR Path="/62C2CE4F/65A22B8F" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B8F" Ref="#PWR021"  Part="1" 
+AR Path="/624D0384/65A22B8F" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B8F" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B8F" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B8F" Ref="#PWR?"  Part="1" 
+F 0 "#PWR021" H 7400 7550 50  0001 C CNN
+F 1 "GND" H 7405 7627 50  0000 C CNN
+F 2 "" H 7400 7800 50  0001 C CNN
+F 3 "" H 7400 7800 50  0001 C CNN
+	1    7400 7800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14200 3175 14200 3225
+Wire Wire Line
+	14200 2625 14200 2675
+Wire Wire Line
+	14200 2900 14200 2950
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22B98
+P 14200 2950
+AR Path="/62C2CE4F/65A22B98" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B98" Ref="#PWR065"  Part="1" 
+AR Path="/624D0384/65A22B98" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B98" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B98" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B98" Ref="#PWR?"  Part="1" 
+F 0 "#PWR065" H 14200 2700 50  0001 C CNN
+F 1 "GND" H 14205 2777 50  0000 C CNN
+F 2 "" H 14200 2950 50  0001 C CNN
+F 3 "" H 14200 2950 50  0001 C CNN
+	1    14200 2950
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22B9E
+P 14200 2675
+AR Path="/62C2CE4F/65A22B9E" Ref="#PWR?"  Part="1" 
+AR Path="/65A22B9E" Ref="#PWR064"  Part="1" 
+AR Path="/624D0384/65A22B9E" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22B9E" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22B9E" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22B9E" Ref="#PWR?"  Part="1" 
+F 0 "#PWR064" H 14200 2425 50  0001 C CNN
+F 1 "GND" H 14205 2502 50  0000 C CNN
+F 2 "" H 14200 2675 50  0001 C CNN
+F 3 "" H 14200 2675 50  0001 C CNN
+	1    14200 2675
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22BA4
+P 14200 3225
+AR Path="/62C2CE4F/65A22BA4" Ref="#PWR?"  Part="1" 
+AR Path="/65A22BA4" Ref="#PWR066"  Part="1" 
+AR Path="/624D0384/65A22BA4" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22BA4" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BA4" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22BA4" Ref="#PWR?"  Part="1" 
+F 0 "#PWR066" H 14200 2975 50  0001 C CNN
+F 1 "GND" H 14205 3052 50  0000 C CNN
+F 2 "" H 14200 3225 50  0001 C CNN
+F 3 "" H 14200 3225 50  0001 C CNN
+	1    14200 3225
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	12325 4025 12175 4025
+Wire Wire Line
+	12325 4225 12175 4225
+Wire Wire Line
+	12325 4425 12175 4425
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22BAD
+P 11550 3825
+AR Path="/62C2CE4F/65A22BAD" Ref="#PWR?"  Part="1" 
+AR Path="/65A22BAD" Ref="#PWR034"  Part="1" 
+AR Path="/624D0384/65A22BAD" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22BAD" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BAD" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22BAD" Ref="#PWR?"  Part="1" 
+F 0 "#PWR034" H 11550 3675 50  0001 C CNN
+F 1 "+5V" H 11565 3998 50  0000 C CNN
+F 2 "" H 11550 3825 50  0001 C CNN
+F 3 "" H 11550 3825 50  0001 C CNN
+	1    11550 3825
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22BB3
+P 12475 4025
+AR Path="/62C2CE4F/65A22BB3" Ref="R?"  Part="1" 
+AR Path="/65A22BB3" Ref="R18"  Part="1" 
+AR Path="/624D0384/65A22BB3" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22BB3" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BB3" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22BB3" Ref="R?"  Part="1" 
+F 0 "R18" V 12550 4075 50  0000 L CNN
+F 1 "1k" V 12550 3975 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 12405 4025 50  0001 C CNN
+F 3 "~" H 12475 4025 50  0001 C CNN
+	1    12475 4025
+	0    1    -1   0   
+$EndComp
+Wire Wire Line
+	12675 4025 12625 4025
+Wire Wire Line
+	12675 4225 12625 4225
+Wire Wire Line
+	12675 4425 12625 4425
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22BBC
+P 12475 4225
+AR Path="/62C2CE4F/65A22BBC" Ref="R?"  Part="1" 
+AR Path="/65A22BBC" Ref="R19"  Part="1" 
+AR Path="/624D0384/65A22BBC" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22BBC" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BBC" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22BBC" Ref="R?"  Part="1" 
+F 0 "R19" V 12545 4271 50  0000 L CNN
+F 1 "1k" V 12545 4180 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 12405 4225 50  0001 C CNN
+F 3 "~" H 12475 4225 50  0001 C CNN
+	1    12475 4225
+	0    1    -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22BC2
+P 12475 4425
+AR Path="/62C2CE4F/65A22BC2" Ref="R?"  Part="1" 
+AR Path="/65A22BC2" Ref="R20"  Part="1" 
+AR Path="/624D0384/65A22BC2" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22BC2" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BC2" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22BC2" Ref="R?"  Part="1" 
+F 0 "R20" V 12545 4471 50  0000 L CNN
+F 1 "1k" V 12545 4380 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 12405 4425 50  0001 C CNN
+F 3 "~" H 12475 4425 50  0001 C CNN
+	1    12475 4425
+	0    1    -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:LED_RGB-Device D?
+U 1 1 65A22BC8
+P 11975 4225
+AR Path="/62C2CE4F/65A22BC8" Ref="D?"  Part="1" 
+AR Path="/65A22BC8" Ref="D9"  Part="1" 
+AR Path="/624D0384/65A22BC8" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22BC8" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BC8" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22BC8" Ref="D?"  Part="1" 
+F 0 "D9" H 11975 4722 50  0000 C CNN
+F 1 "LED_RGB" H 11975 4631 50  0000 C CNN
+F 2 "LED_SMD:LED_WS2812_PLCC6_5.0x5.0mm_P1.6mm" H 11975 4175 50  0001 C CNN
+F 3 "~" H 11975 4175 50  0001 C CNN
+	1    11975 4225
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	11550 4025 11775 4025
+Wire Wire Line
+	11550 3825 11550 4025
+Wire Wire Line
+	11550 4025 11550 4225
+Wire Wire Line
+	11550 4225 11775 4225
+Connection ~ 11550 4025
+Wire Wire Line
+	11550 4225 11550 4425
+Wire Wire Line
+	11550 4425 11775 4425
+Connection ~ 11550 4225
+Wire Wire Line
+	14200 3450 14200 3500
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22BD7
+P 14200 3500
+AR Path="/62C2CE4F/65A22BD7" Ref="#PWR?"  Part="1" 
+AR Path="/65A22BD7" Ref="#PWR067"  Part="1" 
+AR Path="/624D0384/65A22BD7" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22BD7" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BD7" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22BD7" Ref="#PWR?"  Part="1" 
+F 0 "#PWR067" H 14200 3250 50  0001 C CNN
+F 1 "GND" H 14205 3327 50  0000 C CNN
+F 2 "" H 14200 3500 50  0001 C CNN
+F 3 "" H 14200 3500 50  0001 C CNN
+	1    14200 3500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	10925 2400 10850 2400
+Wire Wire Line
+	11225 2400 11300 2400
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D?
+U 1 1 65A22BDF
+P 11450 2400
+AR Path="/6286B2B0/65A22BDF" Ref="D?"  Part="1" 
+AR Path="/65A22BDF" Ref="D5"  Part="1" 
+AR Path="/624D0384/65A22BDF" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22BDF" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BDF" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22BDF" Ref="D?"  Part="1" 
+F 0 "D5" H 11500 2225 50  0000 R CNN
+F 1 "LEDs3" H 11525 2300 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 11450 2400 50  0001 C CNN
+F 3 "~" H 11450 2400 50  0001 C CNN
+	1    11450 2400
+	-1   0    0    1   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22BE5
+P 11075 2400
+AR Path="/6286B2B0/65A22BE5" Ref="R?"  Part="1" 
+AR Path="/65A22BE5" Ref="R12"  Part="1" 
+AR Path="/624D0384/65A22BE5" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22BE5" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BE5" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22BE5" Ref="R?"  Part="1" 
+F 0 "R12" V 10900 2400 50  0000 C CNN
+F 1 "1k" V 10975 2400 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 11005 2400 50  0001 C CNN
+F 3 "~" H 11075 2400 50  0001 C CNN
+	1    11075 2400
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10925 2725 10850 2725
+Wire Wire Line
+	11225 2725 11300 2725
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D?
+U 1 1 65A22BED
+P 11450 2725
+AR Path="/6286B2B0/65A22BED" Ref="D?"  Part="1" 
+AR Path="/65A22BED" Ref="D6"  Part="1" 
+AR Path="/624D0384/65A22BED" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22BED" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BED" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22BED" Ref="D?"  Part="1" 
+F 0 "D6" H 11500 2550 50  0000 R CNN
+F 1 "LEDs4" H 11525 2625 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 11450 2725 50  0001 C CNN
+F 3 "~" H 11450 2725 50  0001 C CNN
+	1    11450 2725
+	-1   0    0    1   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22BF3
+P 11075 2725
+AR Path="/6286B2B0/65A22BF3" Ref="R?"  Part="1" 
+AR Path="/65A22BF3" Ref="R13"  Part="1" 
+AR Path="/624D0384/65A22BF3" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22BF3" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BF3" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22BF3" Ref="R?"  Part="1" 
+F 0 "R13" V 10900 2725 50  0000 C CNN
+F 1 "1k" V 10975 2725 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 11005 2725 50  0001 C CNN
+F 3 "~" H 11075 2725 50  0001 C CNN
+	1    11075 2725
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10925 3050 10850 3050
+Wire Wire Line
+	11225 3050 11300 3050
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D?
+U 1 1 65A22BFB
+P 11450 3050
+AR Path="/6286B2B0/65A22BFB" Ref="D?"  Part="1" 
+AR Path="/65A22BFB" Ref="D7"  Part="1" 
+AR Path="/624D0384/65A22BFB" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22BFB" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22BFB" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22BFB" Ref="D?"  Part="1" 
+F 0 "D7" H 11500 2875 50  0000 R CNN
+F 1 "LEDs5" H 11525 2950 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 11450 3050 50  0001 C CNN
+F 3 "~" H 11450 3050 50  0001 C CNN
+	1    11450 3050
+	-1   0    0    1   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22C01
+P 11075 3050
+AR Path="/6286B2B0/65A22C01" Ref="R?"  Part="1" 
+AR Path="/65A22C01" Ref="R14"  Part="1" 
+AR Path="/624D0384/65A22C01" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22C01" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C01" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22C01" Ref="R?"  Part="1" 
+F 0 "R14" V 10900 3050 50  0000 C CNN
+F 1 "1k" V 10975 3050 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 11005 3050 50  0001 C CNN
+F 3 "~" H 11075 3050 50  0001 C CNN
+	1    11075 3050
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10925 3375 10850 3375
+Wire Wire Line
+	11600 3375 11825 3375
+Wire Wire Line
+	11225 3375 11300 3375
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22C0A
+P 11825 3375
+AR Path="/62C2CE4F/65A22C0A" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C0A" Ref="#PWR040"  Part="1" 
+AR Path="/624D0384/65A22C0A" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22C0A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C0A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C0A" Ref="#PWR?"  Part="1" 
+F 0 "#PWR040" H 11825 3125 50  0001 C CNN
+F 1 "GND" H 11830 3202 50  0000 C CNN
+F 2 "" H 11825 3375 50  0001 C CNN
+F 3 "" H 11825 3375 50  0001 C CNN
+	1    11825 3375
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D?
+U 1 1 65A22C10
+P 11450 3375
+AR Path="/6286B2B0/65A22C10" Ref="D?"  Part="1" 
+AR Path="/65A22C10" Ref="D8"  Part="1" 
+AR Path="/624D0384/65A22C10" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22C10" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C10" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22C10" Ref="D?"  Part="1" 
+F 0 "D8" H 11500 3200 50  0000 R CNN
+F 1 "LEDs6" H 11525 3275 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 11450 3375 50  0001 C CNN
+F 3 "~" H 11450 3375 50  0001 C CNN
+	1    11450 3375
+	-1   0    0    1   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22C16
+P 11075 3375
+AR Path="/6286B2B0/65A22C16" Ref="R?"  Part="1" 
+AR Path="/65A22C16" Ref="R15"  Part="1" 
+AR Path="/624D0384/65A22C16" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22C16" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C16" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22C16" Ref="R?"  Part="1" 
+F 0 "R15" V 10900 3375 50  0000 C CNN
+F 1 "1k" V 10975 3375 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 11005 3375 50  0001 C CNN
+F 3 "~" H 11075 3375 50  0001 C CNN
+	1    11075 3375
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10925 2075 10850 2075
+Wire Wire Line
+	11225 2075 11300 2075
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D?
+U 1 1 65A22C1E
+P 11450 2075
+AR Path="/6286B2B0/65A22C1E" Ref="D?"  Part="1" 
+AR Path="/65A22C1E" Ref="D4"  Part="1" 
+AR Path="/624D0384/65A22C1E" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22C1E" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C1E" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22C1E" Ref="D?"  Part="1" 
+F 0 "D4" H 11500 1900 50  0000 R CNN
+F 1 "LEDs2" H 11525 1975 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 11450 2075 50  0001 C CNN
+F 3 "~" H 11450 2075 50  0001 C CNN
+	1    11450 2075
+	-1   0    0    1   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22C24
+P 11075 2075
+AR Path="/6286B2B0/65A22C24" Ref="R?"  Part="1" 
+AR Path="/65A22C24" Ref="R11"  Part="1" 
+AR Path="/624D0384/65A22C24" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22C24" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C24" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22C24" Ref="R?"  Part="1" 
+F 0 "R11" V 10900 2075 50  0000 C CNN
+F 1 "1k" V 10975 2075 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 11005 2075 50  0001 C CNN
+F 3 "~" H 11075 2075 50  0001 C CNN
+	1    11075 2075
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	10925 1725 10850 1725
+Wire Wire Line
+	11225 1725 11300 1725
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D?
+U 1 1 65A22C2C
+P 11450 1725
+AR Path="/6286B2B0/65A22C2C" Ref="D?"  Part="1" 
+AR Path="/65A22C2C" Ref="D3"  Part="1" 
+AR Path="/624D0384/65A22C2C" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22C2C" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C2C" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22C2C" Ref="D?"  Part="1" 
+F 0 "D3" H 11500 1550 50  0000 R CNN
+F 1 "LEDs1" H 11525 1625 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 11450 1725 50  0001 C CNN
+F 3 "~" H 11450 1725 50  0001 C CNN
+	1    11450 1725
+	-1   0    0    1   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22C32
+P 11075 1725
+AR Path="/6286B2B0/65A22C32" Ref="R?"  Part="1" 
+AR Path="/65A22C32" Ref="R10"  Part="1" 
+AR Path="/624D0384/65A22C32" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22C32" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C32" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22C32" Ref="R?"  Part="1" 
+F 0 "R10" V 10900 1725 50  0000 C CNN
+F 1 "1k" V 10975 1725 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 11005 1725 50  0001 C CNN
+F 3 "~" H 11075 1725 50  0001 C CNN
+	1    11075 1725
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22C38
+P 14200 2125
+AR Path="/62C2CE4F/65A22C38" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C38" Ref="#PWR062"  Part="1" 
+AR Path="/624D0384/65A22C38" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22C38" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C38" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C38" Ref="#PWR?"  Part="1" 
+F 0 "#PWR062" H 14200 1875 50  0001 C CNN
+F 1 "GND" H 14205 1952 50  0000 C CNN
+F 2 "" H 14200 2125 50  0001 C CNN
+F 3 "" H 14200 2125 50  0001 C CNN
+	1    14200 2125
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22C3E
+P 13750 4400
+AR Path="/62C2CE4F/65A22C3E" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C3E" Ref="#PWR055"  Part="1" 
+AR Path="/624D0384/65A22C3E" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22C3E" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C3E" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C3E" Ref="#PWR?"  Part="1" 
+F 0 "#PWR055" H 13750 4150 50  0001 C CNN
+F 1 "GND" H 13755 4227 50  0000 C CNN
+F 2 "" H 13750 4400 50  0001 C CNN
+F 3 "" H 13750 4400 50  0001 C CNN
+	1    13750 4400
+	1    0    0    -1  
+$EndComp
+Text Notes 11375 5075 0    197  ~ 39
+Switch,LED
+Connection ~ 13750 4250
+Wire Wire Line
+	13750 4250 13750 4150
+Wire Wire Line
+	13750 4150 13750 4050
+Connection ~ 13750 4150
+Connection ~ 13750 4350
+Wire Wire Line
+	13750 4350 13750 4250
+Wire Wire Line
+	13750 4350 13750 4400
+Wire Wire Line
+	13050 4350 13150 4350
+Wire Wire Line
+	13050 4250 13150 4250
+Wire Wire Line
+	13050 4150 13150 4150
+Wire Wire Line
+	13050 4050 13150 4050
+$Comp
+L SMMD_ver.2.0-rescue:SW_DIP_x04-Switch DIP_SW?
+U 1 1 65A22C50
+P 13450 4250
+AR Path="/64412611/65A22C50" Ref="DIP_SW?"  Part="1" 
+AR Path="/65A22C50" Ref="DIP_SW1"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C50" Ref="DIP_SW?"  Part="1" 
+AR Path="/6480929E/65A22C50" Ref="DIP_SW?"  Part="1" 
+F 0 "DIP_SW1" H 13450 4717 50  0000 C CNN
+F 1 "SW_DIP_x04" H 13450 4626 50  0001 C CNN
+F 2 "Button_Switch_THT:SW_DIP_SPSTx04_Slide_9.78x12.34mm_W7.62mm_P2.54mm" H 13450 4250 50  0001 C CNN
+F 3 "~" H 13450 4250 50  0001 C CNN
+	1    13450 4250
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22C56
+P 14200 2400
+AR Path="/62C2CE4F/65A22C56" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C56" Ref="#PWR063"  Part="1" 
+AR Path="/624D0384/65A22C56" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22C56" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C56" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C56" Ref="#PWR?"  Part="1" 
+F 0 "#PWR063" H 14200 2150 50  0001 C CNN
+F 1 "GND" H 14205 2227 50  0000 C CNN
+F 2 "" H 14200 2400 50  0001 C CNN
+F 3 "" H 14200 2400 50  0001 C CNN
+	1    14200 2400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	14200 2350 14200 2400
+Text Notes 2000 1625 0    50   ~ 0
+SDA
+Text Notes 2000 1725 0    50   ~ 0
+SCL
+Text GLabel 2300 1575 0    50   Input ~ 0
+19
+Text GLabel 2300 1675 0    50   Input ~ 0
+18
+Text Notes 2125 5150 0    197  ~ 39
+Display,etc..
+Wire Wire Line
+	3025 8375 2725 8375
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22C63
+P 3025 8375
+AR Path="/62C2CE4F/65A22C63" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C63" Ref="#PWR08"  Part="1" 
+AR Path="/624D0384/65A22C63" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22C63" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C63" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C63" Ref="#PWR?"  Part="1" 
+F 0 "#PWR08" H 3025 8125 50  0001 C CNN
+F 1 "GND" H 3030 8202 50  0000 C CNN
+F 2 "" H 3025 8375 50  0001 C CNN
+F 3 "" H 3025 8375 50  0001 C CNN
+	1    3025 8375
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	3025 8175 2725 8175
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22C6A
+P 3025 8175
+AR Path="/62C2CE4F/65A22C6A" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C6A" Ref="#PWR07"  Part="1" 
+AR Path="/624D0384/65A22C6A" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22C6A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C6A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C6A" Ref="#PWR?"  Part="1" 
+F 0 "#PWR07" H 3025 8025 50  0001 C CNN
+F 1 "+5V" H 3040 8348 50  0000 C CNN
+F 2 "" H 3025 8175 50  0001 C CNN
+F 3 "" H 3025 8175 50  0001 C CNN
+	1    3025 8175
+	1    0    0    -1  
+$EndComp
+Text GLabel 2175 8275 0    50   Input ~ 0
+SCK
+Text GLabel 2175 8375 0    50   Input ~ 0
+RESET
+$Comp
+L SMMD_ver.2.0-rescue:Conn_02x03_Top_Bottom-Connector_Generic J?
+U 1 1 65A22C72
+P 2425 8275
+AR Path="/62C2CE4F/65A22C72" Ref="J?"  Part="1" 
+AR Path="/65A22C72" Ref="J1"  Part="1" 
+AR Path="/624D0384/65A22C72" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22C72" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C72" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22C72" Ref="J?"  Part="1" 
+F 0 "J1" H 2475 8592 50  0000 C CNN
+F 1 "ISP" H 2475 8501 50  0000 C CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical" H 2425 8275 50  0001 C CNN
+F 3 "~" H 2425 8275 50  0001 C CNN
+	1    2425 8275
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2175 8175 2225 8175
+Wire Wire Line
+	2175 8275 2225 8275
+Wire Wire Line
+	2175 8375 2225 8375
+Wire Wire Line
+	2725 8275 2775 8275
+Text Notes 2325 8600 0    50   ~ 0
+ISP_pin
+Text GLabel 2775 8275 2    50   Input ~ 0
+0
+Text GLabel 2175 8175 0    50   Input ~ 0
+1
+Text Notes 2925 8325 0    50   ~ 0
+MOSI
+Text Notes 1875 8225 0    50   ~ 0
+MISO
+Wire Wire Line
+	7400 7650 7400 7800
+Wire Wire Line
+	7800 2825 8000 2825
+Text GLabel 2750 7000 2    50   Output ~ 0
+DTR
+Wire Wire Line
+	2750 7200 2675 7200
+Wire Wire Line
+	2675 7100 2750 7100
+Wire Wire Line
+	2675 7000 2750 7000
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22C87
+P 3025 7100
+AR Path="/62C2CE4F/65A22C87" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C87" Ref="#PWR06"  Part="1" 
+AR Path="/624D0384/65A22C87" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22C87" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C87" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C87" Ref="#PWR?"  Part="1" 
+F 0 "#PWR06" H 3025 6950 50  0001 C CNN
+F 1 "+5V" H 3040 7273 50  0000 C CNN
+F 2 "" H 3025 7100 50  0001 C CNN
+F 3 "" H 3025 7100 50  0001 C CNN
+	1    3025 7100
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x06-Connector_Generic J?
+U 1 1 65A22C8D
+P 2475 7200
+AR Path="/64412611/65A22C8D" Ref="J?"  Part="1" 
+AR Path="/65A22C8D" Ref="J2"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C8D" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22C8D" Ref="J?"  Part="1" 
+F 0 "J2" H 2675 7050 50  0000 C CNN
+F 1 "USB_Serial" H 2750 6975 50  0000 C CNN
+F 2 "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical" H 2475 7200 50  0001 C CNN
+F 3 "~" H 2475 7200 50  0001 C CNN
+	1    2475 7200
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22C93
+P 2675 7675
+AR Path="/6BE0AAFA/65A22C93" Ref="#PWR?"  Part="1" 
+AR Path="/65A22C93" Ref="#PWR05"  Part="1" 
+AR Path="/64412611/65A22C93" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22C93" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22C93" Ref="#PWR?"  Part="1" 
+F 0 "#PWR05" H 2675 7425 50  0001 C CNN
+F 1 "GND" H 2680 7502 50  0000 C CNN
+F 2 "" H 2675 7675 50  0001 C CNN
+F 3 "" H 2675 7675 50  0001 C CNN
+	1    2675 7675
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2675 7300 3025 7300
+Wire Wire Line
+	3025 7100 3025 7300
+Wire Wire Line
+	2675 7500 2675 7675
+Text Notes 2150 9000 0    197  ~ 39
+Connectivity
+Text Notes 2300 7150 0    50   ~ 0
+RX
+Text Notes 2300 7250 0    50   ~ 0
+TX
+Text Notes 2350 7775 0    50   ~ 0
+UART
+Text Notes 7750 7950 0    197  ~ 39
+MCU
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22CA2
+P 13475 1800
+AR Path="/6480929E/646ACC14/65A22CA2" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22CA2" Ref="R?"  Part="1" 
+AR Path="/65A22CA2" Ref="R24"  Part="1" 
+F 0 "R24" H 13545 1846 50  0000 L CNN
+F 1 "10k" H 13545 1755 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 13405 1800 50  0001 C CNN
+F 3 "~" H 13475 1800 50  0001 C CNN
+	1    13475 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22CA8
+P 12225 1525
+AR Path="/62C2CE4F/65A22CA8" Ref="#PWR?"  Part="1" 
+AR Path="/65A22CA8" Ref="#PWR046"  Part="1" 
+AR Path="/624D0384/65A22CA8" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22CA8" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22CA8" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22CA8" Ref="#PWR?"  Part="1" 
+F 0 "#PWR046" H 12225 1375 50  0001 C CNN
+F 1 "+5V" H 12240 1698 50  0000 C CNN
+F 2 "" H 12225 1525 50  0001 C CNN
+F 3 "" H 12225 1525 50  0001 C CNN
+	1    12225 1525
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22CAE
+P 13225 1800
+AR Path="/6480929E/646ACC14/65A22CAE" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22CAE" Ref="R?"  Part="1" 
+AR Path="/65A22CAE" Ref="R23"  Part="1" 
+F 0 "R23" H 13295 1846 50  0000 L CNN
+F 1 "10k" H 13295 1755 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 13155 1800 50  0001 C CNN
+F 3 "~" H 13225 1800 50  0001 C CNN
+	1    13225 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22CB4
+P 12975 1800
+AR Path="/6480929E/646ACC14/65A22CB4" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22CB4" Ref="R?"  Part="1" 
+AR Path="/65A22CB4" Ref="R22"  Part="1" 
+F 0 "R22" H 13045 1846 50  0000 L CNN
+F 1 "10k" H 13045 1755 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 12905 1800 50  0001 C CNN
+F 3 "~" H 12975 1800 50  0001 C CNN
+	1    12975 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22CBA
+P 12725 1800
+AR Path="/6480929E/646ACC14/65A22CBA" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22CBA" Ref="R?"  Part="1" 
+AR Path="/65A22CBA" Ref="R21"  Part="1" 
+F 0 "R21" H 12795 1846 50  0000 L CNN
+F 1 "10k" H 12795 1755 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 12655 1800 50  0001 C CNN
+F 3 "~" H 12725 1800 50  0001 C CNN
+	1    12725 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22CC0
+P 12475 1800
+AR Path="/6480929E/646ACC14/65A22CC0" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22CC0" Ref="R?"  Part="1" 
+AR Path="/65A22CC0" Ref="R17"  Part="1" 
+F 0 "R17" H 12545 1846 50  0000 L CNN
+F 1 "10k" H 12545 1755 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 12405 1800 50  0001 C CNN
+F 3 "~" H 12475 1800 50  0001 C CNN
+	1    12475 1800
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22CC6
+P 12225 1800
+AR Path="/6480929E/646ACC14/65A22CC6" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22CC6" Ref="R?"  Part="1" 
+AR Path="/65A22CC6" Ref="R16"  Part="1" 
+F 0 "R16" H 12295 1846 50  0000 L CNN
+F 1 "10k" H 12295 1755 50  0000 L CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 12155 1800 50  0001 C CNN
+F 3 "~" H 12225 1800 50  0001 C CNN
+	1    12225 1800
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	13225 1950 13225 2225
+Wire Wire Line
+	12225 1525 12225 1650
+Wire Wire Line
+	12225 1650 12475 1650
+Connection ~ 12225 1650
+Connection ~ 12475 1650
+Wire Wire Line
+	12475 1650 12725 1650
+Connection ~ 12725 1650
+Wire Wire Line
+	12725 1650 12975 1650
+Connection ~ 12975 1650
+Wire Wire Line
+	12975 1650 13225 1650
+Connection ~ 13225 1650
+Wire Wire Line
+	13225 1650 13475 1650
+Wire Wire Line
+	14200 2075 14200 2125
+Wire Wire Line
+	13475 1950 13800 1950
+Wire Wire Line
+	13800 1950 13800 2075
+Wire Wire Line
+	13625 2075 13800 2075
+Wire Wire Line
+	13800 2225 13225 2225
+Wire Wire Line
+	13800 2225 13800 2350
+Wire Wire Line
+	13625 2350 13800 2350
+Wire Wire Line
+	13625 2625 13800 2625
+Wire Wire Line
+	13800 2500 12975 2500
+Wire Wire Line
+	13800 2500 13800 2625
+Wire Wire Line
+	12975 2500 12975 1950
+Wire Wire Line
+	13800 2775 12725 2775
+Wire Wire Line
+	13800 2775 13800 2900
+Wire Wire Line
+	12725 2775 12725 1950
+Wire Wire Line
+	13625 2900 13800 2900
+Wire Wire Line
+	13625 3175 13800 3175
+Wire Wire Line
+	13625 3450 13800 3450
+Wire Wire Line
+	13800 3050 12475 3050
+Wire Wire Line
+	13800 3050 13800 3175
+Wire Wire Line
+	12475 3050 12475 1950
+Wire Wire Line
+	13800 3325 12225 3325
+Wire Wire Line
+	13800 3325 13800 3450
+Wire Wire Line
+	12225 3325 12225 1950
+Text GLabel 12175 7525 0    50   Input ~ 0
+A3
+Text GLabel 12175 8225 0    50   Input ~ 0
+A6
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22CF1
+P 15575 8825
+AR Path="/62C2CE4F/65A22CF1" Ref="J?"  Part="1" 
+AR Path="/65A22CF1" Ref="J22"  Part="1" 
+AR Path="/624D0384/65A22CF1" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22CF1" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22CF1" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22CF1" Ref="J?"  Part="1" 
+F 0 "J22" V 15625 8975 50  0000 L CNN
+F 1 "BRS" V 15725 8675 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 15575 8825 50  0001 C CNN
+F 3 "~" H 15575 8825 50  0001 C CNN
+	1    15575 8825
+	1    0    0    -1  
+$EndComp
+Text GLabel 12225 8925 0    50   Input ~ 0
+2
+Text GLabel 12175 6825 0    50   Input ~ 0
+A0
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22D10
+P 11975 6625
+AR Path="/62C2CE4F/65A22D10" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D10" Ref="#PWR042"  Part="1" 
+AR Path="/624D0384/65A22D10" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D10" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D10" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D10" Ref="#PWR?"  Part="1" 
+F 0 "#PWR042" H 11975 6475 50  0001 C CNN
+F 1 "+5V" H 11990 6798 50  0000 C CNN
+F 2 "" H 11975 6625 50  0001 C CNN
+F 3 "" H 11975 6625 50  0001 C CNN
+	1    11975 6625
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22D16
+P 11625 6775
+AR Path="/62C2CE4F/65A22D16" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D16" Ref="#PWR036"  Part="1" 
+AR Path="/624D0384/65A22D16" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D16" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D16" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D16" Ref="#PWR?"  Part="1" 
+F 0 "#PWR036" H 11625 6525 50  0001 C CNN
+F 1 "GND" H 11630 6602 50  0000 C CNN
+F 2 "" H 11625 6775 50  0001 C CNN
+F 3 "" H 11625 6775 50  0001 C CNN
+	1    11625 6775
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22D1C
+P 11775 6625
+AR Path="/62C2CE4F/65A22D1C" Ref="C?"  Part="1" 
+AR Path="/65A22D1C" Ref="C12"  Part="1" 
+AR Path="/624D0384/65A22D1C" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22D1C" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D1C" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22D1C" Ref="C?"  Part="1" 
+F 0 "C12" V 11975 6625 50  0000 L CNN
+F 1 "0.1u" V 11890 6580 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 11813 6475 50  0001 C CNN
+F 3 "~" H 11775 6625 50  0001 C CNN
+	1    11775 6625
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	11625 6775 11625 6725
+Wire Wire Line
+	11925 6625 11975 6625
+Connection ~ 11975 6625
+Wire Wire Line
+	11625 6725 11625 6625
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22D26
+P 11975 7325
+AR Path="/62C2CE4F/65A22D26" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D26" Ref="#PWR043"  Part="1" 
+AR Path="/624D0384/65A22D26" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D26" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D26" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D26" Ref="#PWR?"  Part="1" 
+F 0 "#PWR043" H 11975 7175 50  0001 C CNN
+F 1 "+5V" H 11990 7498 50  0000 C CNN
+F 2 "" H 11975 7325 50  0001 C CNN
+F 3 "" H 11975 7325 50  0001 C CNN
+	1    11975 7325
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22D2C
+P 11625 7475
+AR Path="/62C2CE4F/65A22D2C" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D2C" Ref="#PWR037"  Part="1" 
+AR Path="/624D0384/65A22D2C" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D2C" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D2C" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D2C" Ref="#PWR?"  Part="1" 
+F 0 "#PWR037" H 11625 7225 50  0001 C CNN
+F 1 "GND" H 11630 7302 50  0000 C CNN
+F 2 "" H 11625 7475 50  0001 C CNN
+F 3 "" H 11625 7475 50  0001 C CNN
+	1    11625 7475
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22D32
+P 11775 7325
+AR Path="/62C2CE4F/65A22D32" Ref="C?"  Part="1" 
+AR Path="/65A22D32" Ref="C13"  Part="1" 
+AR Path="/624D0384/65A22D32" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22D32" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D32" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22D32" Ref="C?"  Part="1" 
+F 0 "C13" V 11975 7325 50  0000 L CNN
+F 1 "0.1u" V 11890 7280 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 11813 7175 50  0001 C CNN
+F 3 "~" H 11775 7325 50  0001 C CNN
+	1    11775 7325
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	11625 7475 11625 7425
+Wire Wire Line
+	11975 7325 12175 7325
+Wire Wire Line
+	11925 7325 11975 7325
+Connection ~ 11975 7325
+Wire Wire Line
+	11625 7425 11625 7325
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22D3D
+P 11975 8025
+AR Path="/62C2CE4F/65A22D3D" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D3D" Ref="#PWR044"  Part="1" 
+AR Path="/624D0384/65A22D3D" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D3D" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D3D" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D3D" Ref="#PWR?"  Part="1" 
+F 0 "#PWR044" H 11975 7875 50  0001 C CNN
+F 1 "+5V" H 11990 8198 50  0000 C CNN
+F 2 "" H 11975 8025 50  0001 C CNN
+F 3 "" H 11975 8025 50  0001 C CNN
+	1    11975 8025
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22D43
+P 11625 8175
+AR Path="/62C2CE4F/65A22D43" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D43" Ref="#PWR038"  Part="1" 
+AR Path="/624D0384/65A22D43" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D43" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D43" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D43" Ref="#PWR?"  Part="1" 
+F 0 "#PWR038" H 11625 7925 50  0001 C CNN
+F 1 "GND" H 11630 8002 50  0000 C CNN
+F 2 "" H 11625 8175 50  0001 C CNN
+F 3 "" H 11625 8175 50  0001 C CNN
+	1    11625 8175
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22D49
+P 11775 8025
+AR Path="/62C2CE4F/65A22D49" Ref="C?"  Part="1" 
+AR Path="/65A22D49" Ref="C14"  Part="1" 
+AR Path="/624D0384/65A22D49" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22D49" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D49" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22D49" Ref="C?"  Part="1" 
+F 0 "C14" V 11975 8025 50  0000 L CNN
+F 1 "0.1u" V 11890 7980 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 11813 7875 50  0001 C CNN
+F 3 "~" H 11775 8025 50  0001 C CNN
+	1    11775 8025
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	11625 8175 11625 8125
+Wire Wire Line
+	11975 8025 12175 8025
+Wire Wire Line
+	11925 8025 11975 8025
+Connection ~ 11975 8025
+Wire Wire Line
+	11625 8125 11625 8025
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22D54
+P 12025 8725
+AR Path="/62C2CE4F/65A22D54" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D54" Ref="#PWR045"  Part="1" 
+AR Path="/624D0384/65A22D54" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D54" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D54" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D54" Ref="#PWR?"  Part="1" 
+F 0 "#PWR045" H 12025 8575 50  0001 C CNN
+F 1 "+5V" H 12040 8898 50  0000 C CNN
+F 2 "" H 12025 8725 50  0001 C CNN
+F 3 "" H 12025 8725 50  0001 C CNN
+	1    12025 8725
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22D5A
+P 11675 8875
+AR Path="/62C2CE4F/65A22D5A" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D5A" Ref="#PWR039"  Part="1" 
+AR Path="/624D0384/65A22D5A" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D5A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D5A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D5A" Ref="#PWR?"  Part="1" 
+F 0 "#PWR039" H 11675 8625 50  0001 C CNN
+F 1 "GND" H 11680 8702 50  0000 C CNN
+F 2 "" H 11675 8875 50  0001 C CNN
+F 3 "" H 11675 8875 50  0001 C CNN
+	1    11675 8875
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22D60
+P 11825 8725
+AR Path="/62C2CE4F/65A22D60" Ref="C?"  Part="1" 
+AR Path="/65A22D60" Ref="C15"  Part="1" 
+AR Path="/624D0384/65A22D60" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22D60" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D60" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22D60" Ref="C?"  Part="1" 
+F 0 "C15" V 12025 8725 50  0000 L CNN
+F 1 "0.1u" V 11940 8680 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 11863 8575 50  0001 C CNN
+F 3 "~" H 11825 8725 50  0001 C CNN
+	1    11825 8725
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	11675 8875 11675 8825
+Wire Wire Line
+	12025 8725 12225 8725
+Wire Wire Line
+	11975 8725 12025 8725
+Connection ~ 12025 8725
+Wire Wire Line
+	11675 8825 11675 8725
+Connection ~ 11675 8825
+Wire Wire Line
+	11675 8825 12225 8825
+Connection ~ 11625 8125
+Wire Wire Line
+	11625 8125 12175 8125
+Connection ~ 11625 7425
+Wire Wire Line
+	11625 7425 12175 7425
+Connection ~ 11625 6725
+Wire Wire Line
+	13775 6725 14325 6725
+Connection ~ 13775 6725
+Wire Wire Line
+	12725 6725 13275 6725
+Connection ~ 12725 6725
+Wire Wire Line
+	12725 7425 13275 7425
+Connection ~ 12725 7425
+Wire Wire Line
+	11625 6000 12175 6000
+Connection ~ 11625 6000
+Wire Wire Line
+	12725 8825 13275 8825
+Connection ~ 12725 8825
+Wire Wire Line
+	14825 8825 15375 8825
+Connection ~ 14825 8825
+Wire Wire Line
+	13775 7425 14325 7425
+Connection ~ 13775 7425
+Wire Notes Line
+	11525 8425 15875 8425
+Wire Wire Line
+	11625 6000 11625 5900
+Connection ~ 11975 5900
+Wire Wire Line
+	11925 5900 11975 5900
+Wire Wire Line
+	11975 5900 12175 5900
+Wire Wire Line
+	11625 6050 11625 6000
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22D8A
+P 11775 5900
+AR Path="/62C2CE4F/65A22D8A" Ref="C?"  Part="1" 
+AR Path="/65A22D8A" Ref="C11"  Part="1" 
+AR Path="/624D0384/65A22D8A" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22D8A" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D8A" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22D8A" Ref="C?"  Part="1" 
+F 0 "C11" V 11975 5900 50  0000 L CNN
+F 1 "0.1u" V 11890 5855 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 11813 5750 50  0001 C CNN
+F 3 "~" H 11775 5900 50  0001 C CNN
+	1    11775 5900
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22D90
+P 11625 6050
+AR Path="/62C2CE4F/65A22D90" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D90" Ref="#PWR035"  Part="1" 
+AR Path="/624D0384/65A22D90" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D90" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D90" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D90" Ref="#PWR?"  Part="1" 
+F 0 "#PWR035" H 11625 5800 50  0001 C CNN
+F 1 "GND" H 11630 5877 50  0000 C CNN
+F 2 "" H 11625 6050 50  0001 C CNN
+F 3 "" H 11625 6050 50  0001 C CNN
+	1    11625 6050
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22D96
+P 11975 5900
+AR Path="/62C2CE4F/65A22D96" Ref="#PWR?"  Part="1" 
+AR Path="/65A22D96" Ref="#PWR041"  Part="1" 
+AR Path="/624D0384/65A22D96" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22D96" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D96" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22D96" Ref="#PWR?"  Part="1" 
+F 0 "#PWR041" H 11975 5750 50  0001 C CNN
+F 1 "+5V" H 11990 6073 50  0000 C CNN
+F 2 "" H 11975 5900 50  0001 C CNN
+F 3 "" H 11975 5900 50  0001 C CNN
+	1    11975 5900
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22D9C
+P 13475 8825
+AR Path="/62C2CE4F/65A22D9C" Ref="J?"  Part="1" 
+AR Path="/65A22D9C" Ref="J18"  Part="1" 
+AR Path="/624D0384/65A22D9C" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22D9C" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22D9C" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22D9C" Ref="J?"  Part="1" 
+F 0 "J18" V 13525 8975 50  0000 L CNN
+F 1 "FRS" V 13625 8675 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 13475 8825 50  0001 C CNN
+F 3 "~" H 13475 8825 50  0001 C CNN
+	1    13475 8825
+	1    0    0    -1  
+$EndComp
+Text GLabel 13275 8925 0    50   Input ~ 0
+3
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22DA3
+P 13075 8725
+AR Path="/62C2CE4F/65A22DA3" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DA3" Ref="#PWR054"  Part="1" 
+AR Path="/624D0384/65A22DA3" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DA3" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DA3" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DA3" Ref="#PWR?"  Part="1" 
+F 0 "#PWR054" H 13075 8575 50  0001 C CNN
+F 1 "+5V" H 13090 8898 50  0000 C CNN
+F 2 "" H 13075 8725 50  0001 C CNN
+F 3 "" H 13075 8725 50  0001 C CNN
+	1    13075 8725
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22DA9
+P 12725 8875
+AR Path="/62C2CE4F/65A22DA9" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DA9" Ref="#PWR050"  Part="1" 
+AR Path="/624D0384/65A22DA9" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DA9" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DA9" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DA9" Ref="#PWR?"  Part="1" 
+F 0 "#PWR050" H 12725 8625 50  0001 C CNN
+F 1 "GND" H 12730 8702 50  0000 C CNN
+F 2 "" H 12725 8875 50  0001 C CNN
+F 3 "" H 12725 8875 50  0001 C CNN
+	1    12725 8875
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22DAF
+P 12875 8725
+AR Path="/62C2CE4F/65A22DAF" Ref="C?"  Part="1" 
+AR Path="/65A22DAF" Ref="C19"  Part="1" 
+AR Path="/624D0384/65A22DAF" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22DAF" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DAF" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22DAF" Ref="C?"  Part="1" 
+F 0 "C19" V 13075 8725 50  0000 L CNN
+F 1 "0.1u" V 12990 8680 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 12913 8575 50  0001 C CNN
+F 3 "~" H 12875 8725 50  0001 C CNN
+	1    12875 8725
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	12725 8875 12725 8825
+Wire Wire Line
+	13075 8725 13275 8725
+Wire Wire Line
+	13025 8725 13075 8725
+Connection ~ 13075 8725
+Wire Wire Line
+	12725 8825 12725 8725
+Wire Wire Line
+	14825 8825 14825 8725
+Connection ~ 15175 8725
+Wire Wire Line
+	15125 8725 15175 8725
+Wire Wire Line
+	15175 8725 15375 8725
+Wire Wire Line
+	14825 8875 14825 8825
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22DBF
+P 14975 8725
+AR Path="/62C2CE4F/65A22DBF" Ref="C?"  Part="1" 
+AR Path="/65A22DBF" Ref="C23"  Part="1" 
+AR Path="/624D0384/65A22DBF" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22DBF" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DBF" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22DBF" Ref="C?"  Part="1" 
+F 0 "C23" V 15175 8725 50  0000 L CNN
+F 1 "0.1u" V 15090 8680 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 15013 8575 50  0001 C CNN
+F 3 "~" H 14975 8725 50  0001 C CNN
+	1    14975 8725
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22DC5
+P 14825 8875
+AR Path="/62C2CE4F/65A22DC5" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DC5" Ref="#PWR068"  Part="1" 
+AR Path="/624D0384/65A22DC5" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DC5" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DC5" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DC5" Ref="#PWR?"  Part="1" 
+F 0 "#PWR068" H 14825 8625 50  0001 C CNN
+F 1 "GND" H 14830 8702 50  0000 C CNN
+F 2 "" H 14825 8875 50  0001 C CNN
+F 3 "" H 14825 8875 50  0001 C CNN
+	1    14825 8875
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22DCB
+P 15175 8725
+AR Path="/62C2CE4F/65A22DCB" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DCB" Ref="#PWR069"  Part="1" 
+AR Path="/624D0384/65A22DCB" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DCB" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DCB" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DCB" Ref="#PWR?"  Part="1" 
+F 0 "#PWR069" H 15175 8575 50  0001 C CNN
+F 1 "+5V" H 15190 8898 50  0000 C CNN
+F 2 "" H 15175 8725 50  0001 C CNN
+F 3 "" H 15175 8725 50  0001 C CNN
+	1    15175 8725
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	14075 8725 14125 8725
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22DD2
+P 13925 8725
+AR Path="/62C2CE4F/65A22DD2" Ref="C?"  Part="1" 
+AR Path="/65A22DD2" Ref="C22"  Part="1" 
+AR Path="/624D0384/65A22DD2" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22DD2" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DD2" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22DD2" Ref="C?"  Part="1" 
+F 0 "C22" V 14125 8725 50  0000 L CNN
+F 1 "0.1u" V 14040 8680 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 13963 8575 50  0001 C CNN
+F 3 "~" H 13925 8725 50  0001 C CNN
+	1    13925 8725
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22DD8
+P 13775 8875
+AR Path="/62C2CE4F/65A22DD8" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DD8" Ref="#PWR058"  Part="1" 
+AR Path="/624D0384/65A22DD8" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DD8" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DD8" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DD8" Ref="#PWR?"  Part="1" 
+F 0 "#PWR058" H 13775 8625 50  0001 C CNN
+F 1 "GND" H 13780 8702 50  0000 C CNN
+F 2 "" H 13775 8875 50  0001 C CNN
+F 3 "" H 13775 8875 50  0001 C CNN
+	1    13775 8875
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22DDE
+P 14125 8725
+AR Path="/62C2CE4F/65A22DDE" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DDE" Ref="#PWR061"  Part="1" 
+AR Path="/624D0384/65A22DDE" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DDE" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DDE" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DDE" Ref="#PWR?"  Part="1" 
+F 0 "#PWR061" H 14125 8575 50  0001 C CNN
+F 1 "+5V" H 14140 8898 50  0000 C CNN
+F 2 "" H 14125 8725 50  0001 C CNN
+F 3 "" H 14125 8725 50  0001 C CNN
+	1    14125 8725
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	13775 7425 13775 7325
+Connection ~ 14125 7325
+Wire Wire Line
+	14075 7325 14125 7325
+Wire Wire Line
+	14125 7325 14325 7325
+Wire Wire Line
+	13775 7475 13775 7425
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22DE9
+P 13925 7325
+AR Path="/62C2CE4F/65A22DE9" Ref="C?"  Part="1" 
+AR Path="/65A22DE9" Ref="C21"  Part="1" 
+AR Path="/624D0384/65A22DE9" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22DE9" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DE9" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22DE9" Ref="C?"  Part="1" 
+F 0 "C21" V 14125 7325 50  0000 L CNN
+F 1 "0.1u" V 14040 7280 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 13963 7175 50  0001 C CNN
+F 3 "~" H 13925 7325 50  0001 C CNN
+	1    13925 7325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22DEF
+P 13775 7475
+AR Path="/62C2CE4F/65A22DEF" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DEF" Ref="#PWR057"  Part="1" 
+AR Path="/624D0384/65A22DEF" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DEF" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DEF" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DEF" Ref="#PWR?"  Part="1" 
+F 0 "#PWR057" H 13775 7225 50  0001 C CNN
+F 1 "GND" H 13780 7302 50  0000 C CNN
+F 2 "" H 13775 7475 50  0001 C CNN
+F 3 "" H 13775 7475 50  0001 C CNN
+	1    13775 7475
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22DF5
+P 14125 7325
+AR Path="/62C2CE4F/65A22DF5" Ref="#PWR?"  Part="1" 
+AR Path="/65A22DF5" Ref="#PWR060"  Part="1" 
+AR Path="/624D0384/65A22DF5" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22DF5" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22DF5" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22DF5" Ref="#PWR?"  Part="1" 
+F 0 "#PWR060" H 14125 7175 50  0001 C CNN
+F 1 "+5V" H 14140 7498 50  0000 C CNN
+F 2 "" H 14125 7325 50  0001 C CNN
+F 3 "" H 14125 7325 50  0001 C CNN
+	1    14125 7325
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	13775 6725 13775 6625
+Connection ~ 14125 6625
+Wire Wire Line
+	14075 6625 14125 6625
+Wire Wire Line
+	14125 6625 14325 6625
+Wire Wire Line
+	13775 6775 13775 6725
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22E00
+P 13925 6625
+AR Path="/62C2CE4F/65A22E00" Ref="C?"  Part="1" 
+AR Path="/65A22E00" Ref="C20"  Part="1" 
+AR Path="/624D0384/65A22E00" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22E00" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E00" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22E00" Ref="C?"  Part="1" 
+F 0 "C20" V 14125 6625 50  0000 L CNN
+F 1 "0.1u" V 14040 6580 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 13963 6475 50  0001 C CNN
+F 3 "~" H 13925 6625 50  0001 C CNN
+	1    13925 6625
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22E06
+P 13775 6775
+AR Path="/62C2CE4F/65A22E06" Ref="#PWR?"  Part="1" 
+AR Path="/65A22E06" Ref="#PWR056"  Part="1" 
+AR Path="/624D0384/65A22E06" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22E06" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E06" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22E06" Ref="#PWR?"  Part="1" 
+F 0 "#PWR056" H 13775 6525 50  0001 C CNN
+F 1 "GND" H 13780 6602 50  0000 C CNN
+F 2 "" H 13775 6775 50  0001 C CNN
+F 3 "" H 13775 6775 50  0001 C CNN
+	1    13775 6775
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22E0C
+P 14125 6625
+AR Path="/62C2CE4F/65A22E0C" Ref="#PWR?"  Part="1" 
+AR Path="/65A22E0C" Ref="#PWR059"  Part="1" 
+AR Path="/624D0384/65A22E0C" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22E0C" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E0C" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22E0C" Ref="#PWR?"  Part="1" 
+F 0 "#PWR059" H 14125 6475 50  0001 C CNN
+F 1 "+5V" H 14140 6798 50  0000 C CNN
+F 2 "" H 14125 6625 50  0001 C CNN
+F 3 "" H 14125 6625 50  0001 C CNN
+	1    14125 6625
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	12725 6725 12725 6625
+Connection ~ 13075 6625
+Wire Wire Line
+	13025 6625 13075 6625
+Wire Wire Line
+	13075 6625 13275 6625
+Wire Wire Line
+	12725 6775 12725 6725
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22E17
+P 12875 6625
+AR Path="/62C2CE4F/65A22E17" Ref="C?"  Part="1" 
+AR Path="/65A22E17" Ref="C16"  Part="1" 
+AR Path="/624D0384/65A22E17" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22E17" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E17" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22E17" Ref="C?"  Part="1" 
+F 0 "C16" V 13075 6625 50  0000 L CNN
+F 1 "0.1u" V 12990 6580 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 12913 6475 50  0001 C CNN
+F 3 "~" H 12875 6625 50  0001 C CNN
+	1    12875 6625
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22E1D
+P 12725 6775
+AR Path="/62C2CE4F/65A22E1D" Ref="#PWR?"  Part="1" 
+AR Path="/65A22E1D" Ref="#PWR047"  Part="1" 
+AR Path="/624D0384/65A22E1D" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22E1D" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E1D" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22E1D" Ref="#PWR?"  Part="1" 
+F 0 "#PWR047" H 12725 6525 50  0001 C CNN
+F 1 "GND" H 12730 6602 50  0000 C CNN
+F 2 "" H 12725 6775 50  0001 C CNN
+F 3 "" H 12725 6775 50  0001 C CNN
+	1    12725 6775
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22E23
+P 13075 6625
+AR Path="/62C2CE4F/65A22E23" Ref="#PWR?"  Part="1" 
+AR Path="/65A22E23" Ref="#PWR051"  Part="1" 
+AR Path="/624D0384/65A22E23" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22E23" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E23" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22E23" Ref="#PWR?"  Part="1" 
+F 0 "#PWR051" H 13075 6475 50  0001 C CNN
+F 1 "+5V" H 13090 6798 50  0000 C CNN
+F 2 "" H 13075 6625 50  0001 C CNN
+F 3 "" H 13075 6625 50  0001 C CNN
+	1    13075 6625
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	12725 7425 12725 7325
+Connection ~ 13075 7325
+Wire Wire Line
+	13025 7325 13075 7325
+Wire Wire Line
+	13075 7325 13275 7325
+Wire Wire Line
+	12725 7475 12725 7425
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22E2E
+P 12875 7325
+AR Path="/62C2CE4F/65A22E2E" Ref="C?"  Part="1" 
+AR Path="/65A22E2E" Ref="C17"  Part="1" 
+AR Path="/624D0384/65A22E2E" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22E2E" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E2E" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22E2E" Ref="C?"  Part="1" 
+F 0 "C17" V 13075 7325 50  0000 L CNN
+F 1 "0.1u" V 12990 7280 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 12913 7175 50  0001 C CNN
+F 3 "~" H 12875 7325 50  0001 C CNN
+	1    12875 7325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22E34
+P 12725 7475
+AR Path="/62C2CE4F/65A22E34" Ref="#PWR?"  Part="1" 
+AR Path="/65A22E34" Ref="#PWR048"  Part="1" 
+AR Path="/624D0384/65A22E34" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22E34" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E34" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22E34" Ref="#PWR?"  Part="1" 
+F 0 "#PWR048" H 12725 7225 50  0001 C CNN
+F 1 "GND" H 12730 7302 50  0000 C CNN
+F 2 "" H 12725 7475 50  0001 C CNN
+F 3 "" H 12725 7475 50  0001 C CNN
+	1    12725 7475
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22E3A
+P 13075 7325
+AR Path="/62C2CE4F/65A22E3A" Ref="#PWR?"  Part="1" 
+AR Path="/65A22E3A" Ref="#PWR052"  Part="1" 
+AR Path="/624D0384/65A22E3A" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22E3A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E3A" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22E3A" Ref="#PWR?"  Part="1" 
+F 0 "#PWR052" H 13075 7175 50  0001 C CNN
+F 1 "+5V" H 13090 7498 50  0000 C CNN
+F 2 "" H 13075 7325 50  0001 C CNN
+F 3 "" H 13075 7325 50  0001 C CNN
+	1    13075 7325
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E57
+P 13475 6725
+AR Path="/62C2CE4F/65A22E57" Ref="J?"  Part="1" 
+AR Path="/65A22E57" Ref="J15"  Part="1" 
+AR Path="/624D0384/65A22E57" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E57" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E57" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E57" Ref="J?"  Part="1" 
+F 0 "J15" V 13525 6875 50  0000 L CNN
+F 1 "OS1" V 13625 6575 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 13475 6725 50  0001 C CNN
+F 3 "~" H 13475 6725 50  0001 C CNN
+	1    13475 6725
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E5D
+P 13475 7425
+AR Path="/62C2CE4F/65A22E5D" Ref="J?"  Part="1" 
+AR Path="/65A22E5D" Ref="J16"  Part="1" 
+AR Path="/624D0384/65A22E5D" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E5D" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E5D" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E5D" Ref="J?"  Part="1" 
+F 0 "J16" V 13525 7575 50  0000 L CNN
+F 1 "OS4" V 13625 7275 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 13475 7425 50  0001 C CNN
+F 3 "~" H 13475 7425 50  0001 C CNN
+	1    13475 7425
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E63
+P 14525 6725
+AR Path="/62C2CE4F/65A22E63" Ref="J?"  Part="1" 
+AR Path="/65A22E63" Ref="J19"  Part="1" 
+AR Path="/624D0384/65A22E63" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E63" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E63" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E63" Ref="J?"  Part="1" 
+F 0 "J19" V 14575 6875 50  0000 L CNN
+F 1 "OS2" V 14675 6575 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 14525 6725 50  0001 C CNN
+F 3 "~" H 14525 6725 50  0001 C CNN
+	1    14525 6725
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E69
+P 14525 7425
+AR Path="/62C2CE4F/65A22E69" Ref="J?"  Part="1" 
+AR Path="/65A22E69" Ref="J20"  Part="1" 
+AR Path="/624D0384/65A22E69" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E69" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E69" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E69" Ref="J?"  Part="1" 
+F 0 "J20" V 14575 7575 50  0000 L CNN
+F 1 "OS5" V 14675 7225 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 14525 7425 50  0001 C CNN
+F 3 "~" H 14525 7425 50  0001 C CNN
+	1    14525 7425
+	1    0    0    -1  
+$EndComp
+Text GLabel 14325 6825 0    50   Input ~ 0
+A2
+Text Notes 15350 9200 0    50   ~ 0
+Line_senser
+Text Notes 11750 6300 0    50   ~ 0
+Start_module
+Text Notes 3500 7375 0    50   ~ 0
+Safety
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E74
+P 12375 6000
+AR Path="/62C2CE4F/65A22E74" Ref="J?"  Part="1" 
+AR Path="/65A22E74" Ref="J10"  Part="1" 
+AR Path="/624D0384/65A22E74" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E74" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E74" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E74" Ref="J?"  Part="1" 
+F 0 "J10" V 12425 6150 50  0000 L CNN
+F 1 "module" V 12525 5850 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 12375 6000 50  0001 C CNN
+F 3 "~" H 12375 6000 50  0001 C CNN
+	1    12375 6000
+	1    0    0    -1  
+$EndComp
+Text GLabel 12175 6100 0    50   Input ~ 0
+6
+Text GLabel 14325 7525 0    50   Input ~ 0
+A5
+Text GLabel 13275 7525 0    50   Input ~ 0
+A4
+Text GLabel 13275 6825 0    50   Input ~ 0
+A1
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E7F
+P 12425 8825
+AR Path="/62C2CE4F/65A22E7F" Ref="J?"  Part="1" 
+AR Path="/65A22E7F" Ref="J14"  Part="1" 
+AR Path="/624D0384/65A22E7F" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E7F" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E7F" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E7F" Ref="J?"  Part="1" 
+F 0 "J14" V 12475 8975 50  0000 L CNN
+F 1 "FLS" V 12575 8675 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 12425 8825 50  0001 C CNN
+F 3 "~" H 12425 8825 50  0001 C CNN
+	1    12425 8825
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E8B
+P 12375 8125
+AR Path="/62C2CE4F/65A22E8B" Ref="J?"  Part="1" 
+AR Path="/65A22E8B" Ref="J13"  Part="1" 
+AR Path="/624D0384/65A22E8B" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E8B" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E8B" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E8B" Ref="J?"  Part="1" 
+F 0 "J13" V 12425 8275 50  0000 L CNN
+F 1 "OS6" V 12525 7975 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 12375 8125 50  0001 C CNN
+F 3 "~" H 12375 8125 50  0001 C CNN
+	1    12375 8125
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E91
+P 12375 7425
+AR Path="/62C2CE4F/65A22E91" Ref="J?"  Part="1" 
+AR Path="/65A22E91" Ref="J12"  Part="1" 
+AR Path="/624D0384/65A22E91" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E91" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E91" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E91" Ref="J?"  Part="1" 
+F 0 "J12" V 12425 7575 50  0000 L CNN
+F 1 "OS3" V 12525 7275 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 12375 7425 50  0001 C CNN
+F 3 "~" H 12375 7425 50  0001 C CNN
+	1    12375 7425
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	11975 6625 12175 6625
+Wire Wire Line
+	11625 6725 12175 6725
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22E99
+P 12375 6725
+AR Path="/62C2CE4F/65A22E99" Ref="J?"  Part="1" 
+AR Path="/65A22E99" Ref="J11"  Part="1" 
+AR Path="/624D0384/65A22E99" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22E99" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22E99" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22E99" Ref="J?"  Part="1" 
+F 0 "J11" V 12425 6875 50  0000 L CNN
+F 1 "OS0" V 12525 6575 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 12375 6725 50  0001 C CNN
+F 3 "~" H 12375 6725 50  0001 C CNN
+	1    12375 6725
+	1    0    0    -1  
+$EndComp
+Connection ~ 14125 8725
+Wire Wire Line
+	13775 8875 13775 8825
+Wire Wire Line
+	13775 8825 13775 8725
+Connection ~ 13775 8825
+Wire Wire Line
+	14125 8725 14325 8725
+Wire Wire Line
+	13775 8825 14325 8825
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22EA5
+P 14525 8825
+AR Path="/62C2CE4F/65A22EA5" Ref="J?"  Part="1" 
+AR Path="/65A22EA5" Ref="J21"  Part="1" 
+AR Path="/624D0384/65A22EA5" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22EA5" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EA5" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22EA5" Ref="J?"  Part="1" 
+F 0 "J21" V 14575 8975 50  0000 L CNN
+F 1 "BLS" V 14675 8675 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 14525 8825 50  0001 C CNN
+F 3 "~" H 14525 8825 50  0001 C CNN
+	1    14525 8825
+	1    0    0    -1  
+$EndComp
+Text Notes 15175 8375 0    50   ~ 0
+Analog_sensor
+Text GLabel 10975 6150 0    50   Output ~ 0
+22
+Wire Wire Line
+	10425 6050 10975 6050
+Connection ~ 10425 6050
+Wire Wire Line
+	10425 6050 10425 5950
+Connection ~ 10775 5950
+Wire Wire Line
+	10725 5950 10775 5950
+Wire Wire Line
+	10775 5950 10975 5950
+Wire Wire Line
+	10425 6100 10425 6050
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22EB4
+P 10575 5950
+AR Path="/62C2CE4F/65A22EB4" Ref="C?"  Part="1" 
+AR Path="/65A22EB4" Ref="C7"  Part="1" 
+AR Path="/624D0384/65A22EB4" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22EB4" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EB4" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22EB4" Ref="C?"  Part="1" 
+F 0 "C7" V 10775 5950 50  0000 L CNN
+F 1 "0.1u" V 10690 5905 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 10613 5800 50  0001 C CNN
+F 3 "~" H 10575 5950 50  0001 C CNN
+	1    10575 5950
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22EBA
+P 10425 6100
+AR Path="/62C2CE4F/65A22EBA" Ref="#PWR?"  Part="1" 
+AR Path="/65A22EBA" Ref="#PWR026"  Part="1" 
+AR Path="/624D0384/65A22EBA" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22EBA" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EBA" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22EBA" Ref="#PWR?"  Part="1" 
+F 0 "#PWR026" H 10425 5850 50  0001 C CNN
+F 1 "GND" H 10430 5927 50  0000 C CNN
+F 2 "" H 10425 6100 50  0001 C CNN
+F 3 "" H 10425 6100 50  0001 C CNN
+	1    10425 6100
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22EC0
+P 10775 5950
+AR Path="/62C2CE4F/65A22EC0" Ref="#PWR?"  Part="1" 
+AR Path="/65A22EC0" Ref="#PWR030"  Part="1" 
+AR Path="/624D0384/65A22EC0" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22EC0" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EC0" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22EC0" Ref="#PWR?"  Part="1" 
+F 0 "#PWR030" H 10775 5800 50  0001 C CNN
+F 1 "+5V" H 10790 6123 50  0000 C CNN
+F 2 "" H 10775 5950 50  0001 C CNN
+F 3 "" H 10775 5950 50  0001 C CNN
+	1    10775 5950
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A22EC6
+P 11175 6050
+AR Path="/62C2CE4F/65A22EC6" Ref="J?"  Part="1" 
+AR Path="/65A22EC6" Ref="J6"  Part="1" 
+AR Path="/624D0384/65A22EC6" Ref="J?"  Part="1" 
+AR Path="/64412611/65A22EC6" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EC6" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A22EC6" Ref="J?"  Part="1" 
+F 0 "J6" V 11225 6200 50  0000 L CNN
+F 1 "RC1" V 11325 5900 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 11175 6050 50  0001 C CNN
+F 3 "~" H 11175 6050 50  0001 C CNN
+	1    11175 6050
+	1    0    0    -1  
+$EndComp
+Wire Notes Line
+	11525 6375 15850 6375
+Wire Notes Line
+	10100 5650 10100 9250
+Wire Notes Line
+	11525 5625 11525 9225
+Wire Notes Line
+	10100 9225 15850 9225
+Wire Notes Line
+	10100 5625 15850 5625
+Wire Notes Line
+	15850 5625 15850 9225
+Text Notes 12150 9675 0    197  ~ 39
+Sensor
+Wire Wire Line
+	11600 3050 11825 3050
+Wire Wire Line
+	11825 3050 11825 3375
+Connection ~ 11825 3375
+Wire Wire Line
+	11600 2725 11825 2725
+Wire Wire Line
+	11825 2725 11825 3050
+Connection ~ 11825 3050
+Wire Wire Line
+	11600 2400 11825 2400
+Wire Wire Line
+	11825 2400 11825 2725
+Connection ~ 11825 2725
+Wire Wire Line
+	11600 2075 11825 2075
+Wire Wire Line
+	11825 2075 11825 2400
+Connection ~ 11825 2400
+Wire Wire Line
+	11600 1725 11825 1725
+Wire Wire Line
+	11825 1725 11825 2075
+Connection ~ 11825 2075
+Wire Wire Line
+	6600 3575 6600 3700
+Connection ~ 6600 3575
+Wire Wire Line
+	6600 3525 6600 3575
+Wire Wire Line
+	6600 3700 6600 3950
+Connection ~ 6600 3700
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22EE7
+P 5550 3625
+AR Path="/62C2CE4F/65A22EE7" Ref="#PWR?"  Part="1" 
+AR Path="/65A22EE7" Ref="#PWR017"  Part="1" 
+AR Path="/624D0384/65A22EE7" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22EE7" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EE7" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22EE7" Ref="#PWR?"  Part="1" 
+F 0 "#PWR017" H 5550 3375 50  0001 C CNN
+F 1 "GND" H 5555 3452 50  0000 C CNN
+F 2 "" H 5550 3625 50  0001 C CNN
+F 3 "" H 5550 3625 50  0001 C CNN
+	1    5550 3625
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	5550 3575 5550 3625
+Text GLabel 8050 4450 2    50   Output ~ 0
+PHASE_B1
+Text GLabel 8050 4350 2    50   Output ~ 0
+PHASE_A1
+$Comp
+L SMMD_ver.2.0-rescue:Crystal-Device Y?
+U 1 1 65A22EF0
+P 6425 4250
+AR Path="/64412611/65A22EF0" Ref="Y?"  Part="1" 
+AR Path="/65A22EF0" Ref="Y1"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EF0" Ref="Y?"  Part="1" 
+AR Path="/6480929E/65A22EF0" Ref="Y?"  Part="1" 
+F 0 "Y1" V 6379 4381 50  0000 L CNN
+F 1 "16MHz" V 6470 4381 50  0000 L CNN
+F 2 "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm" H 6425 4250 50  0001 C CNN
+F 3 "~" H 6425 4250 50  0001 C CNN
+	1    6425 4250
+	0    1    1    0   
+$EndComp
+Text GLabel 6250 3950 0    50   Input ~ 0
+DTR
+Wire Wire Line
+	6250 3950 6300 3950
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22EF8
+P 6450 3950
+AR Path="/62C2CE4F/65A22EF8" Ref="C?"  Part="1" 
+AR Path="/65A22EF8" Ref="C4"  Part="1" 
+AR Path="/624D0384/65A22EF8" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22EF8" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22EF8" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22EF8" Ref="C?"  Part="1" 
+F 0 "C4" V 6250 4000 50  0000 R CNN
+F 1 "0.1u" V 6325 4025 50  0000 R CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 6488 3800 50  0001 C CNN
+F 3 "~" H 6450 3950 50  0001 C CNN
+	1    6450 3950
+	0    1    1    0   
+$EndComp
+Connection ~ 6600 3950
+Wire Wire Line
+	6600 3950 6800 3950
+Wire Wire Line
+	7050 3650 7200 3650
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22F01
+P 7800 3400
+AR Path="/62C2CE4F/65A22F01" Ref="C?"  Part="1" 
+AR Path="/65A22F01" Ref="C6"  Part="1" 
+AR Path="/624D0384/65A22F01" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22F01" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F01" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22F01" Ref="C?"  Part="1" 
+F 0 "C6" H 7685 3446 50  0000 R CNN
+F 1 "0.1u" H 7700 3375 50  0000 R CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 7838 3250 50  0001 C CNN
+F 3 "~" H 7800 3400 50  0001 C CNN
+	1    7800 3400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7800 3550 7800 3650
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22F08
+P 8000 3050
+AR Path="/5F0EAF7B/65A22F08" Ref="#PWR?"  Part="1" 
+AR Path="/65A22F08" Ref="#PWR023"  Part="1" 
+AR Path="/62C2CE4F/65A22F08" Ref="#PWR?"  Part="1" 
+AR Path="/624D0384/65A22F08" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22F08" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F08" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22F08" Ref="#PWR?"  Part="1" 
+F 0 "#PWR023" H 8000 2800 50  0001 C CNN
+F 1 "GND" H 8005 2877 50  0000 C CNN
+F 2 "" H 8000 3050 50  0001 C CNN
+F 3 "" H 8000 3050 50  0001 C CNN
+	1    8000 3050
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	8000 2825 8000 3050
+Wire Wire Line
+	7800 2825 7800 3250
+NoConn ~ 6800 4750
+Wire Wire Line
+	8000 5350 8050 5350
+Wire Wire Line
+	8000 5450 8050 5450
+Wire Wire Line
+	8000 5550 8050 5550
+Wire Wire Line
+	6750 6650 6800 6650
+Wire Wire Line
+	6800 4350 6750 4400
+Wire Wire Line
+	6800 4150 6750 4100
+Wire Wire Line
+	8000 6650 8050 6650
+Wire Wire Line
+	8000 6750 8050 6750
+Wire Wire Line
+	8000 7050 8050 7050
+Wire Wire Line
+	6750 6750 6800 6750
+Wire Wire Line
+	8000 7150 8050 7150
+Wire Wire Line
+	6750 4950 6800 4950
+Wire Wire Line
+	8000 5750 8050 5750
+Wire Wire Line
+	8000 5850 8050 5850
+Wire Wire Line
+	8000 5950 8050 5950
+Wire Wire Line
+	8000 6050 8050 6050
+Wire Wire Line
+	8000 6150 8050 6150
+Wire Wire Line
+	6750 6850 6800 6850
+Wire Wire Line
+	8000 6250 8050 6250
+Wire Wire Line
+	8000 6350 8050 6350
+Wire Wire Line
+	8000 6450 8050 6450
+Wire Wire Line
+	6750 5250 6800 5250
+Wire Wire Line
+	8000 4450 8050 4450
+Wire Wire Line
+	8000 4350 8050 4350
+Wire Wire Line
+	8000 4250 8050 4250
+Wire Wire Line
+	8000 4150 8050 4150
+Wire Wire Line
+	6750 6950 6800 6950
+Wire Wire Line
+	8000 4050 8050 4050
+Wire Wire Line
+	8000 3950 8050 3950
+Wire Wire Line
+	6750 6450 6800 6450
+Wire Wire Line
+	6750 6350 6800 6350
+Wire Wire Line
+	6750 6250 6800 6250
+Wire Wire Line
+	6750 6150 6800 6150
+Wire Wire Line
+	6750 6050 6800 6050
+Wire Wire Line
+	6750 5950 6800 5950
+Wire Wire Line
+	6750 7050 6800 7050
+Wire Wire Line
+	6750 5850 6800 5850
+Wire Wire Line
+	6750 5750 6800 5750
+NoConn ~ 6800 4550
+Wire Wire Line
+	6750 7150 6800 7150
+Wire Wire Line
+	6750 7250 6800 7250
+Text GLabel 8050 6450 2    50   Input ~ 0
+35
+Text GLabel 8050 6350 2    50   Input ~ 0
+34
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A22F44
+P 7450 3400
+AR Path="/62C2CE4F/65A22F44" Ref="C?"  Part="1" 
+AR Path="/65A22F44" Ref="C5"  Part="1" 
+AR Path="/624D0384/65A22F44" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22F44" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F44" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22F44" Ref="C?"  Part="1" 
+F 0 "C5" H 7335 3446 50  0000 R CNN
+F 1 "0.1u" H 7350 3375 50  0000 R CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 7488 3250 50  0001 C CNN
+F 3 "~" H 7450 3400 50  0001 C CNN
+	1    7450 3400
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7450 2825 7450 3250
+Wire Wire Line
+	7450 3550 7450 3650
+Wire Wire Line
+	7600 2825 7600 3050
+Text Notes 6275 5075 0    50   ~ 0
+dip_SW2
+Text Notes 6275 4975 0    50   ~ 0
+dip_SW1
+Text GLabel 8050 5550 2    50   Input ~ 0
+15
+Text GLabel 8050 7150 2    50   Input ~ 0
+23
+Text GLabel 8050 7050 2    50   Input ~ 0
+22
+Wire Notes Line
+	7925 3875 8450 3875
+Text Notes 8225 6100 0    50   ~ 0
+SW2
+Text Notes 8225 6200 0    50   ~ 0
+SW3
+Text Notes 8225 6300 0    50   ~ 0
+SW4
+Text Notes 8225 6400 0    50   ~ 0
+SW5
+Text Notes 8225 6500 0    50   ~ 0
+SW6
+Text Notes 8450 5425 0    50   ~ 0
+motor
+Wire Wire Line
+	8700 4750 8600 4750
+Wire Wire Line
+	9275 4950 9275 5100
+Wire Wire Line
+	8900 4950 8975 4950
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22F61
+P 9275 5100
+AR Path="/62C2CE4F/65A22F61" Ref="#PWR?"  Part="1" 
+AR Path="/65A22F61" Ref="#PWR025"  Part="1" 
+AR Path="/624D0384/65A22F61" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22F61" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F61" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22F61" Ref="#PWR?"  Part="1" 
+F 0 "#PWR025" H 9275 4850 50  0001 C CNN
+F 1 "GND" H 9280 4927 50  0000 C CNN
+F 2 "" H 9275 5100 50  0001 C CNN
+F 3 "" H 9275 5100 50  0001 C CNN
+	1    9275 5100
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22F67
+P 9125 4950
+AR Path="/6286B2B0/65A22F67" Ref="R?"  Part="1" 
+AR Path="/65A22F67" Ref="R9"  Part="1" 
+AR Path="/624D0384/65A22F67" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22F67" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F67" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22F67" Ref="R?"  Part="1" 
+F 0 "R9" V 8950 4950 50  0000 C CNN
+F 1 "1k" V 9025 4950 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 9055 4950 50  0001 C CNN
+F 3 "~" H 9125 4950 50  0001 C CNN
+	1    9125 4950
+	0    1    1    0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:LED-Device D?
+U 1 1 65A22F6D
+P 8750 4950
+AR Path="/6286B2B0/65A22F6D" Ref="D?"  Part="1" 
+AR Path="/65A22F6D" Ref="D2"  Part="1" 
+AR Path="/624D0384/65A22F6D" Ref="D?"  Part="1" 
+AR Path="/64412611/65A22F6D" Ref="D?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F6D" Ref="D?"  Part="1" 
+AR Path="/6480929E/65A22F6D" Ref="D?"  Part="1" 
+F 0 "D2" H 8800 5100 50  0000 R CNN
+F 1 "LED" H 8700 5100 50  0000 R CNN
+F 2 "LED_SMD:LED_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 8750 4950 50  0001 C CNN
+F 3 "~" H 8750 4950 50  0001 C CNN
+	1    8750 4950
+	-1   0    0    1   
+$EndComp
+Wire Wire Line
+	7050 3200 7050 3650
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22F74
+P 7050 3200
+AR Path="/62C2CE4F/65A22F74" Ref="#PWR?"  Part="1" 
+AR Path="/65A22F74" Ref="#PWR020"  Part="1" 
+AR Path="/624D0384/65A22F74" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22F74" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F74" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22F74" Ref="#PWR?"  Part="1" 
+F 0 "#PWR020" H 7050 3050 50  0001 C CNN
+F 1 "+5V" H 7065 3373 50  0000 C CNN
+F 2 "" H 7050 3200 50  0001 C CNN
+F 3 "" H 7050 3200 50  0001 C CNN
+	1    7050 3200
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	6600 3225 6600 3200
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A22F7B
+P 6600 3200
+AR Path="/62C2CE4F/65A22F7B" Ref="#PWR?"  Part="1" 
+AR Path="/65A22F7B" Ref="#PWR019"  Part="1" 
+AR Path="/624D0384/65A22F7B" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22F7B" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F7B" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22F7B" Ref="#PWR?"  Part="1" 
+F 0 "#PWR019" H 6600 3050 50  0001 C CNN
+F 1 "+5V" H 6615 3373 50  0000 C CNN
+F 2 "" H 6600 3200 50  0001 C CNN
+F 3 "" H 6600 3200 50  0001 C CNN
+	1    6600 3200
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22F81
+P 7600 3050
+AR Path="/5F0EAF7B/65A22F81" Ref="#PWR?"  Part="1" 
+AR Path="/65A22F81" Ref="#PWR022"  Part="1" 
+AR Path="/62C2CE4F/65A22F81" Ref="#PWR?"  Part="1" 
+AR Path="/624D0384/65A22F81" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22F81" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22F81" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22F81" Ref="#PWR?"  Part="1" 
+F 0 "#PWR022" H 7600 2800 50  0001 C CNN
+F 1 "GND" H 7605 2877 50  0000 C CNN
+F 2 "" H 7600 3050 50  0001 C CNN
+F 3 "" H 7600 3050 50  0001 C CNN
+	1    7600 3050
+	-1   0    0    -1  
+$EndComp
+Text Notes 6275 5175 0    50   ~ 0
+Buzzer
+Text Notes 8225 6000 0    50   ~ 0
+SW1\n
+Text GLabel 8050 5450 2    50   Output ~ 0
+PWM_B1
+Text GLabel 8050 5350 2    50   Output ~ 0
+PWM_A1
+Wire Notes Line
+	6000 6625 6000 7400
+Wire Notes Line
+	6000 7000 6750 7000
+Wire Notes Line
+	6000 7200 6750 7200
+Wire Notes Line
+	6000 7300 6750 7300
+Wire Notes Line
+	6000 7400 6750 7400
+Wire Notes Line
+	6000 6800 6750 6800
+Wire Notes Line
+	6750 6625 6750 7400
+Wire Notes Line
+	6000 6625 6750 6625
+Text Notes 6025 7125 0    50   ~ 0
+Back
+Text Notes 6475 7200 2    50   ~ 0
+Line_senser
+Text Notes 8225 5675 0    50   ~ 0
+fullcoler\nLED
+Text GLabel 6750 6650 0    50   Input ~ 0
+0
+Text Notes 6025 6700 0    50   ~ 0
+MOSI
+Wire Notes Line
+	7950 4300 8475 4300
+Text GLabel 8700 4750 2    50   Input ~ 0
+SCK
+Text GLabel 8050 4250 2    50   Output ~ 0
+41
+Text GLabel 8050 4150 2    50   Output ~ 0
+42
+Text GLabel 8050 4050 2    50   Output ~ 0
+43
+Text GLabel 8050 3950 2    50   Output ~ 0
+44
+Text GLabel 8050 6650 2    50   Input ~ 0
+18
+Text GLabel 8050 6750 2    50   Input ~ 0
+19
+Text Notes 8225 4150 0    50   ~ 0
+7segment
+Text Notes 8200 6700 0    50   ~ 0
+SCL
+Text Notes 8200 6800 0    50   ~ 0
+SDA
+Text GLabel 8050 5750 2    50   Input ~ 0
+28
+Text GLabel 8050 5850 2    50   Input ~ 0
+29
+Text GLabel 8050 5950 2    50   Input ~ 0
+30
+Text GLabel 8050 6050 2    50   Input ~ 0
+31
+Text GLabel 8050 6150 2    50   Input ~ 0
+32
+Text GLabel 8050 6250 2    50   Input ~ 0
+33
+Wire Wire Line
+	6250 3700 6600 3700
+$Comp
+L SMMD_ver.2.0-rescue:R-Device R?
+U 1 1 65A22FB0
+P 6600 3375
+AR Path="/62C2CE4F/65A22FB0" Ref="R?"  Part="1" 
+AR Path="/65A22FB0" Ref="R8"  Part="1" 
+AR Path="/624D0384/65A22FB0" Ref="R?"  Part="1" 
+AR Path="/64412611/65A22FB0" Ref="R?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22FB0" Ref="R?"  Part="1" 
+AR Path="/6480929E/65A22FB0" Ref="R?"  Part="1" 
+F 0 "R8" H 6475 3450 50  0000 C CNN
+F 1 "10k" H 6484 3375 50  0000 C CNN
+F 2 "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder" V 6530 3375 50  0001 C CNN
+F 3 "~" H 6600 3375 50  0001 C CNN
+	1    6600 3375
+	-1   0    0    1   
+$EndComp
+Text Notes 6475 7000 2    50   ~ 0
+Line_senser
+Text Notes 6200 6150 0    50   ~ 0
+Senserpin
+Text Notes 6025 6800 0    50   ~ 0
+MISO
+Wire Notes Line
+	6200 5700 6200 6500
+Wire Notes Line
+	6200 6500 6750 6500
+Text GLabel 6750 7250 0    50   Input ~ 0
+6
+Text GLabel 6750 6950 0    50   Input ~ 0
+3
+Text GLabel 6750 6850 0    50   Input ~ 0
+2
+Text GLabel 6750 6750 0    50   Input ~ 0
+1
+Text GLabel 6750 6350 0    50   Input ~ 0
+A6
+Text GLabel 6750 6250 0    50   Input ~ 0
+A5
+Text GLabel 6750 6150 0    50   Input ~ 0
+A4
+Text GLabel 6250 3700 0    50   Input ~ 0
+RESET
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A22FC4
+P 5900 4650
+AR Path="/5F0EAF7B/65A22FC4" Ref="#PWR?"  Part="1" 
+AR Path="/65A22FC4" Ref="#PWR018"  Part="1" 
+AR Path="/62C2CE4F/65A22FC4" Ref="#PWR?"  Part="1" 
+AR Path="/624D0384/65A22FC4" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A22FC4" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22FC4" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A22FC4" Ref="#PWR?"  Part="1" 
+F 0 "#PWR018" H 5900 4400 50  0001 C CNN
+F 1 "GND" H 5905 4477 50  0000 C CNN
+F 2 "" H 5900 4650 50  0001 C CNN
+F 3 "" H 5900 4650 50  0001 C CNN
+	1    5900 4650
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	5900 4100 5900 4400
+Wire Wire Line
+	5900 4400 5900 4650
+Connection ~ 5900 4400
+$Comp
+L SMMD_ver.2.0-rescue:C_Small-Device C?
+U 1 1 65A22FCD
+P 6000 4100
+AR Path="/62C2CE4F/65A22FCD" Ref="C?"  Part="1" 
+AR Path="/65A22FCD" Ref="C2"  Part="1" 
+AR Path="/624D0384/65A22FCD" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22FCD" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22FCD" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22FCD" Ref="C?"  Part="1" 
+F 0 "C2" V 5771 4100 50  0000 C CNN
+F 1 "22p" V 5862 4100 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 6000 4100 50  0001 C CNN
+F 3 "~" H 6000 4100 50  0001 C CNN
+	1    6000 4100
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C_Small-Device C?
+U 1 1 65A22FD3
+P 6000 4400
+AR Path="/62C2CE4F/65A22FD3" Ref="C?"  Part="1" 
+AR Path="/65A22FD3" Ref="C3"  Part="1" 
+AR Path="/624D0384/65A22FD3" Ref="C?"  Part="1" 
+AR Path="/64412611/65A22FD3" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A22FD3" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A22FD3" Ref="C?"  Part="1" 
+F 0 "C3" V 5771 4400 50  0000 C CNN
+F 1 "22p" V 5862 4400 50  0000 C CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 6000 4400 50  0001 C CNN
+F 3 "~" H 6000 4400 50  0001 C CNN
+	1    6000 4400
+	0    -1   -1   0   
+$EndComp
+Text GLabel 6750 5750 0    50   Input ~ 0
+A0
+Text GLabel 6750 5850 0    50   Input ~ 0
+A1
+Text GLabel 6750 6050 0    50   Input ~ 0
+A3
+Text GLabel 6750 5950 0    50   Input ~ 0
+A2
+Wire Notes Line
+	6750 5700 6200 5700
+Wire Notes Line
+	6750 5700 6750 6500
+Text Notes 6275 5375 0    50   ~ 0
+fullcoler\nLED
+Wire Notes Line
+	8050 5500 8050 5675
+Wire Notes Line
+	8050 5500 8575 5500
+Wire Notes Line
+	8050 5675 8575 5675
+Wire Notes Line
+	8575 5500 8575 5675
+Wire Notes Line
+	6275 5200 6275 5400
+Text Notes 8225 5900 0    50   ~ 0
+dip_SW4
+Text Notes 8225 5800 0    50   ~ 0
+dip_SW3
+Text GLabel 6750 4950 0    50   Input ~ 0
+26
+Text GLabel 6750 5050 0    50   Input ~ 0
+27
+Text GLabel 6750 5150 0    50   Output ~ 0
+36
+Wire Wire Line
+	6750 5050 6800 5050
+Wire Wire Line
+	6750 5150 6800 5150
+Text GLabel 6750 5250 0    50   Input ~ 0
+16
+Text GLabel 6750 5350 0    50   Input ~ 0
+17
+Wire Wire Line
+	6800 5350 6750 5350
+Wire Notes Line
+	6800 5400 6800 5200
+Wire Notes Line
+	6275 5200 6800 5200
+Wire Notes Line
+	6275 5400 6800 5400
+Wire Wire Line
+	8000 4950 8600 4950
+Wire Wire Line
+	8600 4750 8600 4950
+Connection ~ 8600 4950
+Text GLabel 6750 7150 0    50   Input ~ 0
+5
+Text GLabel 6750 7050 0    50   Input ~ 0
+4
+Text GLabel 13050 4350 0    50   Input ~ 0
+26
+Text GLabel 13050 4250 0    50   Input ~ 0
+27
+Text GLabel 13050 4150 0    50   Input ~ 0
+28
+Text GLabel 13050 4050 0    50   Input ~ 0
+29
+Text GLabel 12675 4225 2    50   Input ~ 0
+16
+Text GLabel 12675 4425 2    50   Input ~ 0
+17
+Text GLabel 12675 4025 2    50   Input ~ 0
+15
+Text GLabel 10850 1725 0    50   Input ~ 0
+8
+Text GLabel 10850 2725 0    50   Input ~ 0
+12
+Text GLabel 10850 2400 0    50   Input ~ 0
+11
+Text GLabel 10850 2075 0    50   Input ~ 0
+10
+Text GLabel 10850 3375 0    50   Input ~ 0
+21
+Text GLabel 10850 3050 0    50   Input ~ 0
+20
+Text GLabel 13625 3450 0    50   Input ~ 0
+35
+Text GLabel 13625 3175 0    50   Input ~ 0
+34
+Text GLabel 13625 2075 0    50   Input ~ 0
+30
+Text GLabel 13625 2350 0    50   Input ~ 0
+31
+Text GLabel 13625 2625 0    50   Input ~ 0
+32
+Text GLabel 13625 2900 0    50   Input ~ 0
+33
+Text GLabel 3800 1700 0    50   Output ~ 0
+36
+Wire Wire Line
+	3950 1700 3800 1700
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A2300C
+P 3950 2025
+AR Path="/6BE0AAFA/65A2300C" Ref="#PWR?"  Part="1" 
+AR Path="/65A2300C" Ref="#PWR09"  Part="1" 
+AR Path="/64412611/65A2300C" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A2300C" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A2300C" Ref="#PWR?"  Part="1" 
+F 0 "#PWR09" H 3950 1775 50  0001 C CNN
+F 1 "GND" H 3955 1852 50  0000 C CNN
+F 2 "" H 3950 2025 50  0001 C CNN
+F 3 "" H 3950 2025 50  0001 C CNN
+	1    3950 2025
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3950 1900 3950 2025
+Text GLabel 15375 8925 0    50   Input ~ 0
+5
+Text GLabel 14325 8925 0    50   Input ~ 0
+4
+Text GLabel 2750 7200 2    50   Input ~ 0
+0
+Text GLabel 2750 7100 2    50   Input ~ 0
+1
+$Comp
+L 64PWM-rescue:ATmega64A-AU U?
+U 1 1 65A23019
+P 7400 5650
+AR Path="/6480929E/65A23019" Ref="U?"  Part="1" 
+AR Path="/65A23019" Ref="U3"  Part="1" 
+F 0 "U3" H 6975 3600 50  0000 C CNN
+F 1 "ATmega64A-AU" H 6975 3525 50  0000 C CNN
+F 2 "Package_QFP:TQFP-64_14x14mm_P0.8mm" H 7400 5650 50  0001 C CIN
+F 3 "" H 7400 5650 50  0001 C CNN
+	1    7400 5650
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	7700 3650 7800 3650
+Connection ~ 7200 3650
+Text GLabel 3925 7050 2    50   Input ~ 0
+0
+Text Notes 4225 7050 2    50   ~ 0
+MOSI
+Text GLabel 3925 7150 2    50   Input ~ 0
+1
+Wire Wire Line
+	4100 7850 4100 7825
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A2302B
+P 4100 7825
+AR Path="/62C2CE4F/65A2302B" Ref="#PWR?"  Part="1" 
+AR Path="/65A2302B" Ref="#PWR010"  Part="1" 
+AR Path="/624D0384/65A2302B" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A2302B" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A2302B" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A2302B" Ref="#PWR?"  Part="1" 
+F 0 "#PWR010" H 4100 7675 50  0001 C CNN
+F 1 "+5V" H 4115 7998 50  0000 C CNN
+F 2 "" H 4100 7825 50  0001 C CNN
+F 3 "" H 4100 7825 50  0001 C CNN
+	1    4100 7825
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A23031
+P 4100 8400
+AR Path="/62C2CE4F/65A23031" Ref="#PWR?"  Part="1" 
+AR Path="/65A23031" Ref="#PWR011"  Part="1" 
+AR Path="/624D0384/65A23031" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A23031" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A23031" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A23031" Ref="#PWR?"  Part="1" 
+F 0 "#PWR011" H 4100 8150 50  0001 C CNN
+F 1 "GND" H 4105 8227 50  0000 C CNN
+F 2 "" H 4100 8400 50  0001 C CNN
+F 3 "" H 4100 8400 50  0001 C CNN
+	1    4100 8400
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	4100 8350 4100 8400
+Text GLabel 6750 7350 0    50   Output ~ 0
+CE
+Text GLabel 8050 4650 2    50   Output ~ 0
+CSN
+Wire Wire Line
+	6800 7350 6750 7350
+Wire Wire Line
+	8000 4650 8050 4650
+Text GLabel 3925 6750 2    50   Output ~ 0
+CE
+Wire Wire Line
+	3875 6750 3925 6750
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x08-Connector_Generic J?
+U 1 1 65A23042
+P 3675 6850
+AR Path="/6480929E/65A23042" Ref="J?"  Part="1" 
+AR Path="/65A23042" Ref="J5"  Part="1" 
+F 0 "J5" H 3950 6850 50  0000 C CNN
+F 1 "nRF24L01+" H 3950 6775 50  0000 C CNN
+F 2 "Connector_PinSocket_1.27mm:PinSocket_1x08_P1.27mm_Vertical" H 3675 6850 50  0001 C CNN
+F 3 "~" H 3675 6850 50  0001 C CNN
+	1    3675 6850
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A23048
+P 4300 6725
+AR Path="/6BE0AAFA/65A23048" Ref="#PWR?"  Part="1" 
+AR Path="/65A23048" Ref="#PWR013"  Part="1" 
+AR Path="/64412611/65A23048" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A23048" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A23048" Ref="#PWR?"  Part="1" 
+F 0 "#PWR013" H 4300 6475 50  0001 C CNN
+F 1 "GND" H 4305 6552 50  0000 C CNN
+F 2 "" H 4300 6725 50  0001 C CNN
+F 3 "" H 4300 6725 50  0001 C CNN
+	1    4300 6725
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	4300 6550 4300 6725
+$Comp
+L SMMD_ver.2.0-rescue:+3.3V-power #PWR?
+U 1 1 65A2304F
+P 4175 6500
+AR Path="/6480929E/65A2304F" Ref="#PWR?"  Part="1" 
+AR Path="/65A2304F" Ref="#PWR012"  Part="1" 
+F 0 "#PWR012" H 4175 6350 50  0001 C CNN
+F 1 "+3.3V" H 4190 6673 50  0000 C CNN
+F 2 "" H 4175 6500 50  0001 C CNN
+F 3 "" H 4175 6500 50  0001 C CNN
+	1    4175 6500
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	3875 6650 4175 6650
+Text GLabel 3925 6950 2    50   Input ~ 0
+SCK
+Text Notes 4225 7150 2    50   ~ 0
+MISO
+Wire Wire Line
+	3875 6850 3925 6850
+Text GLabel 3925 6850 2    50   Output ~ 0
+CSN
+Wire Wire Line
+	3875 6950 3925 6950
+NoConn ~ 3875 7250
+Text GLabel 4150 7950 2    50   Input ~ 0
+PWM_B1
+Text GLabel 4150 8150 2    50   Input ~ 0
+PWM_A1
+Text GLabel 4150 8250 2    50   Input ~ 0
+PHASE_A1
+Text GLabel 4150 8050 2    50   Input ~ 0
+PHASE_B1
+Wire Wire Line
+	8300 3200 8300 3650
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A23063
+P 8300 3200
+AR Path="/62C2CE4F/65A23063" Ref="#PWR?"  Part="1" 
+AR Path="/65A23063" Ref="#PWR024"  Part="1" 
+AR Path="/624D0384/65A23063" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A23063" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A23063" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A23063" Ref="#PWR?"  Part="1" 
+F 0 "#PWR024" H 8300 3050 50  0001 C CNN
+F 1 "+5V" H 8315 3373 50  0000 C CNN
+F 2 "" H 8300 3200 50  0001 C CNN
+F 3 "" H 8300 3200 50  0001 C CNN
+	1    8300 3200
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	7800 3650 8300 3650
+Connection ~ 7800 3650
+Connection ~ 7450 3650
+Wire Wire Line
+	7200 3650 7450 3650
+Wire Wire Line
+	7450 2825 7600 2825
+Wire Wire Line
+	3875 7050 3925 7050
+Wire Wire Line
+	3875 7150 3925 7150
+Text Notes 10850 6325 0    50   ~ 0
+RC1
+Text Notes 8200 7100 0    50   ~ 0
+RC1
+Text Notes 8200 7200 0    50   ~ 0
+RC2
+$Comp
+L SMMD_ver.2.0-rescue:SW_Push-Switch SW?
+U 1 1 65A2307B
+P 14000 2075
+AR Path="/6480929E/65A2307B" Ref="SW?"  Part="1" 
+AR Path="/65A2307B" Ref="SW2"  Part="1" 
+F 0 "SW2" H 14000 2360 50  0000 C CNN
+F 1 "SW1" H 14000 2269 50  0000 C CNN
+F 2 "ふっと:Tactile" H 14000 2275 50  0001 C CNN
+F 3 "~" H 14000 2275 50  0001 C CNN
+	1    14000 2075
+	1    0    0    -1  
+$EndComp
+Connection ~ 13800 2075
+$Comp
+L SMMD_ver.2.0-rescue:SW_Push-Switch SW?
+U 1 1 65A23082
+P 14000 2350
+AR Path="/6480929E/65A23082" Ref="SW?"  Part="1" 
+AR Path="/65A23082" Ref="SW3"  Part="1" 
+F 0 "SW3" H 14000 2635 50  0000 C CNN
+F 1 "SW2" H 14000 2544 50  0000 C CNN
+F 2 "ふっと:Tactile" H 14000 2550 50  0001 C CNN
+F 3 "~" H 14000 2550 50  0001 C CNN
+	1    14000 2350
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:SW_Push-Switch SW?
+U 1 1 65A23088
+P 14000 2625
+AR Path="/6480929E/65A23088" Ref="SW?"  Part="1" 
+AR Path="/65A23088" Ref="SW4"  Part="1" 
+F 0 "SW4" H 14000 2910 50  0000 C CNN
+F 1 "SW3" H 14000 2819 50  0000 C CNN
+F 2 "ふっと:Tactile" H 14000 2825 50  0001 C CNN
+F 3 "~" H 14000 2825 50  0001 C CNN
+	1    14000 2625
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:SW_Push-Switch SW?
+U 1 1 65A2308E
+P 14000 2900
+AR Path="/6480929E/65A2308E" Ref="SW?"  Part="1" 
+AR Path="/65A2308E" Ref="SW5"  Part="1" 
+F 0 "SW5" H 14000 3185 50  0000 C CNN
+F 1 "SW4" H 14000 3094 50  0000 C CNN
+F 2 "ふっと:Tactile" H 14000 3100 50  0001 C CNN
+F 3 "~" H 14000 3100 50  0001 C CNN
+	1    14000 2900
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:SW_Push-Switch SW?
+U 1 1 65A23094
+P 14000 3175
+AR Path="/6480929E/65A23094" Ref="SW?"  Part="1" 
+AR Path="/65A23094" Ref="SW6"  Part="1" 
+F 0 "SW6" H 14000 3460 50  0000 C CNN
+F 1 "SW5" H 14000 3369 50  0000 C CNN
+F 2 "ふっと:Tactile" H 14000 3375 50  0001 C CNN
+F 3 "~" H 14000 3375 50  0001 C CNN
+	1    14000 3175
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:SW_Push-Switch SW?
+U 1 1 65A2309A
+P 14000 3450
+AR Path="/6480929E/65A2309A" Ref="SW?"  Part="1" 
+AR Path="/65A2309A" Ref="SW7"  Part="1" 
+F 0 "SW7" H 14000 3735 50  0000 C CNN
+F 1 "SW6" H 14000 3644 50  0000 C CNN
+F 2 "ふっと:Tactile" H 14000 3650 50  0001 C CNN
+F 3 "~" H 14000 3650 50  0001 C CNN
+	1    14000 3450
+	1    0    0    -1  
+$EndComp
+Connection ~ 6425 4100
+Wire Wire Line
+	6425 4100 6750 4100
+Connection ~ 6425 4400
+Wire Wire Line
+	6425 4400 6750 4400
+Wire Wire Line
+	6100 4100 6425 4100
+Wire Wire Line
+	6100 4400 6425 4400
+Wire Wire Line
+	5550 3575 5650 3575
+Wire Wire Line
+	6050 3575 6600 3575
+NoConn ~ 8000 4550
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x04-Connector_Generic J?
+U 1 1 65A230AF
+P 2875 1675
+AR Path="/6480929E/65A230AF" Ref="J?"  Part="1" 
+AR Path="/65A230AF" Ref="J3"  Part="1" 
+F 0 "J3" H 2955 1667 50  0000 L CNN
+F 1 "display" H 2955 1576 50  0000 L CNN
+F 2 "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical" H 2875 1675 50  0001 C CNN
+F 3 "~" H 2875 1675 50  0001 C CNN
+	1    2875 1675
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A230B5
+P 2675 2125
+AR Path="/62C2CE4F/65A230B5" Ref="#PWR?"  Part="1" 
+AR Path="/65A230B5" Ref="#PWR02"  Part="1" 
+AR Path="/624D0384/65A230B5" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A230B5" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A230B5" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A230B5" Ref="#PWR?"  Part="1" 
+F 0 "#PWR02" H 2675 1875 50  0001 C CNN
+F 1 "GND" H 2680 1952 50  0000 C CNN
+F 2 "" H 2675 2125 50  0001 C CNN
+F 3 "" H 2675 2125 50  0001 C CNN
+	1    2675 2125
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	2675 1875 2675 2125
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A230BC
+P 2600 1450
+AR Path="/62C2CE4F/65A230BC" Ref="#PWR?"  Part="1" 
+AR Path="/65A230BC" Ref="#PWR01"  Part="1" 
+AR Path="/624D0384/65A230BC" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A230BC" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A230BC" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A230BC" Ref="#PWR?"  Part="1" 
+F 0 "#PWR01" H 2600 1300 50  0001 C CNN
+F 1 "+5V" H 2615 1623 50  0000 C CNN
+F 2 "" H 2600 1450 50  0001 C CNN
+F 3 "" H 2600 1450 50  0001 C CNN
+	1    2600 1450
+	-1   0    0    -1  
+$EndComp
+Text GLabel 13275 8200 0    50   Input ~ 0
+A7
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 65A230C3
+P 13075 8000
+AR Path="/62C2CE4F/65A230C3" Ref="#PWR?"  Part="1" 
+AR Path="/65A230C3" Ref="#PWR053"  Part="1" 
+AR Path="/624D0384/65A230C3" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A230C3" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A230C3" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A230C3" Ref="#PWR?"  Part="1" 
+F 0 "#PWR053" H 13075 7850 50  0001 C CNN
+F 1 "+5V" H 13090 8173 50  0000 C CNN
+F 2 "" H 13075 8000 50  0001 C CNN
+F 3 "" H 13075 8000 50  0001 C CNN
+	1    13075 8000
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 65A230C9
+P 12725 8150
+AR Path="/62C2CE4F/65A230C9" Ref="#PWR?"  Part="1" 
+AR Path="/65A230C9" Ref="#PWR049"  Part="1" 
+AR Path="/624D0384/65A230C9" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/65A230C9" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A230C9" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/65A230C9" Ref="#PWR?"  Part="1" 
+F 0 "#PWR049" H 12725 7900 50  0001 C CNN
+F 1 "GND" H 12730 7977 50  0000 C CNN
+F 2 "" H 12725 8150 50  0001 C CNN
+F 3 "" H 12725 8150 50  0001 C CNN
+	1    12725 8150
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 65A230CF
+P 12875 8000
+AR Path="/62C2CE4F/65A230CF" Ref="C?"  Part="1" 
+AR Path="/65A230CF" Ref="C18"  Part="1" 
+AR Path="/624D0384/65A230CF" Ref="C?"  Part="1" 
+AR Path="/64412611/65A230CF" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A230CF" Ref="C?"  Part="1" 
+AR Path="/6480929E/65A230CF" Ref="C?"  Part="1" 
+F 0 "C18" V 13075 8000 50  0000 L CNN
+F 1 "0.1u" V 12990 7955 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 12913 7850 50  0001 C CNN
+F 3 "~" H 12875 8000 50  0001 C CNN
+	1    12875 8000
+	0    -1   -1   0   
+$EndComp
+Wire Wire Line
+	12725 8150 12725 8100
+Wire Wire Line
+	13075 8000 13275 8000
+Wire Wire Line
+	13025 8000 13075 8000
+Connection ~ 13075 8000
+Wire Wire Line
+	12725 8100 12725 8000
+Connection ~ 12725 8100
+Wire Wire Line
+	12725 8100 13275 8100
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 65A230DC
+P 13475 8100
+AR Path="/62C2CE4F/65A230DC" Ref="J?"  Part="1" 
+AR Path="/65A230DC" Ref="J17"  Part="1" 
+AR Path="/624D0384/65A230DC" Ref="J?"  Part="1" 
+AR Path="/64412611/65A230DC" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/65A230DC" Ref="J?"  Part="1" 
+AR Path="/6480929E/65A230DC" Ref="J?"  Part="1" 
+F 0 "J17" V 13525 8250 50  0000 L CNN
+F 1 "OS7" V 13625 7950 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 13475 8100 50  0001 C CNN
+F 3 "~" H 13475 8100 50  0001 C CNN
+	1    13475 8100
+	1    0    0    -1  
+$EndComp
+Wire Wire Line
+	2300 1575 2675 1575
+Wire Wire Line
+	2300 1675 2675 1675
+Wire Wire Line
+	2600 1450 2600 1775
+Wire Wire Line
+	2600 1775 2675 1775
+Text Notes 6025 7400 0    50   ~ 0
+Safety
+Connection ~ 13800 2350
+Connection ~ 13800 2625
+Connection ~ 13800 2900
+Connection ~ 13800 3175
+Connection ~ 13800 3450
+Wire Wire Line
+	8000 4850 8050 4850
+Wire Wire Line
+	8000 5050 8050 5050
+Wire Wire Line
+	8000 5150 8050 5150
+Wire Wire Line
+	8000 5250 8050 5250
+Text GLabel 8050 4850 2    50   Input ~ 0
+8
+Text GLabel 8050 5250 2    50   Input ~ 0
+12
+Text GLabel 8050 5150 2    50   Input ~ 0
+11
+Text GLabel 8050 5050 2    50   Input ~ 0
+10
+Text Notes 8225 4900 0    50   ~ 0
+LEDs1
+Text Notes 8225 5300 0    50   ~ 0
+LEDs4
+Text Notes 8225 5200 0    50   ~ 0
+LEDs3
+Text Notes 8225 5100 0    50   ~ 0
+LEDs2
+Wire Wire Line
+	8000 6950 8050 6950
+Wire Wire Line
+	8000 6850 8050 6850
+Text GLabel 8050 6850 2    50   Input ~ 0
+20
+Text GLabel 8050 6950 2    50   Input ~ 0
+21
+Text Notes 8200 6900 0    50   ~ 0
+LEDs5
+Text Notes 8200 7000 0    50   ~ 0
+LEDs6
+$Sheet
+S 8675 9925 2875 1250
+U 658A5421
+F0 "Sheet658A5420" 50
+F1 "Power.sch" 50
+$EndSheet
+Wire Wire Line
+	2675 7400 2675 7500
+Connection ~ 2675 7500
+Wire Wire Line
+	4175 6500 4175 6650
+Wire Wire Line
+	3875 6550 4300 6550
+Text Notes 14075 10525 0    197  ~ 39
+control part
+Text Notes 13000 11075 0    50   ~ 0
+2023/12/21
+Text Notes 15450 11075 0    50   ~ 0
+1.0
+$Comp
+L SMMD_ver.2.0-rescue:D-Device D1
+U 1 1 658FDF9E
+P 6850 3400
+F 0 "D1" V 6804 3480 50  0000 L CNN
+F 1 "D" V 6895 3480 50  0000 L CNN
+F 2 "Diode_SMD:D_0603_1608Metric_Pad1.05x0.95mm_HandSolder" H 6850 3400 50  0001 C CNN
+F 3 "~" H 6850 3400 50  0001 C CNN
+	1    6850 3400
+	0    1    1    0   
+$EndComp
+Wire Wire Line
+	6600 3225 6850 3225
+Wire Wire Line
+	6850 3225 6850 3250
+Connection ~ 6600 3225
+Wire Wire Line
+	6850 3550 6850 3575
+Wire Wire Line
+	6850 3575 6600 3575
+$Comp
+L SMMD_ver.2.0-rescue:SW_Push-Switch SW?
+U 1 1 6597E0F8
+P 5850 3575
+AR Path="/6480929E/6597E0F8" Ref="SW?"  Part="1" 
+AR Path="/6597E0F8" Ref="SW1"  Part="1" 
+F 0 "SW1" H 5850 3860 50  0000 C CNN
+F 1 "RESET" H 5850 3769 50  0000 C CNN
+F 2 "ふっと:Tactile" H 5850 3775 50  0001 C CNN
+F 3 "~" H 5850 3775 50  0001 C CNN
+	1    5850 3575
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x06-Connector_Generic J?
+U 1 1 65ACE6E2
+P 3525 8050
+AR Path="/64412611/65ACE6E2" Ref="J?"  Part="1" 
+AR Path="/65ACE6E2" Ref="J4"  Part="1" 
+AR Path="/6480929E/646ACC14/65ACE6E2" Ref="J?"  Part="1" 
+AR Path="/6480929E/65ACE6E2" Ref="J?"  Part="1" 
+F 0 "J4" H 3725 7900 50  0000 C CNN
+F 1 "USB_Serial" H 3800 7825 50  0000 C CNN
+F 2 "Connector_PinSocket_2.54mm:PinSocket_1x06_P2.54mm_Vertical" H 3525 8050 50  0001 C CNN
+F 3 "~" H 3525 8050 50  0001 C CNN
+	1    3525 8050
+	-1   0    0    -1  
+$EndComp
+Wire Wire Line
+	4100 7850 3725 7850
+Wire Wire Line
+	3725 7950 4150 7950
+Wire Wire Line
+	3725 8050 4150 8050
+Wire Wire Line
+	3725 8150 4150 8150
+Wire Wire Line
+	3725 8250 4150 8250
+Wire Wire Line
+	3725 8350 4100 8350
+Text Notes 6025 7300 0    50   ~ 0
+Start_module
+Text GLabel 10975 6825 0    50   Output ~ 0
+23
+Wire Wire Line
+	10425 6725 10975 6725
+Connection ~ 10425 6725
+Wire Wire Line
+	10425 6725 10425 6625
+Connection ~ 10775 6625
+Wire Wire Line
+	10725 6625 10775 6625
+Wire Wire Line
+	10775 6625 10975 6625
+Wire Wire Line
+	10425 6775 10425 6725
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 66371323
+P 10575 6625
+AR Path="/62C2CE4F/66371323" Ref="C?"  Part="1" 
+AR Path="/66371323" Ref="C8"  Part="1" 
+AR Path="/624D0384/66371323" Ref="C?"  Part="1" 
+AR Path="/64412611/66371323" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/66371323" Ref="C?"  Part="1" 
+AR Path="/6480929E/66371323" Ref="C?"  Part="1" 
+F 0 "C8" V 10775 6625 50  0000 L CNN
+F 1 "0.1u" V 10690 6580 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 10613 6475 50  0001 C CNN
+F 3 "~" H 10575 6625 50  0001 C CNN
+	1    10575 6625
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 66371329
+P 10425 6775
+AR Path="/62C2CE4F/66371329" Ref="#PWR?"  Part="1" 
+AR Path="/66371329" Ref="#PWR027"  Part="1" 
+AR Path="/624D0384/66371329" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/66371329" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/66371329" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/66371329" Ref="#PWR?"  Part="1" 
+F 0 "#PWR027" H 10425 6525 50  0001 C CNN
+F 1 "GND" H 10430 6602 50  0000 C CNN
+F 2 "" H 10425 6775 50  0001 C CNN
+F 3 "" H 10425 6775 50  0001 C CNN
+	1    10425 6775
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 6637132F
+P 10775 6625
+AR Path="/62C2CE4F/6637132F" Ref="#PWR?"  Part="1" 
+AR Path="/6637132F" Ref="#PWR031"  Part="1" 
+AR Path="/624D0384/6637132F" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/6637132F" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/6637132F" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/6637132F" Ref="#PWR?"  Part="1" 
+F 0 "#PWR031" H 10775 6475 50  0001 C CNN
+F 1 "+5V" H 10790 6798 50  0000 C CNN
+F 2 "" H 10775 6625 50  0001 C CNN
+F 3 "" H 10775 6625 50  0001 C CNN
+	1    10775 6625
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 66371335
+P 11175 6725
+AR Path="/62C2CE4F/66371335" Ref="J?"  Part="1" 
+AR Path="/66371335" Ref="J7"  Part="1" 
+AR Path="/624D0384/66371335" Ref="J?"  Part="1" 
+AR Path="/64412611/66371335" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/66371335" Ref="J?"  Part="1" 
+AR Path="/6480929E/66371335" Ref="J?"  Part="1" 
+F 0 "J7" V 11225 6875 50  0000 L CNN
+F 1 "RC2" V 11325 6575 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 11175 6725 50  0001 C CNN
+F 3 "~" H 11175 6725 50  0001 C CNN
+	1    11175 6725
+	1    0    0    -1  
+$EndComp
+Text Notes 10850 7000 0    50   ~ 0
+RC2
+Text GLabel 10975 7525 0    50   Output ~ 0
+24
+Wire Wire Line
+	10425 7425 10975 7425
+Connection ~ 10425 7425
+Wire Wire Line
+	10425 7425 10425 7325
+Connection ~ 10775 7325
+Wire Wire Line
+	10725 7325 10775 7325
+Wire Wire Line
+	10775 7325 10975 7325
+Wire Wire Line
+	10425 7475 10425 7425
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 663963C2
+P 10575 7325
+AR Path="/62C2CE4F/663963C2" Ref="C?"  Part="1" 
+AR Path="/663963C2" Ref="C9"  Part="1" 
+AR Path="/624D0384/663963C2" Ref="C?"  Part="1" 
+AR Path="/64412611/663963C2" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963C2" Ref="C?"  Part="1" 
+AR Path="/6480929E/663963C2" Ref="C?"  Part="1" 
+F 0 "C9" V 10775 7325 50  0000 L CNN
+F 1 "0.1u" V 10690 7280 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 10613 7175 50  0001 C CNN
+F 3 "~" H 10575 7325 50  0001 C CNN
+	1    10575 7325
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 663963C8
+P 10425 7475
+AR Path="/62C2CE4F/663963C8" Ref="#PWR?"  Part="1" 
+AR Path="/663963C8" Ref="#PWR028"  Part="1" 
+AR Path="/624D0384/663963C8" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/663963C8" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963C8" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/663963C8" Ref="#PWR?"  Part="1" 
+F 0 "#PWR028" H 10425 7225 50  0001 C CNN
+F 1 "GND" H 10430 7302 50  0000 C CNN
+F 2 "" H 10425 7475 50  0001 C CNN
+F 3 "" H 10425 7475 50  0001 C CNN
+	1    10425 7475
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 663963CE
+P 10775 7325
+AR Path="/62C2CE4F/663963CE" Ref="#PWR?"  Part="1" 
+AR Path="/663963CE" Ref="#PWR032"  Part="1" 
+AR Path="/624D0384/663963CE" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/663963CE" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963CE" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/663963CE" Ref="#PWR?"  Part="1" 
+F 0 "#PWR032" H 10775 7175 50  0001 C CNN
+F 1 "+5V" H 10790 7498 50  0000 C CNN
+F 2 "" H 10775 7325 50  0001 C CNN
+F 3 "" H 10775 7325 50  0001 C CNN
+	1    10775 7325
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 663963D4
+P 11175 7425
+AR Path="/62C2CE4F/663963D4" Ref="J?"  Part="1" 
+AR Path="/663963D4" Ref="J8"  Part="1" 
+AR Path="/624D0384/663963D4" Ref="J?"  Part="1" 
+AR Path="/64412611/663963D4" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963D4" Ref="J?"  Part="1" 
+AR Path="/6480929E/663963D4" Ref="J?"  Part="1" 
+F 0 "J8" V 11225 7575 50  0000 L CNN
+F 1 "RC3" V 11325 7275 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 11175 7425 50  0001 C CNN
+F 3 "~" H 11175 7425 50  0001 C CNN
+	1    11175 7425
+	1    0    0    -1  
+$EndComp
+Text Notes 10850 7700 0    50   ~ 0
+RC3
+Text GLabel 10975 8200 0    50   Output ~ 0
+25
+Wire Wire Line
+	10425 8100 10975 8100
+Connection ~ 10425 8100
+Wire Wire Line
+	10425 8100 10425 8000
+Connection ~ 10775 8000
+Wire Wire Line
+	10725 8000 10775 8000
+Wire Wire Line
+	10775 8000 10975 8000
+Wire Wire Line
+	10425 8150 10425 8100
+$Comp
+L SMMD_ver.2.0-rescue:C-Device C?
+U 1 1 663963E3
+P 10575 8000
+AR Path="/62C2CE4F/663963E3" Ref="C?"  Part="1" 
+AR Path="/663963E3" Ref="C10"  Part="1" 
+AR Path="/624D0384/663963E3" Ref="C?"  Part="1" 
+AR Path="/64412611/663963E3" Ref="C?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963E3" Ref="C?"  Part="1" 
+AR Path="/6480929E/663963E3" Ref="C?"  Part="1" 
+F 0 "C10" V 10775 8000 50  0000 L CNN
+F 1 "0.1u" V 10690 7955 50  0000 L CNN
+F 2 "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder" H 10613 7850 50  0001 C CNN
+F 3 "~" H 10575 8000 50  0001 C CNN
+	1    10575 8000
+	0    -1   -1   0   
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:GND-power #PWR?
+U 1 1 663963E9
+P 10425 8150
+AR Path="/62C2CE4F/663963E9" Ref="#PWR?"  Part="1" 
+AR Path="/663963E9" Ref="#PWR029"  Part="1" 
+AR Path="/624D0384/663963E9" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/663963E9" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963E9" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/663963E9" Ref="#PWR?"  Part="1" 
+F 0 "#PWR029" H 10425 7900 50  0001 C CNN
+F 1 "GND" H 10430 7977 50  0000 C CNN
+F 2 "" H 10425 8150 50  0001 C CNN
+F 3 "" H 10425 8150 50  0001 C CNN
+	1    10425 8150
+	1    0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:+5V-power #PWR?
+U 1 1 663963EF
+P 10775 8000
+AR Path="/62C2CE4F/663963EF" Ref="#PWR?"  Part="1" 
+AR Path="/663963EF" Ref="#PWR033"  Part="1" 
+AR Path="/624D0384/663963EF" Ref="#PWR?"  Part="1" 
+AR Path="/64412611/663963EF" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963EF" Ref="#PWR?"  Part="1" 
+AR Path="/6480929E/663963EF" Ref="#PWR?"  Part="1" 
+F 0 "#PWR033" H 10775 7850 50  0001 C CNN
+F 1 "+5V" H 10790 8173 50  0000 C CNN
+F 2 "" H 10775 8000 50  0001 C CNN
+F 3 "" H 10775 8000 50  0001 C CNN
+	1    10775 8000
+	-1   0    0    -1  
+$EndComp
+$Comp
+L SMMD_ver.2.0-rescue:Conn_01x03-Connector_Generic J?
+U 1 1 663963F5
+P 11175 8100
+AR Path="/62C2CE4F/663963F5" Ref="J?"  Part="1" 
+AR Path="/663963F5" Ref="J9"  Part="1" 
+AR Path="/624D0384/663963F5" Ref="J?"  Part="1" 
+AR Path="/64412611/663963F5" Ref="J?"  Part="1" 
+AR Path="/6480929E/646ACC14/663963F5" Ref="J?"  Part="1" 
+AR Path="/6480929E/663963F5" Ref="J?"  Part="1" 
+F 0 "J9" V 11225 8250 50  0000 L CNN
+F 1 "RC4" V 11325 7950 50  0000 L CNN
+F 2 "Connector_JST:JST_GH_BM04B-GHS-TBT_1x04-1MP_P1.25mm_Vertical" H 11175 8100 50  0001 C CNN
+F 3 "~" H 11175 8100 50  0001 C CNN
+	1    11175 8100
+	1    0    0    -1  
+$EndComp
+Text Notes 10850 8375 0    50   ~ 0
+RC4
+Text GLabel 6750 6450 0    50   Input ~ 0
+A7
+Wire Wire Line
+	8000 7250 8050 7250
+Wire Wire Line
+	8000 7350 8050 7350
+Text GLabel 8050 7350 2    50   Input ~ 0
+25
+Text GLabel 8050 7250 2    50   Input ~ 0
+24
+Text Notes 8200 7300 0    50   ~ 0
+RC1
+Text Notes 8200 7400 0    50   ~ 0
+RC2
+$EndSCHEMATC
